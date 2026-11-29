@@ -20518,5 +20518,43 @@
     "officialDocumentation": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/prepare-for-cookie-samesite-policy",
     "blogSource": null,
     "changeType": "Enhancement"
+  },
+  {
+    "majorVersion": "13",
+    "minorVersion": "13.13",
+    "releaseWave": "October 2018",
+    "productArea": "Development",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "Translate labels in all codeunits",
+    "description": "Restores label translation for affected codeunits in the on-premises platform. This allows the affected labels to be included in localized application text.",
+    "releaseStatus": "General availability",
+    "previewDate": null,
+    "gaDate": "November 2019",
+    "cloud": null,
+    "onPrem": "Yes",
+    "primarySource": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2019/11/cumulative-update-13-for-microsoft-dynamics-365-business-central-on-premises-application-build-37622",
+    "officialDocumentation": null,
+    "blogSource": null,
+    "changeType": "Enhancement"
+  },
+  {
+    "majorVersion": "13",
+    "minorVersion": "13.13",
+    "releaseWave": "October 2018",
+    "productArea": "Modern client",
+    "countryRegion": null,
+    "functionalArea": "User Interface",
+    "feature": "Use the correct filter group in saved views",
+    "description": "Corrects the filter group used for saved views on the on-premises platform so opening an affected view returns the records selected by its saved filters.",
+    "releaseStatus": "General availability",
+    "previewDate": null,
+    "gaDate": "November 2019",
+    "cloud": null,
+    "onPrem": "Yes",
+    "primarySource": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2019/11/cumulative-update-13-for-microsoft-dynamics-365-business-central-on-premises-application-build-37622",
+    "officialDocumentation": null,
+    "blogSource": null,
+    "changeType": "Enhancement"
   }
 ]

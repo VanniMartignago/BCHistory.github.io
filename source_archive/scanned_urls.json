@@ -28652,7 +28652,7 @@
     "scanDate": null,
     "lastAttemptDate": "2026-11-27",
     "status": "retry",
-    "scope": "Compared selected regulatory entries with existing catalog entries. Other update evidence remains pending. Content extracted and screened on 2026-11-27; full feature review remains queued. Verified platform fix 331020 for V119. Remaining cumulative-update items are queued.",
+    "scope": "Compared selected regulatory entries with existing catalog entries. Other update evidence remains pending. Content extracted and screened on 2026-11-27; full feature review remains queued. Verified platform fix 331020 for V119. Remaining cumulative-update items are queued. Verified and cataloged platform issues 330853 and 328847 in V145 using the saved Microsoft Support source. Remaining items stay queued.",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/ea005302eb1a64cd6ec4e5691ec84ad39a2e93f04c580a503efa393c354081c7.json"
   },
