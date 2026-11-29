@@ -11,6 +11,8 @@ The project maintains an English-language blog documenting Microsoft Dynamics 36
 
 ## Research and source review
 
+Catalog new capabilities, substantive enhancements that extend existing behavior, and documented feature removals. Exclude bug fixes, regression fixes, and corrections that only restore intended behavior. Use the source description to distinguish these from new tools that users can use to correct their own data or transactions. If a release note combines a fix with a new capability, catalog only the independently evidenced capability.
+
 Research features chronologically from version 13 toward current releases. Verify each feature's actual minor release where evidence permits. A release note mentioning a feature does not by itself establish its introduction release.
 
 Start each research session with the pending queues in the [source archive](source_archive/README.md). Work through recorded links awaiting access or feature review and reuse saved evidence. When the queues are empty, resume discovery from the approved primary and complementary sources. Before recording or opening a URL, normalize it and look up the exact canonical URL in the register. Record new relevant URLs there before opening them.
