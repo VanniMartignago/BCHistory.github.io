@@ -1,8 +1,18 @@
 # Business Central research checkpoint
 
-## Resume here — 2026-11-28
+## Resume here — 2026-11-29
 
-- **Current catalog V144.** [Workbook](Business_Central_Updates_V144.xlsx) and [JSON](Business_Central_Updates.json) match across all 1,080 records. Completed the On-premises defaults for 755 records. Set 17 additional online-specific features to No and assigned Yes by catalog convention to the remaining 738. Archived [V143](archive/Business_Central_Updates_V143.xlsx) byte-for-byte.
+- **Current catalog V146.** [Workbook](Business_Central_Updates_V146.xlsx) and [JSON](Business_Central_Updates.json) match for all 1,075 records. Removed seven verified bug-fix or regression-only entries, including the two proposed in V145. Archived [V145](archive/Business_Central_Updates_V145.xlsx) byte-for-byte.
+- **Pending audit.** Follow the bug-fix exclusion in AGENTS.md. Continue checking less explicit catalog entries against their source wording before classifying them.
+
+## V145 handoff — 2026-11-29
+
+- **Current catalog V145.** [Workbook](archive/Business_Central_Updates_V145.xlsx) and [JSON](Business_Central_Updates.json) match across 1,082 records. Cataloged the BC 13.13 codeunit label translation and saved-view filter group platform improvements. Archived [V144](archive/Business_Central_Updates_V144.xlsx) byte-for-byte.
+- **Source queue.** Brought in the previously published second-access results. Recovered URLs return to review. Archived failures are skipped. Continue the remaining evidence in the BC 13.13 CU 13 notes.
+
+## V144 handoff — 2026-11-28
+
+- **Current catalog V144.** [Workbook](archive/Business_Central_Updates_V144.xlsx) and [JSON](Business_Central_Updates.json) match across all 1,080 records. Completed the On-premises defaults for 755 records. Set 17 additional online-specific features to No and assigned Yes by catalog convention to the remaining 738. Archived [V143](archive/Business_Central_Updates_V143.xlsx) byte-for-byte.
 - **Pending audit.** Continue comparing records whose linked sources lack an exact feature title or a clear area label. Preserve documented Microsoft product categories and apply catalog conventions to functional process labels where the sources describe the relevant scope.
 
 ## V143 handoff — 2026-11-28
