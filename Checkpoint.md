@@ -1,8 +1,13 @@
 # Business Central research checkpoint
 
-## Resume here — 2026-11-29
+## Resume here — 2026-11-30
 
-- **Current catalog V146.** [Workbook](Business_Central_Updates_V146.xlsx) and [JSON](Business_Central_Updates.json) match for all 1,075 records. Removed seven verified bug-fix or regression-only entries, including the two proposed in V145. Archived [V145](archive/Business_Central_Updates_V145.xlsx) byte-for-byte.
+- **Current catalog V147.** [Workbook](Business_Central_Updates_V147.xlsx) and [JSON](Business_Central_Updates.json) match across 1,078 records. Added three BC 14.0 enhancements for remittance advice, posting account visibility, and Quick Entry. Archived [V146](archive/Business_Central_Updates_V146.xlsx) byte-for-byte.
+- **Pending research.** Verify the May 2019 servicing version for transfer order lines, blocked-item returns, configurable rounding, and configuration-package shortcut dimensions.
+
+## V146 handoff — 2026-11-29
+
+- **Current catalog V146.** [Workbook](archive/Business_Central_Updates_V146.xlsx) and [JSON](Business_Central_Updates.json) match for all 1,075 records. Removed seven verified bug-fix or regression-only entries, including the two proposed in V145. Archived [V145](archive/Business_Central_Updates_V145.xlsx) byte-for-byte.
 - **Pending audit.** Follow the bug-fix exclusion in AGENTS.md. Continue checking less explicit catalog entries against their source wording before classifying them.
 
 ## V145 handoff — 2026-11-29
