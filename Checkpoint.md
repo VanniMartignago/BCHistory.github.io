@@ -1,8 +1,13 @@
 # Business Central research checkpoint
 
-## Resume here — 2026-12-01
+## Resume here — 2026-12-02
 
-- **Current catalog V148.** [Workbook](Business_Central_Updates_V148.xlsx) and [JSON](Business_Central_Updates.json) match across 1,082 records. Cataloged four Business Central 14 enhancements listed for May 2019. The exact servicing version is unconfirmed. Archived [V147](archive/Business_Central_Updates_V147.xlsx) byte-for-byte.
+- **Current catalog V149.** [Workbook](Business_Central_Updates_V149.xlsx) and [JSON](Business_Central_Updates.json) match across 1,083 records. Added Copy Item in BC 14 for May 2019. Microsoft lists cloud and on-premises availability. The exact servicing version remains unconfirmed. Archived [V148](archive/Business_Central_Updates_V148.xlsx) byte-for-byte.
+- **Pending research.** Continue exact May servicing-build verification. V149 is based on V148, which is pending in PR #37.
+
+## V148 handoff — 2026-12-01
+
+- **Current catalog V148.** [Workbook](archive/Business_Central_Updates_V148.xlsx) and [JSON](Business_Central_Updates.json) match across 1,082 records. Cataloged four Business Central 14 enhancements listed for May 2019. The exact servicing version is unconfirmed. Archived [V147](archive/Business_Central_Updates_V147.xlsx) byte-for-byte.
 - **Pending research.** Verify exact May 2019 builds and continue the remaining entries in the queued Application enhancements page.
 
 ## V147 handoff — 2026-11-30
