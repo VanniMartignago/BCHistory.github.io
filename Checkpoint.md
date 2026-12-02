@@ -1,8 +1,13 @@
 # Business Central research checkpoint
 
-## Resume here — 2026-11-30
+## Resume here — 2026-12-01
 
-- **Current catalog V147.** [Workbook](Business_Central_Updates_V147.xlsx) and [JSON](Business_Central_Updates.json) match across 1,078 records. Added three BC 14.0 enhancements for remittance advice, posting account visibility, and Quick Entry. Archived [V146](archive/Business_Central_Updates_V146.xlsx) byte-for-byte.
+- **Current catalog V148.** [Workbook](Business_Central_Updates_V148.xlsx) and [JSON](Business_Central_Updates.json) match across 1,082 records. Cataloged four Business Central 14 enhancements listed for May 2019. The exact servicing version is unconfirmed. Archived [V147](archive/Business_Central_Updates_V147.xlsx) byte-for-byte.
+- **Pending research.** Verify exact May 2019 builds and continue the remaining entries in the queued Application enhancements page.
+
+## V147 handoff — 2026-11-30
+
+- **Current catalog V147.** [Workbook](archive/Business_Central_Updates_V147.xlsx) and [JSON](Business_Central_Updates.json) match across 1,078 records. Added three BC 14.0 enhancements for remittance advice, posting account visibility, and Quick Entry. Archived [V146](archive/Business_Central_Updates_V146.xlsx) byte-for-byte.
 - **Pending research.** Verify the May 2019 servicing version for transfer order lines, blocked-item returns, configurable rounding, and configuration-package shortcut dimensions.
 
 ## V146 handoff — 2026-11-29

@@ -16033,7 +16033,7 @@
     "scanDate": null,
     "lastAttemptDate": "2026-11-28",
     "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Verified three April 2019 features in V147. The May features remain queued for servicing-version evidence.",
+    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Verified three April 2019 features in V147. The May features remain queued for servicing-version evidence. V148 verified four May 2019 features against the linked Microsoft page and release plan. Exact servicing version remains unconfirmed.",
     "accessFailures": 1,
     "httpStatus": 200,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/business-applications-release-notes/April19/dynamics365-business-central/application-enhancements"
