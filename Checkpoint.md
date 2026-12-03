@@ -1,5 +1,10 @@
 # Business Central research checkpoint
 
+## Queued URL review — 2026-12-03
+
+- Completed 476 distinct content reviews from saved extracts. The pages concern pre-Business Central Dynamics NAV material or servicing for earlier NAV releases. Resolved 164 additional redirects to previously reviewed pages.
+- Queue after the batch: 23,415 pending (116 unopened and 23,299 awaiting detailed review), plus 310 access retries. Continue detailed comparisons from the existing queue. No catalog changes in this batch.
+
 ## Resume here — 2026-12-03
 
 - **Current catalog V153.** [Workbook](Business_Central_Updates_V153.xlsx) and [JSON](Business_Central_Updates.json) match across 1,092 records. Added five BC 17.0 and BC 18.0 entries. Archived [V152](archive/Business_Central_Updates_V152.xlsx) byte-for-byte.
