@@ -9,6 +9,8 @@ The project maintains an English-language blog documenting Microsoft Dynamics 36
 - Maintain one current handoff checkpoint in [Checkpoint.md](Checkpoint.md). Update it as research progresses and record the next starting point and outstanding work. Put per-session changes and feature lists in the pull request changelog. Do not create additional cumulative checkpoint files.
 - If developing AL code in VS Code, follow `.github/copilot-istructions.md` when present.
 
+- Update the LLM knowledge base only when the user explicitly requests it at the end of the session. Follow [LLM/AGENTS.md](LLM/AGENTS.md).
+
 ## Research and source review
 
 Catalog new capabilities, substantive enhancements that extend existing behavior, and documented feature removals. Exclude bug fixes, regression fixes, and corrections that only restore intended behavior. Use the source description to distinguish these from new tools that users can use to correct their own data or transactions. If a release note combines a fix with a new capability, catalog only the independently evidenced capability.

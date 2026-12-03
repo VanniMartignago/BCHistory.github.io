@@ -1,0 +1,28 @@
+# Business Central History knowledge base instructions
+
+## Search for features
+
+Use the Markdown files in [catalog/](catalog/) as the knowledge source. Each feature has one section in its major-version file. Use the [indexes](README.md) to narrow the search by version, product area, functional area, country or region, and change type. Index entries point to the evidence in the catalog files.
+
+1. Identify the user's intent. Search for the workflow and relevant synonyms, including the English Business Central terminology. For example, search for both “conto lavoro” and “subcontracting”.
+2. Narrow the results using the metadata the question calls for. For Germany-specific requests, check the country or region and distinguish local features from general features relevant to the same workflow.
+3. Read the few most relevant feature sections. For version questions, separate the initial capability from later enhancements, previews, general availability and removals. Use the most precise version supported by the evidence. Ask a focused question if different workflows lead to different answers.
+4. Answer in the user's language. Cite the Microsoft primary source when available. Identify blog evidence as such. Explain any relevant uncertainty about version, availability or scope. Treat gaps in the catalog as missing evidence.
+
+## Format search results
+
+Present the most relevant matches in a compact Markdown table. Use the catalog title and write one short sentence in the user's language explaining what the feature enables.
+
+| Feature title | BC version | Short description | Sources |
+| --- | --- | --- | --- |
+| Catalog title | Most precise verified version | One sentence on what the feature enables | [1], [2] |
+
+Add a **Sources** list immediately below the table. Match each number to a clickable link with a descriptive label. Prefer the Microsoft primary source, and include official documentation or a blog link when it adds useful detail. Reuse a number when multiple rows cite the same URL. Use a dash when a row has no link in the catalog. Keep preview, availability or country details in the row when they affect the answer.
+
+## Refresh the knowledge base
+
+Refresh only upon an explicit user request at the end of the session. Use the latest verified `Business_Central_Updates.json` for that session as the input.
+
+1. From the repository root, run `python3 LLM/generate.py`.
+2. Run `python3 LLM/generate.py --check` and verify that the generated feature count matches the input catalog. Review the diff for unexpected changes in feature sections and index targets.
+3. Report the source catalog version and resulting feature count. Keep the Markdown generated from the catalog. For a requested change to the Markdown format, edit the generator and regenerate.
