@@ -20575,5 +20575,24 @@
     "officialDocumentation": null,
     "blogSource": null,
     "changeType": "Addition"
+  },
+  {
+    "majorVersion": "29",
+    "minorVersion": null,
+    "releaseWave": "2026 release wave 2",
+    "productArea": "Copilot and agents",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "Autofill fields from copied text with Auto paste",
+    "description": "Copy text from another application, then use Auto paste to suggest values for supported fields on a card or document page. Copilot matches the text to fields after the browser grants clipboard access. Review the suggestions and choose which values to keep.",
+    "releaseStatus": "Public preview",
+    "previewDate": null,
+    "gaDate": null,
+    "cloud": "Yes",
+    "onPrem": "No",
+    "primarySource": "https://learn.microsoft.com/en-us/dynamics365/business-central/autofill-fields-with-copilot#autofill---auto-paste-use-ai-to-paste-into-forms-from-copied-text",
+    "officialDocumentation": "https://learn.microsoft.com/en-us/dynamics365/business-central/autofill-fields-with-copilot#autofill---auto-paste-use-ai-to-paste-into-forms-from-copied-text",
+    "blogSource": "https://yzhums.com/77758/",
+    "changeType": "Enhancement"
   }
 ]

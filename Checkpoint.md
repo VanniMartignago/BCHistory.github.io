@@ -2,7 +2,11 @@
 
 ## Resume here — 2026-12-03
 
-- **Current catalog V150.** [Workbook](Business_Central_Updates_V150.xlsx) and [JSON](Business_Central_Updates.json) match across 1,083 records. Linked three existing BC 14.0 entries to specific Microsoft Learn sections and aligned their areas with the descriptions. Archived [V149](archive/Business_Central_Updates_V149.xlsx) byte-for-byte.
+- **Current catalog V151.** [Workbook](Business_Central_Updates_V151.xlsx) and [JSON](Business_Central_Updates.json) match across 1,084 records. Added Auto paste for Business Central 29 online in preview, with the Microsoft Learn section and Yun Zhu walkthrough. The exact minor version is unspecified. Archived [V150](archive/Business_Central_Updates_V150.xlsx) byte-for-byte.
+
+## V150 handoff — 2026-12-03
+
+- **Current catalog V150.** [Workbook](archive/Business_Central_Updates_V150.xlsx) and [JSON](Business_Central_Updates.json) match across 1,083 records. Linked three existing BC 14.0 entries to specific Microsoft Learn sections and aligned their areas with the descriptions. Archived [V149](archive/Business_Central_Updates_V149.xlsx) byte-for-byte.
 - **Pending research.** The May 2019 servicing build remains unconfirmed. Continue the shared April 2019 release-note review.
 
 ## V149 handoff — 2026-12-02

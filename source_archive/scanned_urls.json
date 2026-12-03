@@ -18256,7 +18256,7 @@
     "scanDate": null,
     "lastAttemptDate": "2026-11-27",
     "status": "retry",
-    "scope": "Retrieved page and extracted relevant links. Feature-level evidence review remains open. Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "scope": "Retrieved page and extracted relevant links. Feature-level evidence review remains open. Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Verified the Auto paste section for V151.",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/87bdd482b89e6425445013670735428b444b4a079a070fb06c420550f8ef7214.json"
   },
@@ -255113,5 +255113,13 @@
     "lastAttemptDate": "2026-11-27",
     "httpStatus": 200,
     "scope": "Official release-plan feature page confirming SecretText control add-in support and JsonObject.WriteWithSecretsTo."
+  },
+  {
+    "url": "https://yzhums.com/77758/",
+    "scanDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-03",
+    "status": "processed",
+    "scope": "Reviewed the user-provided Auto paste walkthrough and matched it to Microsoft guidance for BC 29 online.",
+    "httpStatus": 200
   }
 ]
