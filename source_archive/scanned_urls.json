@@ -16033,7 +16033,7 @@
     "scanDate": null,
     "lastAttemptDate": "2026-11-28",
     "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Verified three April 2019 features in V147. The May features remain queued for servicing-version evidence. V148 verified four May 2019 features against the linked Microsoft page and release plan. Exact servicing version remains unconfirmed. V149 verified Copy Item availability in May 2019. The exact servicing build remains unconfirmed.",
+    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Verified three April 2019 features in V147. The May features remain queued for servicing-version evidence. V148 verified four May 2019 features against the linked Microsoft page and release plan. Exact servicing version remains unconfirmed. V149 verified Copy Item availability in May 2019. The exact servicing build remains unconfirmed. V150 matched three existing April 2019 catalog entries to specific sections. May servicing builds remain unconfirmed.",
     "accessFailures": 1,
     "httpStatus": 200,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/business-applications-release-notes/April19/dynamics365-business-central/application-enhancements"
@@ -18256,7 +18256,7 @@
     "scanDate": null,
     "lastAttemptDate": "2026-11-27",
     "status": "retry",
-    "scope": "Retrieved page and extracted relevant links. Feature-level evidence review remains open. Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "scope": "Retrieved page and extracted relevant links. Feature-level evidence review remains open. Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Verified the Auto paste section for V151.",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/87bdd482b89e6425445013670735428b444b4a079a070fb06c420550f8ef7214.json"
   },
@@ -255113,5 +255113,13 @@
     "lastAttemptDate": "2026-11-27",
     "httpStatus": 200,
     "scope": "Official release-plan feature page confirming SecretText control add-in support and JsonObject.WriteWithSecretsTo."
+  },
+  {
+    "url": "https://yzhums.com/77758/",
+    "scanDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-03",
+    "status": "processed",
+    "scope": "Reviewed the user-provided Auto paste walkthrough and matched it to Microsoft guidance for BC 29 online.",
+    "httpStatus": 200
   }
 ]
