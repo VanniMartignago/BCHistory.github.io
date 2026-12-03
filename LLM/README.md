@@ -10,7 +10,7 @@ Use the indexes to browse the collection or narrow a search. The catalog files c
 - [Countries and regions](index-countryRegion.md)
 - [Change types](index-changeType.md)
 
-See [LLM instructions](AGENTS.md) for semantic search and for refreshing these files.
+See the [search instructions](AGENTS.md) and the [knowledge base update instructions](UPDATE.md).
 
 ## Example questions
 
