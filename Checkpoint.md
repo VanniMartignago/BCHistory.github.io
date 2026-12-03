@@ -1,9 +1,14 @@
 # Business Central research checkpoint
 
-## Resume here — 2026-12-02
+## Resume here — 2026-12-03
 
-- **Current catalog V149.** [Workbook](Business_Central_Updates_V149.xlsx) and [JSON](Business_Central_Updates.json) match across 1,083 records. Added Copy Item in BC 14 for May 2019. Microsoft lists cloud and on-premises availability. The exact servicing version remains unconfirmed. Archived [V148](archive/Business_Central_Updates_V148.xlsx) byte-for-byte.
-- **Pending research.** Continue exact May servicing-build verification. V149 is based on V148, which is pending in PR #37.
+- **Current catalog V150.** [Workbook](Business_Central_Updates_V150.xlsx) and [JSON](Business_Central_Updates.json) match across 1,083 records. Linked three existing BC 14.0 entries to specific Microsoft Learn sections and aligned their areas with the descriptions. Archived [V149](archive/Business_Central_Updates_V149.xlsx) byte-for-byte.
+- **Pending research.** The May 2019 servicing build remains unconfirmed. Continue the shared April 2019 release-note review.
+
+## V149 handoff — 2026-12-02
+
+- **Current catalog V149.** [Workbook](archive/Business_Central_Updates_V149.xlsx) and [JSON](Business_Central_Updates.json) match across 1,083 records. Added Copy Item in BC 14 for May 2019. Microsoft lists cloud and on-premises availability. The exact servicing version remains unconfirmed. Archived [V148](archive/Business_Central_Updates_V148.xlsx) byte-for-byte.
+- **Pending research.** Continue exact May servicing-build verification. V149 builds on V148.
 
 ## V148 handoff — 2026-12-01
 
