@@ -29,22 +29,32 @@ def terms(record):
 
 
 def feature_document(record):
-    lines = [f"# {inline(record['feature'])}", "", "## Properties", ""]
     metadata = (
-        ("BC major version", record["majorVersion"]),
-        ("BC minor release", record["minorVersion"] or "Unspecified"),
-        ("Release wave", record["releaseWave"]),
-        ("Change", record["changeType"]),
-        ("Product area", record["productArea"]),
-        ("Functional area", record["functionalArea"]),
-        ("Country/region", record["countryRegion"]),
-        ("Status", record["releaseStatus"]),
-        ("Preview", record["previewDate"]),
-        ("GA", record["gaDate"]),
-        ("Cloud", record["cloud"]),
-        ("On-premises", record["onPrem"]),
+        "minorVersion",
+        "releaseWave",
+        "productArea",
+        "countryRegion",
+        "functionalArea",
+        "releaseStatus",
+        "previewDate",
+        "gaDate",
     )
-    lines.extend(f"- **{label}** {inline(value)}" for label, value in metadata if value)
+    lines = ["---", f"majorVersion: {int(record['majorVersion'])}"]
+    lines.extend(
+        f"{field}: {json.dumps(record[field], ensure_ascii=False)}"
+        for field in metadata
+        if record[field]
+    )
+    tags = []
+    for field in ("cloud", "onPrem"):
+        if record[field] == "Yes":
+            tags.append(field.lower())
+    if record["changeType"]:
+        tags.append(record["changeType"].lower().replace(" ", "-"))
+    if tags:
+        lines.append("tags:")
+        lines.extend(f"  - {tag}" for tag in tags)
+    lines.extend(["---", "", f"# {inline(record['feature'])}"])
     if record["description"]:
         lines.extend(["", "## Description", "", inline(record["description"])])
     keywords = terms(record)
@@ -76,22 +86,30 @@ def render(catalog):
         versions[int(record["majorVersion"])].append(record)
 
     files = {}
-    version_links = []
+    version_links = ["# Versions", ""]
     for version, records in sorted(versions.items()):
-        version_links.extend(["", f"## BC {version} ({len(records)})", ""])
-        for number, record in enumerate(records, 1):
+        folder = f"bc{version}"
+        version_index = f"{folder}/index-BC{version}.md"
+        version_links.append(f"- [BC {version} ({len(records)})]({version_index})")
+        feature_links = ["---", f"majorVersion: BC{version}", "---", "", f"# BC {version}", ""]
+        for record in records:
             slug = re.sub(r"[^a-z0-9]+", "-", record["feature"].lower()).strip("-")
-            filename = f"bc{version}/feature-{number:03d}-{slug[:100].rstrip('-')}.md"
-            files[filename] = feature_document(record) + "\n"
-            label = inline(record["minorVersion"] or record["majorVersion"])
+            release = record["minorVersion"] or f"{version}.0"
+            basename = f"feature-bc{release}-{slug[:100].rstrip('-')}.md"
+            filename = f"{folder}/{basename}"
+            if filename in files:
+                raise ValueError(f"Duplicate feature filename: {filename}")
+            files[filename] = feature_document(dict(record, minorVersion=release)) + "\n"
+            label = inline(release)
             title = inline(record["feature"])
-            link = f"- [BC {label} · {title}]({filename})"
-            version_links.append(link)
+            link_label = f"BC {label} · {title}"
+            feature_links.append(f"- [{link_label}]({basename})")
             for field, groups in indexes.items():
                 if record[field]:
-                    groups[record[field]].append(link)
+                    groups[record[field]].append((link_label, filename))
+        files[version_index] = "\n".join(feature_links) + "\n"
 
-    files["index-versions.md"] = "# Versions\n" + "\n".join(version_links) + "\n"
+    files["index-versions.md"] = "\n".join(version_links) + "\n"
     for field, name in (
         ("productArea", "Product areas"),
         ("functionalArea", "Functional areas"),
@@ -99,8 +117,26 @@ def render(catalog):
         ("changeType", "Change types"),
     ):
         sections = [f"# {name}"]
+        area_links = []
         for label, links in sorted(indexes[field].items(), key=lambda pair: pair[0].casefold()):
-            sections.append(f"## {inline(label)}\n\n" + "\n".join(links))
+            heading = inline(label)
+            if field in ("productArea", "functionalArea"):
+                slug = re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")
+                area_index = f"{field}/index-{slug}.md"
+                if area_index in files:
+                    raise ValueError(f"Duplicate area index filename: {area_index}")
+                property_value = json.dumps(label, ensure_ascii=False)
+                files[area_index] = "\n".join([
+                    "---", f"{field}: {property_value}", "---", "", f"# {heading}", "",
+                    *(f"- [{title}](../{path})" for title, path in links),
+                ]) + "\n"
+                area_links.append(f"- [{heading} ({len(links)})]({area_index})")
+            else:
+                sections.append(f"## {heading}\n\n" + "\n".join(
+                    f"- [{title}]({path})" for title, path in links
+                ))
+        if area_links:
+            sections.append("\n".join(area_links))
         files[f"index-{field}.md"] = "\n\n".join(sections) + "\n"
     return files
 
@@ -112,8 +148,13 @@ def main():
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
     files = render(catalog)
     generated_paths = (*ROOT.glob("bc[0-9]*/feature-*.md"),
+                       *ROOT.glob("bc[0-9]*/index.md"),
+                       *ROOT.glob("bc[0-9]*/IndexBC[0-9]*.md"),
+                       *ROOT.glob("bc[0-9]*/index-BC[0-9]*.md"),
                        *ROOT.glob("catalog/**/bc-*.md"),
                        *ROOT.glob("index-*.md"),
+                       *ROOT.glob("productArea/index-*.md"),
+                       *ROOT.glob("functionalArea/index-*.md"),
                        *(ROOT / "indexes" / Path(name.removeprefix("index-"))
                          for name in files if name.startswith("index-")))
     existing = {path.relative_to(ROOT).as_posix() for path in generated_paths if path.is_file()}
@@ -132,7 +173,9 @@ def main():
             path.write_text(content, encoding="utf-8")
         for name in obsolete:
             (ROOT / name).unlink()
-    print(f"{len(catalog)} features across {len(files) - 5} individual feature files and 5 indexes.")
+    feature_count = sum(Path(name).name.startswith("feature-") for name in files)
+    print(f"{len(catalog)} features across {feature_count} individual feature files and "
+          f"{len(files) - feature_count} indexes.")
 
 
 if __name__ == "__main__":
