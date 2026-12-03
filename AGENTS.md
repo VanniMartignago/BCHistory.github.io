@@ -9,7 +9,7 @@ The project maintains an English-language blog documenting Microsoft Dynamics 36
 - Maintain one current handoff checkpoint in [Checkpoint.md](Checkpoint.md). Update it as research progresses and record the next starting point and outstanding work. Put per-session changes and feature lists in the pull request changelog. Do not create additional cumulative checkpoint files.
 - If developing AL code in VS Code, follow `.github/copilot-istructions.md` when present.
 
-- Update the LLM knowledge base only when the user explicitly requests it at the end of the session. Follow [LLM/AGENTS.md](LLM/AGENTS.md).
+- Update the LLM knowledge base only when the user explicitly requests it at the end of the session. Follow [LLM/UPDATE.md](LLM/UPDATE.md).
 
 ## Research and source review
 
