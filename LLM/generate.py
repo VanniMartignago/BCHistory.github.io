@@ -28,10 +28,11 @@ def terms(record):
     return result
 
 
-def feature_section(record, anchor):
-    lines = [f'<a id="{anchor}"></a>', f"## {inline(record['feature'])}"]
+def feature_document(record):
+    lines = [f"# {inline(record['feature'])}", "", "## Properties", ""]
     metadata = (
-        ("BC version", record["minorVersion"] or record["majorVersion"]),
+        ("BC major version", record["majorVersion"]),
+        ("BC minor release", record["minorVersion"] or "Unspecified"),
         ("Release wave", record["releaseWave"]),
         ("Change", record["changeType"]),
         ("Product area", record["productArea"]),
@@ -43,9 +44,9 @@ def feature_section(record, anchor):
         ("Cloud", record["cloud"]),
         ("On-premises", record["onPrem"]),
     )
-    lines.extend(["", " · ".join(f"**{label}** {inline(value)}" for label, value in metadata if value)])
+    lines.extend(f"- **{label}** {inline(value)}" for label, value in metadata if value)
     if record["description"]:
-        lines.extend(["", inline(record["description"])])
+        lines.extend(["", "## Description", "", inline(record["description"])])
     keywords = terms(record)
     if keywords:
         lines.extend(["", "**Search terms** " + ", ".join(keywords)])
@@ -59,8 +60,10 @@ def feature_section(record, anchor):
         if url and url.startswith(("https://", "http://")):
             url = url.replace(" ", "%20").replace("<", "%3C").replace(">", "%3E")
             sources.append(f"[{label}](<{url}>)")
-    if sources:
-        lines.extend(["", " · ".join(sources)])
+    lines.extend(["", "## Sources", ""])
+    lines.extend(f"- {source}" for source in sources)
+    if not sources:
+        lines.append("No source links listed in the catalog.")
     return "\n".join(lines)
 
 
@@ -75,21 +78,20 @@ def render(catalog):
     files = {}
     version_links = []
     for version, records in sorted(versions.items()):
-        filename = f"catalog/bc-{version}.md"
-        sections = [f"# Business Central {version} feature history"]
-        version_links.append(f"- [BC {version}](../{filename}) ({len(records)})")
+        version_links.extend(["", f"## BC {version} ({len(records)})", ""])
         for number, record in enumerate(records, 1):
-            anchor = f"bc-{version}-feature-{number}"
-            sections.append(feature_section(record, anchor))
+            slug = re.sub(r"[^a-z0-9]+", "-", record["feature"].lower()).strip("-")
+            filename = f"bc{version}/feature-{number:03d}-{slug[:100].rstrip('-')}.md"
+            files[filename] = feature_document(record) + "\n"
             label = inline(record["minorVersion"] or record["majorVersion"])
             title = inline(record["feature"])
-            link = f"- [BC {label} · {title}](../{filename}#{anchor})"
+            link = f"- [BC {label} · {title}]({filename})"
+            version_links.append(link)
             for field, groups in indexes.items():
                 if record[field]:
                     groups[record[field]].append(link)
-        files[filename] = "\n\n".join(sections) + "\n"
 
-    files["indexes/versions.md"] = "# Versions\n\n" + "\n".join(version_links) + "\n"
+    files["index-versions.md"] = "# Versions\n" + "\n".join(version_links) + "\n"
     for field, name in (
         ("productArea", "Product areas"),
         ("functionalArea", "Functional areas"),
@@ -99,7 +101,7 @@ def render(catalog):
         sections = [f"# {name}"]
         for label, links in sorted(indexes[field].items(), key=lambda pair: pair[0].casefold()):
             sections.append(f"## {inline(label)}\n\n" + "\n".join(links))
-        files[f"indexes/{field}.md"] = "\n\n".join(sections) + "\n"
+        files[f"index-{field}.md"] = "\n\n".join(sections) + "\n"
     return files
 
 
@@ -109,7 +111,12 @@ def main():
     args = parser.parse_args()
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
     files = render(catalog)
-    existing = {str(path.relative_to(ROOT)) for path in (ROOT / "catalog").glob("bc-*.md")}
+    generated_paths = (*ROOT.glob("bc[0-9]*/feature-*.md"),
+                       *ROOT.glob("catalog/**/bc-*.md"),
+                       *ROOT.glob("index-*.md"),
+                       *(ROOT / "indexes" / Path(name.removeprefix("index-"))
+                         for name in files if name.startswith("index-")))
+    existing = {path.relative_to(ROOT).as_posix() for path in generated_paths if path.is_file()}
     obsolete = existing - files.keys()
     if args.check:
         mismatches = [
@@ -125,7 +132,7 @@ def main():
             path.write_text(content, encoding="utf-8")
         for name in obsolete:
             (ROOT / name).unlink()
-    print(f"{len(catalog)} features across {len(files) - 5} versions, {len(files)} Markdown files.")
+    print(f"{len(catalog)} features across {len(files) - 5} individual feature files and 5 indexes.")
 
 
 if __name__ == "__main__":

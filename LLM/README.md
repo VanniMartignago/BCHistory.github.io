@@ -1,14 +1,14 @@
 # Business Central History for agents
 
-Use [catalog/](catalog/) as the knowledge source for semantic search in Copilot Studio or another agent. Each file covers a major release, and each feature has its own heading, version metadata, description, and available source links. The content is generated from the repository's published JSON catalog.
+Use the feature Markdown files as the knowledge source for semantic search in Copilot Studio or another agent. Each feature has its own file under its major-version folder, such as [bc28/](bc28/) or [bc29/](bc29/). Each file contains separate major and minor version properties, other catalog metadata, a description, and a final Sources section. The files are generated from the repository's published JSON catalog.
 
 Use the indexes to browse the collection or narrow a search. The catalog files contain the full descriptions.
 
-- [Versions](indexes/versions.md)
-- [Product areas](indexes/productArea.md)
-- [Functional areas](indexes/functionalArea.md)
-- [Countries and regions](indexes/countryRegion.md)
-- [Change types](indexes/changeType.md)
+- [Versions](index-versions.md)
+- [Product areas](index-productArea.md)
+- [Functional areas](index-functionalArea.md)
+- [Countries and regions](index-countryRegion.md)
+- [Change types](index-changeType.md)
 
 See [LLM instructions](AGENTS.md) for semantic search and for refreshing these files.
 
