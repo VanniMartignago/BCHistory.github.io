@@ -21,7 +21,7 @@ Add a **Sources** list immediately below the table. Match each number to a click
 
 ## Refresh the knowledge base
 
-Refresh only upon an explicit user request at the end of the session. Use the latest verified `Business_Central_Updates.json` for that session as the input.
+Refresh only upon an explicit user request at the end of the session. Use the latest verified `Business_Central_Updates.json` for that session as the sole source of feature data. The standard project workflow maintains that JSON. Regenerate from the local JSON without external research, opening source links, or reading Excel. Carry over the catalog's source links as references for readers.
 
 1. From the repository root, run `python3 LLM/generate.py`.
 2. Run `python3 LLM/generate.py --check` and verify that the generated feature count matches the input catalog. Review the diff for unexpected changes in feature sections and index targets.
