@@ -2,7 +2,13 @@
 
 ## Resume here — 2026-12-03
 
-- **Current catalog V151.** [Workbook](Business_Central_Updates_V151.xlsx) and [JSON](Business_Central_Updates.json) match across 1,084 records. Added Auto paste for Business Central 29 online in preview, with the Microsoft Learn section and Yun Zhu walkthrough. The exact minor version is unspecified. Archived [V150](archive/Business_Central_Updates_V150.xlsx) byte-for-byte.
+- **Current catalog V152.** [Workbook](Business_Central_Updates_V152.xlsx) and [JSON](Business_Central_Updates.json) match across 1,087 records. Added three documented removals and archived [V151](archive/Business_Central_Updates_V151.xlsx) byte-for-byte.
+- **Source queue.** Screened 5,016 distinct page contents from 7,084 queued requests, including 0 substantive public excerpts. Completed one canonical article review and a partial review of the shared application deprecation page. Recorded 151 access failures. Local extracts are in `.work/read-additional5000-2026-12-03.jsonl`.
+- **Pending research.** Continue the detailed comparisons of screened content, the remaining application deprecations, and exact servicing-build evidence for May 2019. On-premises availability for the new records uses the configured default where the sources do not specify it.
+
+## V151 handoff — 2026-12-03
+
+- **Current catalog V151.** [Workbook](archive/Business_Central_Updates_V151.xlsx) and [JSON](Business_Central_Updates.json) match across 1,084 records. Added Auto paste for Business Central 29 online in preview, with the Microsoft Learn section and Yun Zhu walkthrough. The exact minor version is unspecified. Archived [V150](archive/Business_Central_Updates_V150.xlsx) byte-for-byte.
 
 ## V150 handoff — 2026-12-03
 
