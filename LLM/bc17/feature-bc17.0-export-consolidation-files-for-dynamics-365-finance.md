@@ -1,0 +1,19 @@
+---
+majorVersion: 17
+minorVersion: "17.0"
+releaseWave: "2020 release wave 2"
+releaseStatus: "General availability"
+tags:
+  - onprem
+  - addition
+---
+
+# Export consolidation files for Dynamics 365 Finance
+
+## Description
+
+A business unit can use the Finance and Operations file format when exporting consolidation data. This lets a subsidiary send financial data to a parent company that consolidates in Dynamics 365 Finance without a separate file transformation.
+
+## Sources
+
+- [Blog source](<https://yzhums.com/1423/>)

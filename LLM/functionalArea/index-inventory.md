@@ -1,0 +1,35 @@
+---
+functionalArea: "Inventory"
+---
+
+# Inventory
+
+- [BC 13.0 · Non-Inventory item type](../bc13/feature-bc13.0-non-inventory-item-type.md)
+- [BC 14.0 · Physical inventory counting](../bc14/feature-bc14.0-physical-inventory-counting.md)
+- [BC 14.0 · Bulk import item pictures](../bc14/feature-bc14.0-bulk-import-item-pictures.md)
+- [BC 14.0 · Control item creation prompts on sales and purchase documents](../bc14/feature-bc14.0-control-item-creation-prompts-on-sales-and-purchase-documents.md)
+- [BC 14.0 · Fill transfer orders with purchase receipt lines](../bc14/feature-bc14.0-fill-transfer-orders-with-purchase-receipt-lines.md)
+- [BC 14.0 · Use sales- or purchase-blocked items on return documents](../bc14/feature-bc14.0-use-sales-or-purchase-blocked-items-on-return-documents.md)
+- [BC 14.0 · Copy an existing item to create a new item](../bc14/feature-bc14.0-copy-an-existing-item-to-create-a-new-item.md)
+- [BC 17.0 · Use longer customer and vendor item references](../bc17/feature-bc17.0-use-longer-customer-and-vendor-item-references.md)
+- [BC 18.0 · Automatic item tracking cards](../bc18/feature-bc18.0-automatic-item-tracking-cards.md)
+- [BC 18.0 · Schedule item cost adjustment and posting with assisted setup](../bc18/feature-bc18.0-schedule-item-cost-adjustment-and-posting-with-assisted-setup.md)
+- [BC 18.0 · Review inventory availability by lot](../bc18/feature-bc18.0-review-inventory-availability-by-lot.md)
+- [BC 18.0 · Adjust stock using inventory receipts and shipments](../bc18/feature-bc18.0-adjust-stock-using-inventory-receipts-and-shipments.md)
+- [BC 18.0 · Synchronize item availability to Dynamics 365 Sales](../bc18/feature-bc18.0-synchronize-item-availability-to-dynamics-365-sales.md)
+- [BC 19.2 · Mexico — Support CFDI Carta de Porte 2.0 for packing slips and transfer orders](../bc19/feature-bc19.2-mexico-support-cfdi-carta-de-porte-2-0-for-packing-slips-and-transfer-orders.md)
+- [BC 22.0 · Enter opening balances for item-tracked inventory](../bc22/feature-bc22.0-enter-opening-balances-for-item-tracked-inventory.md)
+- [BC 23.0 · Improve inventory count and adjustment workflows](../bc23/feature-bc23.0-improve-inventory-count-and-adjustment-workflows.md)
+- [BC 24.0 · Control and monitor inventory cost adjustment](../bc24/feature-bc24.0-control-and-monitor-inventory-cost-adjustment.md)
+- [BC 24.5 · Automate country of origin listed for item tracking code in Intrastat reporting (general availability)](../bc24/feature-bc24.5-automate-country-of-origin-listed-for-item-tracking-code-in-intrastat-reporting-general-availability.md)
+- [BC 26.0 · View item availability in Field Service work orders](../bc26/feature-bc26.0-view-item-availability-in-field-service-work-orders.md)
+- [BC 26.0 · Use improved troubleshooting options for cost adjustments](../bc26/feature-bc26.0-use-improved-troubleshooting-options-for-cost-adjustments.md)
+- [BC 26.0 · Block items or variants from production output](../bc26/feature-bc26.0-block-items-or-variants-from-production-output.md)
+- [BC 26.0 · Allow multiple people to post inventory at the same time (controlled by \*\*Feature Management\*\*)](../bc26/feature-bc26.0-allow-multiple-people-to-post-inventory-at-the-same-time-controlled-by-feature-management.md)
+- [BC 26.0 · Use enhanced analytics for inventory](../bc26/feature-bc26.0-use-enhanced-analytics-for-inventory.md)
+- [BC 27.0 · Sort lines by type and number in sales and purchase postings](../bc27/feature-bc27.0-sort-lines-by-type-and-number-in-sales-and-purchase-postings.md)
+- [BC 27.0 · Migrate record links and notes with cloud migration tooling](../bc27/feature-bc27.0-migrate-record-links-and-notes-with-cloud-migration-tooling.md)
+- [BC 27.0 · Use the enhanced Inventory Power BI app to forecast future inventory flow](../bc27/feature-bc27.0-use-the-enhanced-inventory-power-bi-app-to-forecast-future-inventory-flow.md)
+- [BC 28.0 · Add pictures to item variants to differentiate product options](../bc28/feature-bc28.0-add-pictures-to-item-variants-to-differentiate-product-options.md)
+- [BC 28.0 · Define item attributes for item variants](../bc28/feature-bc28.0-define-item-attributes-for-item-variants.md)
+- [BC 28.0 · Get item insights with advanced KPIs and Summary](../bc28/feature-bc28.0-get-item-insights-with-advanced-kpis-and-summary.md)

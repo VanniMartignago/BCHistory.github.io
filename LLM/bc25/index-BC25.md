@@ -1,0 +1,38 @@
+---
+majorVersion: BC25
+---
+
+# BC 25
+
+- [BC 25.0 · Auto-apply templates when synchronizing data with Dataverse](feature-bc25.0-auto-apply-templates-when-synchronizing-data-with-dataverse.md)
+- [BC 25.0 · Allow more than one user to post warehouse entries at a time](feature-bc25.0-allow-more-than-one-user-to-post-warehouse-entries-at-a-time.md)
+- [BC 25.0 · Use new reports and demo data for financial reporting](feature-bc25.0-use-new-reports-and-demo-data-for-financial-reporting.md)
+- [BC 25.0 · Stay current with Shopify connector](feature-bc25.0-stay-current-with-shopify-connector.md)
+- [BC 25.0 · Manage subscription billing and revenue and expense recognition](feature-bc25.0-manage-subscription-billing-and-revenue-and-expense-recognition.md)
+- [BC 25.0 · Add an item as a Shopify variant](feature-bc25.0-add-an-item-as-a-shopify-variant.md)
+- [BC 25.0 · Archive service management documents](feature-bc25.0-archive-service-management-documents.md)
+- [BC 25.0 · Use Excel reports for consolidation and fixed assets](feature-bc25.0-use-excel-reports-for-consolidation-and-fixed-assets.md)
+- [BC 25.0 · Synchronize product translations to Shopify](feature-bc25.0-synchronize-product-translations-to-shopify.md)
+- [BC 25.0 · Use specific prices and discounts when synchronizing prices in Shopify](feature-bc25.0-use-specific-prices-and-discounts-when-synchronizing-prices-in-shopify.md)
+- [BC 25.0 · Define shipping information for Shopify shipping fees](feature-bc25.0-define-shipping-information-for-shopify-shipping-fees.md)
+- [BC 25.0 · Add extended text to project planning lines](feature-bc25.0-add-extended-text-to-project-planning-lines.md)
+- [BC 25.0 · Export posted sales invoices to Shopify](feature-bc25.0-export-posted-sales-invoices-to-shopify.md)
+- [BC 25.0 · Manage environment updates more flexibly](feature-bc25.0-manage-environment-updates-more-flexibly.md)
+- [BC 25.1 · Change the data search method in lists (general availability)](feature-bc25.1-change-the-data-search-method-in-lists-general-availability.md)
+- [BC 25.1 · Report sustainability entries with financial reports (general availability)](feature-bc25.1-report-sustainability-entries-with-financial-reports-general-availability.md)
+- [BC 25.1 · VAT Return feature now available - Czechia (general availability)](feature-bc25.1-vat-return-feature-now-available-czechia-general-availability.md)
+- [BC 25.1 · Use new service providers in the e-documents framework (public preview)](feature-bc25.1-use-new-service-providers-in-the-e-documents-framework-public-preview.md)
+- [BC 25.2 · Do ad hoc analysis on fixed assets, projects, and services (general availability)](feature-bc25.2-do-ad-hoc-analysis-on-fixed-assets-projects-and-services-general-availability.md)
+- [BC 25.2 · E-file IRS 1099 forms without integration](feature-bc25.2-e-file-irs-1099-forms-without-integration.md)
+- [BC 25.2 · Migrate to the cloud from Dynamics SL (general availability)](feature-bc25.2-migrate-to-the-cloud-from-dynamics-sl-general-availability.md)
+- [BC 25.2 · Start using E-Documents framework localized for Germany](feature-bc25.2-start-using-e-documents-framework-localized-for-germany.md)
+- [BC 25.2 · Use the e-documents framework in the Spanish version](feature-bc25.2-use-the-e-documents-framework-in-the-spanish-version.md)
+- [BC 25.2 · E-file IRS 1099 forms without integration (public preview)](feature-bc25.2-e-file-irs-1099-forms-without-integration-public-preview.md)
+- [BC 25.2 · Start using E-Documents framework localized for Germany (public preview)](feature-bc25.2-start-using-e-documents-framework-localized-for-germany-public-preview.md)
+- [BC 25.2 · Use embedded Power BI reports out of the box (general availability)](feature-bc25.2-use-embedded-power-bi-reports-out-of-the-box-general-availability.md)
+- [BC 25.2 · Use the e-documents framework in the Spanish version (public preview)](feature-bc25.2-use-the-e-documents-framework-in-the-spanish-version-public-preview.md)
+- [BC 25.3 · Improvements to the Copilot & AI capabilities page](feature-bc25.3-improvements-to-the-copilot-ai-capabilities-page.md)
+- [BC 25.3 · Nested App Authentication for the Outlook add-in](feature-bc25.3-nested-app-authentication-for-the-outlook-add-in.md)
+- [BC 25.4 · Package resources in extensions and access from AL](feature-bc25.4-package-resources-in-extensions-and-access-from-al.md)
+- [BC 25.0 · Get list of manageable environments for Microsoft Entra apps](feature-bc25.0-get-list-of-manageable-environments-for-microsoft-entra-apps.md)
+- [BC 25.0 · Encrypt data at rest with a customer-managed encryption key](feature-bc25.0-encrypt-data-at-rest-with-a-customer-managed-encryption-key.md)

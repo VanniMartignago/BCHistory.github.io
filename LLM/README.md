@@ -4,9 +4,9 @@ Use the feature Markdown files as the knowledge source for semantic search in Co
 
 Use the indexes to browse the collection or narrow a search. The catalog files contain the full descriptions.
 
-- [Versions](index-versions.md)
-- [Product areas](index-productArea.md)
-- [Functional areas](index-functionalArea.md)
+- [Versions](index-versions.md), with an index of features in each major-version folder
+- [Product areas](index-productArea.md), with a feature index for each product area
+- [Functional areas](index-functionalArea.md), with a feature index for each functional area
 - [Countries and regions](index-countryRegion.md)
 - [Change types](index-changeType.md)
 
