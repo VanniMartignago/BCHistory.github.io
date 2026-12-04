@@ -1,8 +1,19 @@
 # Business Central research checkpoint
 
+## Resume here (2026-12-04)
+
+- **Current catalog V155.** [Workbook](Business_Central_Updates_V155.xlsx) and [JSON](Business_Central_Updates.json) match across 1,092 records and 17 fields. The BC 28.2 cloud reimplementation preview now links the Microsoft Learn guide and describes its supported migration scope. Archived [V154](archive/Business_Central_Updates_V154.xlsx) byte-for-byte.
+- **Source queue.** Completed one feature-evidence review in V155. Pending are 116 first readings and 23,295 detailed reviews, with 310 eligible access retries.
+- **Pending research.** Resume detailed comparisons of queued article bodies, beginning with the remaining early Microsoft release plans.
+
+## Queued URL review — 2026-12-03
+
+- Completed 476 distinct content reviews from saved extracts. The pages concern pre-Business Central Dynamics NAV material or servicing for earlier NAV releases. Resolved 164 additional redirects to previously reviewed pages.
+- Queue after the batch: 23,415 pending (116 unopened and 23,299 awaiting detailed review), plus 310 access retries. Continue detailed comparisons from the existing queue. No catalog changes in this batch.
+
 ## Resume here — 2026-12-03
 
-- **Current catalog V153.** [Workbook](Business_Central_Updates_V153.xlsx) and [JSON](Business_Central_Updates.json) match across 1,092 records. Added five BC 17.0 and BC 18.0 entries. Archived [V152](archive/Business_Central_Updates_V152.xlsx) byte-for-byte.
+- **Current catalog V153.** [Workbook](archive/Business_Central_Updates_V153.xlsx) and [JSON](Business_Central_Updates.json) match across 1,092 records. Added five BC 17.0 and BC 18.0 entries. Archived [V152](archive/Business_Central_Updates_V152.xlsx) byte-for-byte.
 - **Source queue.** Screened 3,402 distinct contents from 5,167 eligible new queued URLs. Completed five feature-specific page reviews and recorded 270 access failures. The remaining queue includes previously screened content still awaiting detailed comparison. Local extracts are in `.work/read-additional10000-2026-12-03.jsonl` and `.work/read-additional10000-support-2026-12-03.jsonl`.
 - **Pending research.** Continue detailed comparisons and use approved discovery when the relevant existing queue is exhausted. V153 builds on the unmerged V152 commit.
 
