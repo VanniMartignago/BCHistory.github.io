@@ -1,0 +1,248 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "Business Central History",
+    "version": "1.0"
+  },
+  "host": "catalog.example.com",
+  "basePath": "/",
+  "schemes": [
+    "https"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/catalog": {
+      "get": {
+        "operationId": "QueryCatalog",
+        "summary": "Query Business Central History",
+        "description": "Count, group or list catalog features matching combined filters.",
+        "parameters": [
+          {
+            "name": "mode",
+            "in": "query",
+            "type": "string",
+            "description": "count returns total, group returns breakdowns, list returns paginated records."
+          },
+          {
+            "name": "groupBy",
+            "in": "query",
+            "type": "string",
+            "description": "Catalog filter field to group by. Use with mode=group."
+          },
+          {
+            "name": "fromVersion",
+            "in": "query",
+            "type": "string",
+            "description": "Inclusive lower bound, as major or major.minor."
+          },
+          {
+            "name": "toVersion",
+            "in": "query",
+            "type": "string",
+            "description": "Inclusive upper bound, as major or major.minor."
+          },
+          {
+            "name": "text",
+            "in": "query",
+            "type": "string",
+            "description": "Words to match in English catalog titles and descriptions."
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "type": "integer",
+            "description": "Page size from 1 to 100. Default 20."
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "type": "integer",
+            "description": "Offset for the next page. Default 0."
+          },
+          {
+            "name": "majorVersion",
+            "in": "query",
+            "type": "string",
+            "description": "Filter by majorVersion. Separate alternatives with commas."
+          },
+          {
+            "name": "minorVersion",
+            "in": "query",
+            "type": "string",
+            "description": "Filter by minorVersion. Separate alternatives with commas."
+          },
+          {
+            "name": "releaseWave",
+            "in": "query",
+            "type": "string",
+            "description": "Filter by releaseWave. Separate alternatives with commas."
+          },
+          {
+            "name": "productArea",
+            "in": "query",
+            "type": "string",
+            "description": "Filter by productArea. Separate alternatives with commas."
+          },
+          {
+            "name": "countryRegion",
+            "in": "query",
+            "type": "string",
+            "description": "Filter by countryRegion. Separate alternatives with commas."
+          },
+          {
+            "name": "functionalArea",
+            "in": "query",
+            "type": "string",
+            "description": "Filter by functionalArea. Separate alternatives with commas."
+          },
+          {
+            "name": "releaseStatus",
+            "in": "query",
+            "type": "string",
+            "description": "Filter by releaseStatus. Separate alternatives with commas."
+          },
+          {
+            "name": "cloud",
+            "in": "query",
+            "type": "string",
+            "description": "Filter by cloud. Separate alternatives with commas."
+          },
+          {
+            "name": "onPrem",
+            "in": "query",
+            "type": "string",
+            "description": "Filter by onPrem. Separate alternatives with commas."
+          },
+          {
+            "name": "changeType",
+            "in": "query",
+            "type": "string",
+            "description": "Filter by changeType. Separate alternatives with commas."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Query result",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "total": {
+                  "type": "integer"
+                },
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "majorVersion": {
+                        "type": "string",
+                        "x-nullable": true
+                      },
+                      "minorVersion": {
+                        "type": "string",
+                        "x-nullable": true
+                      },
+                      "releaseWave": {
+                        "type": "string",
+                        "x-nullable": true
+                      },
+                      "productArea": {
+                        "type": "string",
+                        "x-nullable": true
+                      },
+                      "countryRegion": {
+                        "type": "string",
+                        "x-nullable": true
+                      },
+                      "functionalArea": {
+                        "type": "string",
+                        "x-nullable": true
+                      },
+                      "releaseStatus": {
+                        "type": "string",
+                        "x-nullable": true
+                      },
+                      "cloud": {
+                        "type": "string",
+                        "x-nullable": true
+                      },
+                      "onPrem": {
+                        "type": "string",
+                        "x-nullable": true
+                      },
+                      "changeType": {
+                        "type": "string",
+                        "x-nullable": true
+                      },
+                      "feature": {
+                        "type": "string",
+                        "x-nullable": true
+                      },
+                      "description": {
+                        "type": "string",
+                        "x-nullable": true
+                      },
+                      "previewDate": {
+                        "type": "string",
+                        "x-nullable": true
+                      },
+                      "gaDate": {
+                        "type": "string",
+                        "x-nullable": true
+                      },
+                      "primarySource": {
+                        "type": "string",
+                        "x-nullable": true
+                      },
+                      "officialDocumentation": {
+                        "type": "string",
+                        "x-nullable": true
+                      },
+                      "blogSource": {
+                        "type": "string",
+                        "x-nullable": true
+                      }
+                    }
+                  }
+                },
+                "groups": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "value": {
+                        "type": "string",
+                        "x-nullable": true
+                      },
+                      "total": {
+                        "type": "integer"
+                      }
+                    }
+                  }
+                },
+                "nextOffset": {
+                  "type": "integer",
+                  "x-nullable": true
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid query",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "error": {
+                  "type": "string",
+                  "x-nullable": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

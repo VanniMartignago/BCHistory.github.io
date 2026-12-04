@@ -12,6 +12,8 @@ Use the indexes to browse the collection or narrow a search. The catalog files c
 
 See the [search instructions](AGENTS.md) and the [knowledge base update instructions](UPDATE.md).
 
+For Copilot Studio, use the [Copilot agent instructions](COPILOT.md) and the [Power Automate setup guide](POWER_AUTOMATE.md). A [hosted API](QUERY.md) is also available for environments that use custom connectors.
+
 ## Example questions
 
 - «Mi serve la fatturazione elettronica per la Germania. Da quale versione è disponibile?» Search for German localization, invoicing and e-documents. Check the applicable workflow and use its release and availability metadata.
