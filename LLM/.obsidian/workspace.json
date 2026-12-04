@@ -1,0 +1,219 @@
+{
+  "main": {
+    "id": "74bc7b919d0fca90",
+    "type": "split",
+    "children": [
+      {
+        "id": "da3bf8c1e362d82b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5d0fe19d8f3ccd10",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "bc25/feature-bc25.4-package-resources-in-extensions-and-access-from-al.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "feature-bc25.4-package-resources-in-extensions-and-access-from-al"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a98aa8e92bae0d3b",
+    "type": "split",
+    "children": [
+      {
+        "id": "d919e2eedad09f11",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "36786b4385089c6d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Esplora file"
+            }
+          },
+          {
+            "id": "b2f0169561cdc25b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Ricerca"
+            }
+          },
+          {
+            "id": "93591c5dd6a07e6e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Segnalibri"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "cac3ec63b34cad59",
+    "type": "split",
+    "children": [
+      {
+        "id": "97d1d0f17fb73a55",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e70f8156d318f128",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Riferimenti"
+            }
+          },
+          {
+            "id": "d4456fa1747f7e7d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Collegamenti in uscita"
+            }
+          },
+          {
+            "id": "a0c048b7909d7677",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etichette"
+            }
+          },
+          {
+            "id": "2dad50b0d377355b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Tutte le proprietà"
+            }
+          },
+          {
+            "id": "a3dbcb5fd81eb195",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Struttura"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Apri selettore rapido": false,
+      "graph:Apri vista grafo": false,
+      "canvas:Crea nuova lavagna": false,
+      "daily-notes:Apri nota giornaliera": false,
+      "templates:Inserisci modello": false,
+      "command-palette:Apri riquadro comandi": false,
+      "bases:Crea nuova Base": false
+    }
+  },
+  "active": "5d0fe19d8f3ccd10",
+  "lastOpenFiles": [
+    "index-productArea.md",
+    "index-functionalArea.md",
+    "index-changeType.md",
+    "README.md",
+    "bc27/index-BC27.md",
+    "productArea/index-application.md",
+    "productArea/index-application-lifecycle-management.md",
+    "productArea/index-administration.md",
+    "bc17/feature-bc17.6-import-and-export-configuration-packages-with-special-characters-in-field-names.md",
+    "functionalArea/index-warehouse-management.md",
+    "functionalArea/index-workflow.md",
+    "functionalArea/index-sustainability.md",
+    "functionalArea/index-user-interface.md",
+    "functionalArea/index-subscription-billing.md",
+    "functionalArea/index-supply-chain-management.md",
+    "functionalArea/index-service-management.md",
+    "functionalArea/index-sales.md",
+    "functionalArea/index-reporting-and-analytics.md",
+    "functionalArea/index-relationship-management.md",
+    "functionalArea/index-quality-management.md",
+    "functionalArea/index-purchasing.md",
+    "functionalArea/index-project-management.md",
+    "functionalArea/index-payables.md",
+    "functionalArea/index-planning.md",
+    "functionalArea/index-manufacturing.md",
+    "functionalArea/index-inventory.md",
+    "functionalArea",
+    "productArea"
+  ]
+}
