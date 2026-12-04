@@ -1,8 +1,12 @@
 # Business Central research checkpoint
 
+## V156 — English workbook headers
+
+- [Current workbook](Business_Central_Updates_V156.xlsx) and JSON match across 1,092 records. Standardized the English column headers in both worksheets and archived V155 unchanged.
+
 ## Resume here (2026-12-04)
 
-- **Current catalog V155.** [Workbook](Business_Central_Updates_V155.xlsx) and [JSON](Business_Central_Updates.json) match across 1,092 records and 17 fields. The BC 28.2 cloud reimplementation preview now links the Microsoft Learn guide and describes its supported migration scope. Archived [V154](archive/Business_Central_Updates_V154.xlsx) byte-for-byte.
+- **Current catalog V155.** [Workbook](archive/Business_Central_Updates_V155.xlsx) and [JSON](Business_Central_Updates.json) match across 1,092 records and 17 fields. The BC 28.2 cloud reimplementation preview now links the Microsoft Learn guide and describes its supported migration scope. Archived [V154](archive/Business_Central_Updates_V154.xlsx) byte-for-byte.
 - **Source queue.** Completed one feature-evidence review in V155. Pending are 116 first readings and 23,295 detailed reviews, with 310 eligible access retries.
 - **Pending research.** Resume detailed comparisons of queued article bodies, beginning with the remaining early Microsoft release plans.
 
