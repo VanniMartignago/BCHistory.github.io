@@ -12356,19 +12356,21 @@
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/use-find-function-role-explorer",
-    "scanDate": null,
+    "scanDate": "2026-12-04",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Content screened in the second December 3 batch. Detailed review remains queued.",
-    "httpStatus": 200
+    "status": "processed",
+    "scope": "Resolved legacy URL to the reviewed Microsoft release-plan article.",
+    "httpStatus": 200,
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/use-find-function-role-explorer"
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/use-resources-purchase-documents",
-    "scanDate": null,
+    "scanDate": "2026-12-04",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Content screened in the second December 3 batch. Detailed review remains queued.",
-    "httpStatus": 200
+    "status": "processed",
+    "scope": "Resolved legacy URL to the reviewed Microsoft release-plan article.",
+    "httpStatus": 200,
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/use-resources-purchase-documents"
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/finance-operations-crossapp-capabilities/tables-customers-adls-gen2-data-lake",
@@ -12429,11 +12431,12 @@
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/consolidation-file-format-support-fo",
-    "scanDate": null,
+    "scanDate": "2026-12-04",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Content screened in the second December 3 batch. Detailed review remains queued.",
-    "httpStatus": 200
+    "status": "processed",
+    "scope": "Resolved legacy URL to the reviewed Microsoft release-plan article.",
+    "httpStatus": 200,
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/consolidation-file-format-support-fo"
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/data-audit-system-fields-are-added-every-table",
@@ -256681,5 +256684,32 @@
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "scope": "Verified the documented release, deployment scope where stated, and catalog entry in V153."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/use-find-function-role-explorer",
+    "status": "processed",
+    "scanDate": "2026-12-04",
+    "lastAttemptDate": "2026-12-03",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/use-find-function-role-explorer",
+    "scope": "Verified Microsoft release-plan evidence for Search for features in Role Explorer; updated the existing V154 record."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/use-resources-purchase-documents",
+    "status": "processed",
+    "scanDate": "2026-12-04",
+    "lastAttemptDate": "2026-12-03",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/use-resources-purchase-documents",
+    "scope": "Verified Microsoft release-plan evidence for Use resources in purchase documents; updated the existing V154 record."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/consolidation-file-format-support-fo",
+    "status": "processed",
+    "scanDate": "2026-12-04",
+    "lastAttemptDate": "2026-12-03",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/consolidation-file-format-support-fo",
+    "scope": "Verified Microsoft release-plan evidence for Export consolidation files for Dynamics 365 Finance; updated the existing V154 record."
   }
 ]

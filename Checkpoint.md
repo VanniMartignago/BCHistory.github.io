@@ -1,5 +1,11 @@
 # Business Central research checkpoint
 
+## Resume here — 2026-12-04
+
+- **V154.** [Workbook](Business_Central_Updates_V154.xlsx) and [JSON](Business_Central_Updates.json) match across 1,092 records. Updated three existing entries with feature-specific Microsoft release-plan evidence.
+- **Source queue.** Completed three distinct canonical content reviews using saved article bodies. Resolved three legacy aliases separately. The prior December 3 queue review is included as earlier work. Queue: 23,412 pending (116 first access and 23,296 content review), plus 310 retries.
+- **Pending research.** The 2,500-review target was not reached. Continue comparing queued article bodies, beginning with the remaining early Microsoft release plans.
+
 ## Queued URL review — 2026-12-03
 
 - Completed 476 distinct content reviews from saved extracts. The pages concern pre-Business Central Dynamics NAV material or servicing for earlier NAV releases. Resolved 164 additional redirects to previously reviewed pages.
@@ -7,7 +13,7 @@
 
 ## Resume here — 2026-12-03
 
-- **Current catalog V153.** [Workbook](Business_Central_Updates_V153.xlsx) and [JSON](Business_Central_Updates.json) match across 1,092 records. Added five BC 17.0 and BC 18.0 entries. Archived [V152](archive/Business_Central_Updates_V152.xlsx) byte-for-byte.
+- **Current catalog V153.** [Workbook](archive/Business_Central_Updates_V153.xlsx) and [JSON](Business_Central_Updates.json) match across 1,092 records. Added five BC 17.0 and BC 18.0 entries. Archived [V152](archive/Business_Central_Updates_V152.xlsx) byte-for-byte.
 - **Source queue.** Screened 3,402 distinct contents from 5,167 eligible new queued URLs. Completed five feature-specific page reviews and recorded 270 access failures. The remaining queue includes previously screened content still awaiting detailed comparison. Local extracts are in `.work/read-additional10000-2026-12-03.jsonl` and `.work/read-additional10000-support-2026-12-03.jsonl`.
 - **Pending research.** Continue detailed comparisons and use approved discovery when the relevant existing queue is exhausted. V153 builds on the unmerged V152 commit.
 
