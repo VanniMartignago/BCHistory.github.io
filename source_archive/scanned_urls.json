@@ -66288,10 +66288,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-bc14-reimplementation",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Retrieved page and extracted relevant links. Feature-level evidence review remains open. Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "scanDate": "2026-12-04",
+    "lastAttemptDate": "2026-12-04",
+    "status": "processed",
+    "scope": "Verified the Business Central 14 cloud reimplementation tool in preview and linked the documentation to the existing BC 28.2 feature in V155.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-data",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/d6a9b3da7c60f2e34661eb181fbf4cb2b2a57559071143d0478067cd3715c62b.json"

@@ -1,10 +1,10 @@
 # Business Central research checkpoint
 
-## Resume here — 2026-12-04
+## Resume here (2026-12-04)
 
-- **V154.** [Workbook](Business_Central_Updates_V154.xlsx) and [JSON](Business_Central_Updates.json) match across 1,092 records. Updated three existing entries with feature-specific Microsoft release-plan evidence.
-- **Source queue.** Completed three distinct canonical content reviews using saved article bodies. Resolved three legacy aliases separately. The prior December 3 queue review is included as earlier work. Queue: 23,412 pending (116 first access and 23,296 content review), plus 310 retries.
-- **Pending research.** The 2,500-review target was not reached. Continue comparing queued article bodies, beginning with the remaining early Microsoft release plans.
+- **Current catalog V155.** [Workbook](Business_Central_Updates_V155.xlsx) and [JSON](Business_Central_Updates.json) match across 1,092 records and 17 fields. The BC 28.2 cloud reimplementation preview now links the Microsoft Learn guide and describes its supported migration scope. Archived [V154](archive/Business_Central_Updates_V154.xlsx) byte-for-byte.
+- **Source queue.** Completed one feature-evidence review in V155. Pending are 116 first readings and 23,295 detailed reviews, with 310 eligible access retries.
+- **Pending research.** Resume detailed comparisons of queued article bodies, beginning with the remaining early Microsoft release plans.
 
 ## Queued URL review — 2026-12-03
 
