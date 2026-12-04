@@ -11,7 +11,7 @@ Use the individual feature Markdown files in the major-version folders, such as 
 
 ## Format search results
 
-Present the most relevant matches in a compact Markdown table. Use the catalog title and write one short sentence in the user's language explaining what the feature enables.
+For explanatory results, present the most relevant matches in a compact Markdown table. Use the catalog title and write one short sentence in the user's language explaining what the feature enables.
 
 | Feature title | BC version | Short description | Sources |
 | --- | --- | --- | --- |
