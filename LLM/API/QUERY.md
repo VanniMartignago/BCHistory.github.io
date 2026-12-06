@@ -4,11 +4,11 @@ The catalog action reads the local JSON on the server. It returns counts, groupe
 
 ## Connect the action
 
-1. Deploy `LLM/query.py` as a WSGI application using `query:application` and deploy `Business_Central_Updates.json` in the parent folder of `LLM/`. Serve the application at an HTTPS endpoint reachable from Copilot Studio.
+1. Deploy `LLM/API/query.py` as a WSGI application using `LLM.API.query:application` from the repository root and deploy `Business_Central_Updates.json` in the parent folder of `LLM/`. Serve the application at an HTTPS endpoint reachable from Copilot Studio.
 2. In [catalog-api.json](catalog-api.json), replace `catalog.example.com` with that endpoint's host. Import the Swagger definition as a custom connector in Power Platform and add **Query Business Central History** as a tool in the agent.
 3. Use the feature Markdown folders as the semantic knowledge source. Adapt the [Copilot instructions](COPILOT.md) to the connector fields and pagination described below.
 
-The GitHub Pages site serves static files. The query service needs its own runtime. For a local test, run `python3 LLM/query.py` and open the query below.
+The GitHub Pages site serves static files. The query service needs its own runtime. For a local test, run `python3 LLM/API/query.py` and open the query below.
 
 ```sh
 curl -G http://127.0.0.1:8765/catalog \

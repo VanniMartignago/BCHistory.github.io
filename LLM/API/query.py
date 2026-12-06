@@ -1,4 +1,4 @@
-"""Read-only catalog query endpoint. Run with python3 LLM/query.py locally."""
+"""Read-only catalog query endpoint. Run with python3 LLM/API/query.py locally."""
 
 import json
 import re
@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib.parse import parse_qs
 from wsgiref.simple_server import make_server
 
-CATALOG = Path(__file__).resolve().parents[1] / "Business_Central_Updates.json"
+CATALOG = Path(__file__).resolve().parents[2] / "Business_Central_Updates.json"
 FILTERS = (
     "majorVersion", "minorVersion", "releaseWave", "productArea", "countryRegion",
     "functionalArea", "releaseStatus", "cloud", "onPrem", "changeType",
