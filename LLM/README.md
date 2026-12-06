@@ -12,7 +12,7 @@ Use the indexes to browse the collection or narrow a search. The catalog files c
 
 See the [search instructions](AGENTS.md) and the [knowledge base update instructions](UPDATE.md).
 
-For Copilot Studio, use the [Copilot agent instructions](COPILOT.md) and the [Power Automate setup guide](POWER_AUTOMATE.md). A [hosted API](QUERY.md) is also available for environments that use custom connectors.
+For Copilot Studio, use the [Copilot agent instructions](API/COPILOT.md) and the [Power Automate setup guide](API/POWER_AUTOMATE.md). A [hosted API](API/QUERY.md) is also available for environments that use custom connectors.
 
 ## Example questions
 
