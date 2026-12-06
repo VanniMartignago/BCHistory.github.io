@@ -1,8 +1,18 @@
 # Business Central research checkpoint
 
+## Resume here — 2026-12-06
+
+- **V158.** [Workbook](Business_Central_Updates_V158.xlsx) and JSON match across 1,099 records. Added three client enhancements and updated Company Hub with its official release evidence.
+- **Queue.** Four canonical Microsoft articles fully reviewed and four legacy redirects resolved separately. Pending: 116 first readings and 23,287 detailed reviews, plus 310 eligible retries. Continue the detailed comparison of the early Microsoft release plans.
+
+## Resume here — 2026-12-05
+
+- **V157.** [Workbook](archive/Business_Central_Updates_V157.xlsx) and JSON match across 1,096 records. Added four BC 16.0 enhancements.
+- **Queue.** Four canonical Microsoft articles fully reviewed and four legacy redirects resolved separately. Pending: 116 first readings and 23,291 detailed reviews, plus 310 eligible retries. Continue the detailed comparison of the early Microsoft release plans.
+
 ## V156 — English workbook headers
 
-- [Current workbook](Business_Central_Updates_V156.xlsx) and JSON match across 1,092 records. Standardized the English column headers in both worksheets and archived V155 unchanged.
+- [Current workbook](archive/Business_Central_Updates_V156.xlsx) and JSON match across 1,092 records. Standardized the English column headers in both worksheets and archived V155 unchanged.
 
 ## Resume here (2026-12-04)
 
