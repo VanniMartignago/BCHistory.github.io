@@ -1,8 +1,12 @@
 # Business Central research checkpoint
 
+## V160 — Minor release convention
+
+- [Workbook](Business_Central_Updates_V160.xlsx) and JSON match across 1,103 records. Assigned major.0 to 31 entries without a documented minor. Verify the exact minor when evidence becomes available.
+
 ## Resume here — 2026-12-07
 
-- **V159.** [Workbook](Business_Central_Updates_V159.xlsx) and JSON match across 1,103 records. Added four BC 16.0 enhancements and updated Cancel sessions with its official release evidence.
+- **V159.** [Workbook](archive/Business_Central_Updates_V159.xlsx) and JSON match across 1,103 records. Added four BC 16.0 enhancements and updated Cancel sessions with its official release evidence.
 - **Queue.** Five canonical Microsoft articles fully reviewed and five legacy redirects resolved separately. Pending: 116 first readings and 23,282 detailed reviews, plus 310 eligible retries. Continue the detailed comparison of the early Microsoft release plans.
 
 ## Resume here — 2026-12-06

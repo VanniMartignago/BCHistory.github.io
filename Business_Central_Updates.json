@@ -6271,7 +6271,7 @@
   },
   {
     "majorVersion": "21",
-    "minorVersion": null,
+    "minorVersion": "21.0",
     "releaseWave": "2022 release wave 2",
     "productArea": "Administration",
     "countryRegion": null,
@@ -6290,7 +6290,7 @@
   },
   {
     "majorVersion": "21",
-    "minorVersion": null,
+    "minorVersion": "21.0",
     "releaseWave": "2022 release wave 2",
     "productArea": "Administration",
     "countryRegion": null,
@@ -6309,7 +6309,7 @@
   },
   {
     "majorVersion": "21",
-    "minorVersion": null,
+    "minorVersion": "21.0",
     "releaseWave": "2022 release wave 2",
     "productArea": "Administration",
     "countryRegion": null,
@@ -6328,7 +6328,7 @@
   },
   {
     "majorVersion": "21",
-    "minorVersion": null,
+    "minorVersion": "21.0",
     "releaseWave": "2022 release wave 2",
     "productArea": "Administration",
     "countryRegion": null,
@@ -6347,7 +6347,7 @@
   },
   {
     "majorVersion": "21",
-    "minorVersion": null,
+    "minorVersion": "21.0",
     "releaseWave": "2022 release wave 2",
     "productArea": "Administration",
     "countryRegion": null,
@@ -9178,7 +9178,7 @@
   },
   {
     "majorVersion": "24",
-    "minorVersion": null,
+    "minorVersion": "24.0",
     "releaseWave": "2024 release wave 1",
     "productArea": "Adapt faster with Power Platform",
     "countryRegion": null,
@@ -9197,7 +9197,7 @@
   },
   {
     "majorVersion": "24",
-    "minorVersion": null,
+    "minorVersion": "24.0",
     "releaseWave": "2024 release wave 1",
     "productArea": "Copilot and agents",
     "countryRegion": null,
@@ -9216,7 +9216,7 @@
   },
   {
     "majorVersion": "24",
-    "minorVersion": null,
+    "minorVersion": "24.0",
     "releaseWave": "2024 release wave 1",
     "productArea": "Copilot and agents",
     "countryRegion": null,
@@ -9235,7 +9235,7 @@
   },
   {
     "majorVersion": "24",
-    "minorVersion": null,
+    "minorVersion": "24.0",
     "releaseWave": "2024 release wave 1",
     "productArea": "Development",
     "countryRegion": null,
@@ -9254,7 +9254,7 @@
   },
   {
     "majorVersion": "24",
-    "minorVersion": null,
+    "minorVersion": "24.0",
     "releaseWave": "2024 release wave 1",
     "productArea": "Copilot and agents",
     "countryRegion": null,
@@ -9273,7 +9273,7 @@
   },
   {
     "majorVersion": "24",
-    "minorVersion": null,
+    "minorVersion": "24.0",
     "releaseWave": "2024 release wave 1",
     "productArea": "Copilot and agents",
     "countryRegion": null,
@@ -9292,7 +9292,7 @@
   },
   {
     "majorVersion": "24",
-    "minorVersion": null,
+    "minorVersion": "24.0",
     "releaseWave": "2024 release wave 1",
     "productArea": "Governance and administration",
     "countryRegion": null,
@@ -9311,7 +9311,7 @@
   },
   {
     "majorVersion": "24",
-    "minorVersion": null,
+    "minorVersion": "24.0",
     "releaseWave": "2024 release wave 1",
     "productArea": "Governance and administration",
     "countryRegion": null,
@@ -9330,7 +9330,7 @@
   },
   {
     "majorVersion": "24",
-    "minorVersion": null,
+    "minorVersion": "24.0",
     "releaseWave": "2024 release wave 1",
     "productArea": "Adapt faster with Power Platform",
     "countryRegion": null,
@@ -9919,7 +9919,7 @@
   },
   {
     "majorVersion": "25",
-    "minorVersion": null,
+    "minorVersion": "25.0",
     "releaseWave": "2024 release wave 2",
     "productArea": "Administration",
     "countryRegion": null,
@@ -9938,7 +9938,7 @@
   },
   {
     "majorVersion": "25",
-    "minorVersion": null,
+    "minorVersion": "25.0",
     "releaseWave": "2024 release wave 2",
     "productArea": "Administration",
     "countryRegion": null,
@@ -17538,7 +17538,7 @@
   },
   {
     "majorVersion": "29",
-    "minorVersion": null,
+    "minorVersion": "29.0",
     "releaseWave": "2026 release wave 2",
     "productArea": null,
     "countryRegion": null,
@@ -17576,7 +17576,7 @@
   },
   {
     "majorVersion": "30",
-    "minorVersion": null,
+    "minorVersion": "30.0",
     "releaseWave": "2027 release wave 1",
     "productArea": "Country/region",
     "countryRegion": "United States",
@@ -17595,7 +17595,7 @@
   },
   {
     "majorVersion": "30",
-    "minorVersion": null,
+    "minorVersion": "30.0",
     "releaseWave": "2027 release wave 1",
     "productArea": "Country/region",
     "countryRegion": "United States",
@@ -17614,7 +17614,7 @@
   },
   {
     "majorVersion": "30",
-    "minorVersion": null,
+    "minorVersion": "30.0",
     "releaseWave": "2027 release wave 1",
     "productArea": "Country/region",
     "countryRegion": "Australia",
@@ -17633,7 +17633,7 @@
   },
   {
     "majorVersion": "30",
-    "minorVersion": null,
+    "minorVersion": "30.0",
     "releaseWave": "2027 release wave 1",
     "productArea": "Country/region",
     "countryRegion": "United Kingdom",
@@ -17671,7 +17671,7 @@
   },
   {
     "majorVersion": "29",
-    "minorVersion": null,
+    "minorVersion": "29.0",
     "releaseWave": "2026 release wave 2",
     "productArea": null,
     "countryRegion": null,
@@ -18830,7 +18830,7 @@
   },
   {
     "majorVersion": "21",
-    "minorVersion": null,
+    "minorVersion": "21.0",
     "releaseWave": "2022 release wave 2",
     "productArea": "Application",
     "countryRegion": null,
@@ -19989,7 +19989,7 @@
   },
   {
     "majorVersion": "28",
-    "minorVersion": null,
+    "minorVersion": "28.0",
     "releaseWave": "2026 release wave 1",
     "productArea": "Reporting and data analysis",
     "countryRegion": null,
@@ -20008,7 +20008,7 @@
   },
   {
     "majorVersion": "28",
-    "minorVersion": null,
+    "minorVersion": "28.0",
     "releaseWave": "2026 release wave 1",
     "productArea": "Reporting and data analysis",
     "countryRegion": null,
@@ -20483,7 +20483,7 @@
   },
   {
     "majorVersion": "14",
-    "minorVersion": null,
+    "minorVersion": "14.0",
     "releaseWave": "Spring 2019",
     "productArea": "Application enhancements",
     "countryRegion": null,
@@ -20502,7 +20502,7 @@
   },
   {
     "majorVersion": "14",
-    "minorVersion": null,
+    "minorVersion": "14.0",
     "releaseWave": "Spring 2019",
     "productArea": "Application enhancements",
     "countryRegion": null,
@@ -20521,7 +20521,7 @@
   },
   {
     "majorVersion": "14",
-    "minorVersion": null,
+    "minorVersion": "14.0",
     "releaseWave": "Spring 2019",
     "productArea": "Application enhancements",
     "countryRegion": null,
@@ -20540,7 +20540,7 @@
   },
   {
     "majorVersion": "14",
-    "minorVersion": null,
+    "minorVersion": "14.0",
     "releaseWave": "Spring 2019",
     "productArea": "Development",
     "countryRegion": null,
@@ -20559,7 +20559,7 @@
   },
   {
     "majorVersion": "14",
-    "minorVersion": null,
+    "minorVersion": "14.0",
     "releaseWave": "Spring 2019",
     "productArea": "Application enhancements",
     "countryRegion": null,
@@ -20578,7 +20578,7 @@
   },
   {
     "majorVersion": "29",
-    "minorVersion": null,
+    "minorVersion": "29.0",
     "releaseWave": "2026 release wave 2",
     "productArea": "Copilot and agents",
     "countryRegion": null,
