@@ -1,5 +1,11 @@
 # Business Central research checkpoint
 
+## 500-URL review batch — 2026-12-08
+
+- Completed 500 distinct canonical reviews across the batch. V164 recorded the first three feature-specific release-plan reviews. This checkpoint adds 497 Microsoft Learn object references compared against the catalog from saved full-text extracts.
+- The 497 object references supplied no scoped release-change evidence for a catalog update. References with lifecycle indicators or catalog candidates remain queued for deeper comparison.
+- V164 remains current. Excel and JSON match on 1,109 features. Pending: 116 first readings and 22,768 evidence reviews, plus 310 eligible retries.
+
 ## Resume here — 2026-12-08
 
 - **V164.** [Workbook](Business_Central_Updates_V164.xlsx) and JSON match across 1,109 records. Updated three existing BC 17 records with feature-specific Microsoft release evidence.
