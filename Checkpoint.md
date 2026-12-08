@@ -2,7 +2,12 @@
 
 ## Resume here — 2026-12-08
 
-- **V162.** [Workbook](Business_Central_Updates_V162.xlsx) and JSON match across 1,107 records. Added three BC 16.0 enhancements and updated three existing records with primary Microsoft evidence.
+- **V163.** [Workbook](Business_Central_Updates_V163.xlsx) and JSON match across 1,109 records. Added two BC 17.0 features and updated two existing records with official release evidence.
+- **Queue.** Four canonical Microsoft articles fully reviewed and four legacy redirects resolved separately. Pending: 116 first readings and 23,268 detailed reviews, plus 310 eligible retries. Continue the detailed comparison of the early Microsoft release plans.
+
+## Resume here — 2026-12-08
+
+- **V162.** [Workbook](archive/Business_Central_Updates_V162.xlsx) and JSON match across 1,107 records. Added three BC 16.0 enhancements and updated three existing records with primary Microsoft evidence.
 - **Queue.** Six canonical Microsoft articles fully reviewed and six legacy redirects resolved separately. Pending: 116 first readings and 23,272 detailed reviews, plus 310 eligible retries. Continue the detailed comparison of the early Microsoft release plans.
 
 ## Resume here — 2026-12-08

@@ -12436,11 +12436,12 @@
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/check-financial-journals-background",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Content screened in the second December 3 batch. Detailed review remains queued.",
-    "httpStatus": 200
+    "status": "processed",
+    "scope": "Legacy redirect to the verified Microsoft release-plan article.",
+    "httpStatus": 200,
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/check-financial-journals-background"
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/code-documentation-comments",
@@ -12462,11 +12463,12 @@
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/data-audit-system-fields-are-added-every-table",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Content screened in the second December 3 batch. Detailed review remains queued.",
-    "httpStatus": 200
+    "status": "processed",
+    "scope": "Legacy redirect to the verified Microsoft release-plan article.",
+    "httpStatus": 200,
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/data-audit-system-fields-are-added-every-table"
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/delete-extension-data",
@@ -12478,11 +12480,12 @@
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/developers-emit-telemetry-application-insights-al-code",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Content screened in the second December 3 batch. Detailed review remains queued.",
-    "httpStatus": 200
+    "status": "processed",
+    "scope": "Legacy redirect to the verified Microsoft release-plan article.",
+    "httpStatus": 200,
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/developers-emit-telemetry-application-insights-al-code"
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/easier-choose-right-role-center",
@@ -12527,11 +12530,12 @@
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/performance-regression-application-benchmark-tools",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Content screened in the second December 3 batch. Detailed review remains queued.",
-    "httpStatus": 200
+    "status": "processed",
+    "scope": "Legacy redirect to the verified Microsoft release-plan article.",
+    "httpStatus": 200,
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/performance-regression-application-benchmark-tools"
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/planned-features",
@@ -256940,6 +256944,42 @@
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/migrate-data-business-central-14.x-on-premises-business-central-15.x-online",
+    "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/performance-regression-application-benchmark-tools",
+    "status": "processed",
+    "scanDate": "2026-12-08",
+    "lastAttemptDate": "2026-12-03",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/performance-regression-application-benchmark-tools",
+    "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/developers-emit-telemetry-application-insights-al-code",
+    "status": "processed",
+    "scanDate": "2026-12-08",
+    "lastAttemptDate": "2026-12-03",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/developers-emit-telemetry-application-insights-al-code",
+    "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/data-audit-system-fields-are-added-every-table",
+    "status": "processed",
+    "scanDate": "2026-12-08",
+    "lastAttemptDate": "2026-12-03",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/data-audit-system-fields-are-added-every-table",
+    "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/check-financial-journals-background",
+    "status": "processed",
+    "scanDate": "2026-12-08",
+    "lastAttemptDate": "2026-12-03",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/check-financial-journals-background",
     "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
   }
 ]
