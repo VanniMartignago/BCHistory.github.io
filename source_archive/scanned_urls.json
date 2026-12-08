@@ -12182,11 +12182,12 @@
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/al-interfaces",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Content screened in the second December 3 batch. Detailed review remains queued.",
-    "httpStatus": 200
+    "status": "processed",
+    "scope": "Legacy redirect to the verified Microsoft release-plan article.",
+    "httpStatus": 200,
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/al-interfaces"
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/business-central-integration-common-data-service",
@@ -12207,11 +12208,12 @@
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/enable-non-interactive-printing-advanced-printer-selection",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Content screened in the second December 3 batch. Detailed review remains queued.",
-    "httpStatus": 200
+    "status": "processed",
+    "scope": "Legacy redirect to the verified Microsoft release-plan article.",
+    "httpStatus": 200,
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/enable-non-interactive-printing-advanced-printer-selection"
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/extend-listplus-pages-previously-based-date-virtual-table",
@@ -12223,11 +12225,12 @@
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/import-profiles-ui-customizations",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Content screened in the second December 3 batch. Detailed review remains queued.",
-    "httpStatus": 200
+    "status": "processed",
+    "scope": "Legacy redirect to the verified Microsoft release-plan article.",
+    "httpStatus": 200,
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/import-profiles-ui-customizations"
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/improved-load-time-pages",
@@ -12359,11 +12362,12 @@
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/telemetry-azure-application-insights-partners",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Content screened in the second December 3 batch. Detailed review remains queued.",
-    "httpStatus": 200
+    "status": "processed",
+    "scope": "Legacy redirect to the verified Microsoft release-plan article.",
+    "httpStatus": 200,
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/telemetry-azure-application-insights-partners"
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/use-find-function-role-explorer",
@@ -256840,6 +256844,42 @@
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/ability-view-list-sessions-cancel-one-or-more-them",
+    "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/telemetry-azure-application-insights-partners",
+    "status": "processed",
+    "scanDate": "2026-12-08",
+    "lastAttemptDate": "2026-12-03",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/telemetry-azure-application-insights-partners",
+    "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/import-profiles-ui-customizations",
+    "status": "processed",
+    "scanDate": "2026-12-08",
+    "lastAttemptDate": "2026-12-03",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/import-profiles-ui-customizations",
+    "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/enable-non-interactive-printing-advanced-printer-selection",
+    "status": "processed",
+    "scanDate": "2026-12-08",
+    "lastAttemptDate": "2026-12-03",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/enable-non-interactive-printing-advanced-printer-selection",
+    "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/al-interfaces",
+    "status": "processed",
+    "scanDate": "2026-12-08",
+    "lastAttemptDate": "2026-12-03",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/al-interfaces",
     "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
   }
 ]
