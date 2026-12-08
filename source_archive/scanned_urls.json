@@ -12566,19 +12566,21 @@
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/support-unlimited-number-production-sandbox-environments",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Content screened in the second December 3 batch. Detailed review remains queued.",
-    "httpStatus": 200
+    "status": "processed",
+    "scope": "Legacy redirect to the verified Microsoft release-plan article.",
+    "httpStatus": 200,
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/support-unlimited-number-production-sandbox-environments"
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/use-copy-journal-function-general-journals-gl-registers-when-reversing-entries",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Content screened in the second December 3 batch. Detailed review remains queued.",
-    "httpStatus": 200
+    "status": "processed",
+    "scope": "Legacy redirect to the verified Microsoft release-plan article.",
+    "httpStatus": 200,
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/use-copy-journal-function-general-journals-gl-registers-when-reversing-entries"
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/use-shortcut-dimensions-gl-entries-financial-reporting",
@@ -181895,18 +181897,18 @@
   },
   {
     "url": "https://www.dynamicsuser.net/t/not-secure-http-localhost-8080-dynamicsnav110-to-https-localhost-8080-dynamicsnav110-http-https/67486",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=3 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Not secure http://localhost:8080/DynamicsNAV110 to https://localhost:8080/DynamicsNAV110 (HTTP - HTTPS). The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
     "url": "https://www.dynamicsuser.net/t/new-to-dynamics-nav-basic-training/67482",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=3 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: New to Dynamics NAV, basic training. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
@@ -181919,10 +181921,10 @@
   },
   {
     "url": "https://www.dynamicsuser.net/t/not-secure-http-ms-dynamics-dynamicsnav110-with-dynamics-nav-2018/67443",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=3 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Not secure (http:ms-dynamics/DynamicsNAV110) with dynamics NAV 2018. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
@@ -182207,10 +182209,10 @@
   },
   {
     "url": "https://www.dynamicsuser.net/t/connect-two-databases-in-microsoft-dynamics-nav-2018/67014",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=4 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Connect two databases in Microsoft Dynamics NAV 2018.. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
@@ -182675,10 +182677,10 @@
   },
   {
     "url": "https://www.dynamicsuser.net/t/microsoft-dynamics-nav-security-notice/66223",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=6 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Microsoft Dynamics NAV security notice. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
@@ -182867,10 +182869,10 @@
   },
   {
     "url": "https://www.dynamicsuser.net/t/best-way-to-send-data-from-microsoft-bot-to-dynamics-nav/65273",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=7 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Best way to send data from Microsoft bot to Dynamics NAV. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
@@ -182915,10 +182917,10 @@
   },
   {
     "url": "https://www.dynamicsuser.net/t/dynamics-navision-2018/87261",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/developers-forum/14?page=1 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Dynamics Navision 2018. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
@@ -184719,10 +184721,10 @@
   },
   {
     "url": "https://www.dynamicsuser.net/t/related-dynamics-navision-in-australian-localisation/62806",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=12 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Related Dynamics NAVISION in Australian localisation. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
@@ -185070,10 +185072,10 @@
   },
   {
     "url": "https://www.dynamicsuser.net/t/how-to-integrate-website-with-dynamics-nav-2016/62717",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=13 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: How to integrate website with Dynamics NAV 2016?. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
@@ -185755,26 +185757,26 @@
   },
   {
     "url": "https://www.dynamicsuser.net/t/is-there-a-new-microsoft-dynamics-navision-certification-path/61183",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=15 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Is there a new Microsoft Dynamics Navision certification path?. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
     "url": "https://www.dynamicsuser.net/t/a-good-solution-for-master-data-management-in-dynamics-nav/60336",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=15 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: A good solution for master data management in Dynamics NAV?. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
     "url": "https://www.dynamicsuser.net/t/can-you-recommend-a-dynamics-nav-event/60310",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=15 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Can you recommend a Dynamics NAV event?. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
@@ -185963,18 +185965,18 @@
   },
   {
     "url": "https://www.dynamicsuser.net/t/microsoft-dynamics-navision-certification-i-dont-know-where-to-start-can-anyone-help/57672",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=16 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Microsoft Dynamics Navision Certification - I dont know where to start, Can anyone help?. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
     "url": "https://www.dynamicsuser.net/t/document-api-restfull-ressource-list-for-dynamics-navision-2013-r2/51803",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=16 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: document api restfull + ressource list for dynamics Navision 2013 R2. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
@@ -186251,10 +186253,10 @@
   },
   {
     "url": "https://www.dynamicsuser.net/t/how-to-become-a-dynamics-nav-ax-partner-with-microsoft/49479",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=17 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: How to become a Dynamics NAV/AX partner with microsoft.??. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
@@ -186738,34 +186740,34 @@
   },
   {
     "url": "https://www.dynamicsuser.net/t/enhance-your-dynamics-nav-with-ups-address-validation-street-level/41045",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=19 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Enhance Your Dynamics NAV with UPS Address Validation Street Level. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
     "url": "https://www.dynamicsuser.net/t/help-me-learn-microsoft-dynamics-nav/40528",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=19 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Help me learn Microsoft Dynamics NAV. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
     "url": "https://www.dynamicsuser.net/t/chinese-taiwanese-localizations-of-dynamics-nav-navision/16602",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=19 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Chinese / Taiwanese Localizations of Dynamics NAV (Navision). The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
     "url": "https://www.dynamicsuser.net/t/compare-dynamics-nav-vs-dynamics-ax-dynamics-gp-and-dynamics-sl/165",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=19 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Compare Dynamics NAV vs Dynamics AX, Dynamics GP and Dynamics SL. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
@@ -186778,18 +186780,18 @@
   },
   {
     "url": "https://www.dynamicsuser.net/t/posting-depreciation-of-fixed-assets-in-microsoft-dynamics-nav/68282",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/developers-forum/14?page=17 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Posting depreciation of fixed assets in Microsoft Dynamics NAV. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
     "url": "https://www.dynamicsuser.net/t/how-add-a-filter-criteria-to-check-not-equal-to-blank-value-in-soap-request-of-dynamics-nav-2009-r2-2013-2015/68279",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/developers-forum/14?page=17 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: How add a filter criteria to check not equal to blank value in SOAP request of Dynamics NAV 2009 R2/2013/2015.... The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
@@ -187166,34 +187168,34 @@
   },
   {
     "url": "https://www.dynamicsuser.net/t/route-planner-for-dynamics-nav-users-in-distribution-industry/23325",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=21 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Route Planner for Dynamics NAV users in distribution industry. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
     "url": "https://www.dynamicsuser.net/t/dynamics-nav-license-transition-from-mbl-brl-to-spla/29430",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=21 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Dynamics NAV License Transition: From MBL/BRL to SPLA. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
     "url": "https://www.dynamicsuser.net/t/how-to-find-a-trainer-for-navision-dynamics-nav/29508",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=21 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: How to find a trainer for Navision/Dynamics NAV. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
     "url": "https://www.dynamicsuser.net/t/ms-dynamics-nav-training-in-hyderabad-or-bangalore/18655",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=21 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: MS Dynamics NAV Training in hyderabad or Bangalore. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
@@ -187360,18 +187362,18 @@
   },
   {
     "url": "https://www.dynamicsuser.net/t/recurring-invoicing-for-dynamics-nav/27601",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=22 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Recurring Invoicing for Dynamics NAV. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
     "url": "https://www.dynamicsuser.net/t/average-stock-calculator-for-dynamics-nav-and-new-product-rollout-on-nov-11/27600",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=22 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Average Stock Calculator for Dynamics NAV and New Product Rollout on Nov. 11. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
@@ -187384,26 +187386,26 @@
   },
   {
     "url": "https://www.dynamicsuser.net/t/dynamics-nav-conferences-in-singapore-in-october/26895",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=22 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Dynamics NAV conferences in Singapore in October. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
     "url": "https://www.dynamicsuser.net/t/open-letter-to-microsoft-dynamics-nav-consultants-and-owners-who-may-want-to-sell-or-partner-with-a-larger-organization-under-the-new-microsoft-partner-network-mpn/26556",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=22 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Open letter to Microsoft Dynamics NAV Consultants and Owners who may want to sell or partner with a larger organization under the new Microsoft Partner Network (MPN).. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
     "url": "https://www.dynamicsuser.net/t/timescale-of-learning-dynamics-nav/26341",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=22 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Timescale of learning Dynamics NAV. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
@@ -187728,18 +187730,18 @@
   },
   {
     "url": "https://www.dynamicsuser.net/t/webinar-may-06-2010-bi4dynamics-nav-sales-orders-analysis/25278",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=24 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: Webinar May 06 2010: BI4Dynamics NAV - Sales Orders Analysis. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
     "url": "https://www.dynamicsuser.net/t/2009-microsoft-mvp-award/23069",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=24 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: 2009 Microsoft MVP Award. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
@@ -188281,10 +188283,10 @@
   },
   {
     "url": "https://www.dynamicsuser.net/t/i-can-help-you-become-the-best-dynamics-nav-developer-or-consultant-its-easy/21706",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.dynamicsuser.net/c/dynamics-365-business-central-nav-user-group/general-discussions/16?page=26 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Forum content review: I can help you become the best Dynamics NAV Developer or Consultant; its easy.. The discussion concerns Dynamics NAV or legacy NAV tools. Compared the text and source URL with V164; no Business Central release change evidenced.",
     "httpStatus": 200
   },
   {
@@ -257010,6 +257012,24 @@
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/enhanced-email-capabilities",
+    "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/support-unlimited-number-production-sandbox-environments",
+    "status": "processed",
+    "scanDate": "2026-12-08",
+    "lastAttemptDate": "2026-12-03",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/support-unlimited-number-production-sandbox-environments",
+    "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/use-copy-journal-function-general-journals-gl-registers-when-reversing-entries",
+    "status": "processed",
+    "scanDate": "2026-12-08",
+    "lastAttemptDate": "2026-12-03",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/use-copy-journal-function-general-journals-gl-registers-when-reversing-entries",
     "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
   }
 ]

@@ -1,5 +1,10 @@
 # Business Central research checkpoint
 
+## Resume here — 2026-12-08
+
+- **V165.** [Workbook](Business_Central_Updates_V165.xlsx) and JSON match across 1,110 records. Added one BC 17.0 improvement and updated two existing records with primary Microsoft evidence.
+- **Queue.** Two canonical Microsoft articles and 33 NAV discussions reviewed. Two legacy redirects resolved separately. Pending: 116 first readings and 14,849 detailed reviews, plus 310 eligible retries. Continue reviewing the queue. Delete Extension Data remains queued because its release-plan date and the catalog version require reconciliation.
+
 ## 5,000-URL review batch — 2026-12-08
 
 - Completed 5,000 distinct canonical reviews: 4,557 source indexes checked against the canonical register and catalog citations, 273 pre-BC13 NAV articles, and 170 NAV forum threads. Used saved link inventories or article bodies. Identical index target sets, redirects, and incomplete articles were excluded.
@@ -33,7 +38,7 @@
 
 ## Resume here — 2026-12-08
 
-- **V164.** [Workbook](Business_Central_Updates_V164.xlsx) and JSON match across 1,109 records. Updated three existing BC 17 records with feature-specific Microsoft release evidence.
+- **V164.** [Workbook](archive/Business_Central_Updates_V164.xlsx) and JSON match across 1,109 records. Updated three existing BC 17 records with feature-specific Microsoft release evidence.
 - **Queue.** Three canonical Microsoft articles fully reviewed and three legacy redirects resolved separately. Pending: 116 first readings and 23,265 detailed reviews, plus 310 eligible retries. Continue reviewing the queue. Delete Extension Data remains queued because its release-plan date and the catalog version require reconciliation.
 
 ## Resume here — 2026-12-08
