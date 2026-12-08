@@ -1,5 +1,10 @@
 # Business Central research checkpoint
 
+## Canonical queue cleanup — 2026-12-08
+
+- Resolved 3,906 redundant queued entries using saved redirect targets, identical article-body hashes, or identical registered index article and official-reference targets. The canonical review remains pending when the retained target was still queued. These closures are excluded from the new content review count.
+- Queue after cleanup: 11,057 (116 first readings and 10,941 evidence reviews), plus 310 access retries. Keep processing canonical evidence to reach the requested 10,000 pending URLs.
+
 ## Resume here — 2026-12-08
 
 - **V166.** [Workbook](Business_Central_Updates_V166.xlsx) and JSON match across 1,112 records. Added two direct cloud migration paths from the 2020 release wave 2 plan. BC 16.x is the target environment version, not the release of the migration capability.
