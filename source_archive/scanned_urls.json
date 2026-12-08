@@ -12191,11 +12191,12 @@
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/business-central-integration-common-data-service",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Content screened in the second December 3 batch. Detailed review remains queued.",
-    "httpStatus": 200
+    "status": "processed",
+    "scope": "Legacy redirect to the verified Microsoft release-plan article.",
+    "httpStatus": 200,
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/business-central-integration-common-data-service"
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/collapse-expand-document-lines",
@@ -12217,11 +12218,12 @@
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/extend-listplus-pages-previously-based-date-virtual-table",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Content screened in the second December 3 batch. Detailed review remains queued.",
-    "httpStatus": 200
+    "status": "processed",
+    "scope": "Legacy redirect to the verified Microsoft release-plan article.",
+    "httpStatus": 200,
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/extend-listplus-pages-previously-based-date-virtual-table"
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/import-profiles-ui-customizations",
@@ -12234,11 +12236,12 @@
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/improved-load-time-pages",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate",
-    "httpStatus": 200
+    "status": "processed",
+    "scope": "Legacy redirect to the verified Microsoft release-plan article.",
+    "httpStatus": 200,
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/improved-load-time-pages"
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/improved-onboarding-experience",
@@ -12259,11 +12262,12 @@
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/improvements-filters-views-lists",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Content screened in the second December 3 batch. Detailed review remains queued.",
-    "httpStatus": 200
+    "status": "processed",
+    "scope": "Legacy redirect to the verified Microsoft release-plan article.",
+    "httpStatus": 200,
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/improvements-filters-views-lists"
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/improvements-pages-composed-multiple-parts",
@@ -12285,11 +12289,12 @@
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/migrate-data-business-central-14.x-on-premises-business-central-15.x-online",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate",
-    "httpStatus": 200
+    "status": "processed",
+    "scope": "Legacy redirect to the verified Microsoft release-plan article.",
+    "httpStatus": 200,
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/migrate-data-business-central-14.x-on-premises-business-central-15.x-online"
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/multiple-variable-declarations-same-type-same-line",
@@ -12345,11 +12350,12 @@
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/resource-limits-reports-web-service-calls",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Content screened in the second December 3 batch. Detailed review remains queued.",
-    "httpStatus": 200
+    "status": "processed",
+    "scope": "Legacy redirect to the verified Microsoft release-plan article.",
+    "httpStatus": 200,
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/resource-limits-reports-web-service-calls"
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/sandbox-environment-picker",
@@ -256880,6 +256886,60 @@
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/al-interfaces",
+    "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/resource-limits-reports-web-service-calls",
+    "status": "processed",
+    "scanDate": "2026-12-08",
+    "lastAttemptDate": "2026-12-03",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/resource-limits-reports-web-service-calls",
+    "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/improvements-filters-views-lists",
+    "status": "processed",
+    "scanDate": "2026-12-08",
+    "lastAttemptDate": "2026-12-03",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/improvements-filters-views-lists",
+    "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/extend-listplus-pages-previously-based-date-virtual-table",
+    "status": "processed",
+    "scanDate": "2026-12-08",
+    "lastAttemptDate": "2026-12-03",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/extend-listplus-pages-previously-based-date-virtual-table",
+    "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/improved-load-time-pages",
+    "status": "processed",
+    "scanDate": "2026-12-08",
+    "lastAttemptDate": "2026-12-03",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/improved-load-time-pages",
+    "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/business-central-integration-common-data-service",
+    "status": "processed",
+    "scanDate": "2026-12-08",
+    "lastAttemptDate": "2026-12-03",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/business-central-integration-common-data-service",
+    "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/migrate-data-business-central-14.x-on-premises-business-central-15.x-online",
+    "status": "processed",
+    "scanDate": "2026-12-08",
+    "lastAttemptDate": "2026-12-03",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/migrate-data-business-central-14.x-on-premises-business-central-15.x-online",
     "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
   }
 ]
