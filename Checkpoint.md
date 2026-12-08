@@ -4,7 +4,7 @@
 
 - Updated three records with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V167.xlsx) and JSON match across 1,112 records.
 - Completed three canonical content reviews. Attempted 424 first or second fetches separately. 195 URLs failed their second attempt and were archived as dead. 115 previously inaccessible URLs moved to evidence review.
-- Pending: 2 first readings and 11,048 evidence reviews, plus 2 access retries. Reuse `.work/access-dec8-queue.jsonl` for newly retrieved evidence. If a target is inaccessible, continue with approved alternative documentation.
+- Retrieved both queued Microsoft overview PDFs and extracted their text. Pending: 0 first readings and 11,050 evidence reviews, plus 2 access retries. Reuse `.work/access-dec8-queue.jsonl` for newly retrieved evidence. If a target is inaccessible, continue with approved alternative documentation.
 
 ## Canonical queue cleanup — 2026-12-08
 

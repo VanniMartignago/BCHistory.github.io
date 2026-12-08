@@ -15596,16 +15596,18 @@
   {
     "url": "https://download.microsoft.com/download/e/a/4/ea431db2-4e20-4aab-aeb5-d8f7646e46d0/2020RW1%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf",
     "scanDate": null,
-    "lastAttemptDate": null,
+    "lastAttemptDate": "2026-12-08",
     "status": "retry",
-    "scope": "Existing catalog reference; URL-level scan evidence unavailable"
+    "scope": "Retrieved the Microsoft PDF and saved text for detailed feature evidence review.",
+    "httpStatus": 200
   },
   {
     "url": "https://download.microsoft.com/download/f/a/1/fa1c383b-cdc8-4053-baa1-86887b96a355/2021RW2%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf",
     "scanDate": null,
-    "lastAttemptDate": null,
+    "lastAttemptDate": "2026-12-08",
     "status": "retry",
-    "scope": "Existing catalog reference; URL-level scan evidence unavailable"
+    "scope": "Retrieved the Microsoft PDF and saved text for detailed feature evidence review.",
+    "httpStatus": 200
   },
   {
     "url": "https://duiliotacconi.com/",
