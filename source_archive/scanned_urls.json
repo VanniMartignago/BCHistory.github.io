@@ -12498,11 +12498,12 @@
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/enhanced-email-capabilities",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate",
-    "httpStatus": 200
+    "status": "processed",
+    "scope": "Legacy redirect to the verified Microsoft release-plan article.",
+    "httpStatus": 200,
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/enhanced-email-capabilities"
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/migrate-business-central-14.x-on-premises-business-central-16.x-online",
@@ -12522,11 +12523,12 @@
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/notify-users-high-risk-changes-selected-setup-fields",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate",
-    "httpStatus": 200
+    "status": "processed",
+    "scope": "Legacy redirect to the verified Microsoft release-plan article.",
+    "httpStatus": 200,
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/notify-users-high-risk-changes-selected-setup-fields"
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/performance-regression-application-benchmark-tools",
@@ -12580,11 +12582,12 @@
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/use-shortcut-dimensions-gl-entries-financial-reporting",
-    "scanDate": null,
+    "scanDate": "2026-12-08",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate",
-    "httpStatus": 200
+    "status": "processed",
+    "scope": "Legacy redirect to the verified Microsoft release-plan article.",
+    "httpStatus": 200,
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/use-shortcut-dimensions-gl-entries-financial-reporting"
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/write-longer-item-references",
@@ -256980,6 +256983,33 @@
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/check-financial-journals-background",
+    "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/use-shortcut-dimensions-gl-entries-financial-reporting",
+    "status": "processed",
+    "scanDate": "2026-12-08",
+    "lastAttemptDate": "2026-12-03",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/use-shortcut-dimensions-gl-entries-financial-reporting",
+    "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/notify-users-high-risk-changes-selected-setup-fields",
+    "status": "processed",
+    "scanDate": "2026-12-08",
+    "lastAttemptDate": "2026-12-03",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/notify-users-high-risk-changes-selected-setup-fields",
+    "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/enhanced-email-capabilities",
+    "status": "processed",
+    "scanDate": "2026-12-08",
+    "lastAttemptDate": "2026-12-03",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/enhanced-email-capabilities",
     "scope": "Verified the Microsoft release-plan article and compared its feature with the catalog."
   }
 ]

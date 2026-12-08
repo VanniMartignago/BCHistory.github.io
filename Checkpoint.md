@@ -2,7 +2,12 @@
 
 ## Resume here — 2026-12-08
 
-- **V163.** [Workbook](Business_Central_Updates_V163.xlsx) and JSON match across 1,109 records. Added two BC 17.0 features and updated two existing records with official release evidence.
+- **V164.** [Workbook](Business_Central_Updates_V164.xlsx) and JSON match across 1,109 records. Updated three existing BC 17 records with feature-specific Microsoft release evidence.
+- **Queue.** Three canonical Microsoft articles fully reviewed and three legacy redirects resolved separately. Pending: 116 first readings and 23,265 detailed reviews, plus 310 eligible retries. Continue reviewing the queue. Delete Extension Data remains queued because its release-plan date and the catalog version require reconciliation.
+
+## Resume here — 2026-12-08
+
+- **V163.** [Workbook](archive/Business_Central_Updates_V163.xlsx) and JSON match across 1,109 records. Added two BC 17.0 features and updated two existing records with official release evidence.
 - **Queue.** Four canonical Microsoft articles fully reviewed and four legacy redirects resolved separately. Pending: 116 first readings and 23,268 detailed reviews, plus 310 eligible retries. Continue the detailed comparison of the early Microsoft release plans.
 
 ## Resume here — 2026-12-08
