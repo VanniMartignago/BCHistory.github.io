@@ -45,7 +45,11 @@ The regular maintenance cadence is every Saturday. Review previously approved so
 
 ### Source usage and stopping rule
 
-Continue requested feature research while reachable work remains. Save progress at intermediate checkpoints and proceed to the next pending URLs. When the user requests N URLs, the batch is complete only after N distinct canonical URLs have a documented, final content-review outcome in the register. Count each URL once, including completed reviews with no catalog changes. Exclude fetch-only attempts, partial reviews, redirects, duplicates, and access failures. Keep a cumulative count at each checkpoint and resume immediately from that count. If an applicable pause rule or an actual blocker prevents further work, report the completed count, remaining target, and reason, and keep the batch open. When a page is inaccessible, record the gap, look for an approved alternative, and continue with other sources. Pause if the user asks, or when less than 25% of the session's starting token budget remains, if the runtime exposes enough information to measure it. If token budget or usage is unavailable, do not estimate a token cutoff.
+Continue requested feature research while reachable work remains.
+
+1. When the user requests N URLs, record N as the batch target. Count each distinct canonical URL once, after reading the content, comparing relevant findings with the catalog, and recording a final outcome in the register. A completed review with no catalog change counts. Fetch-only attempts, partial reviews, redirects, duplicates, and access failures are excluded.
+2. Save intermediate checkpoints with the cumulative count, remaining target, and next queue position. After a checkpoint, commit, push, or progress update, immediately take the next eligible URLs in the same execution. Before sending a final response, compare the cumulative count with N. If the count is below N and eligible work remains, continue the review instead of ending the turn or asking the user to prompt again.
+3. For an inaccessible page, record the gap, look for an approved alternative, and continue with other eligible sources. If the user asks to pause, the available counter shows less than 25% of the starting token budget, or a concrete blocker prevents all further eligible work, record the reason, completed count, remaining target, and next queue position. Report the batch as incomplete and preserve its count for resumption. Never estimate an unavailable token counter.
 
 ## Feature data and naming conventions
 
