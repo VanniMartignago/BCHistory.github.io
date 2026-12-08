@@ -1,5 +1,14 @@
 # Business Central research checkpoint
 
+## 2,000-URL review batch — 2026-12-08
+
+- Completed 2,000 distinct canonical reviews using saved article bodies and a structured comparison with V164. Kept pages with release indicators, possible catalog matches, and incomplete evidence in the queue.
+- 1,006 · Community walkthrough of existing behavior with no versioned change evidence.
+- 986 · Microsoft Learn reference or procedure with no versioned change evidence.
+- 8 · Trade publication story outside Business Central scope.
+- No catalog change was warranted by this batch. V164 Excel and JSON agree on 1,109 features.
+- Pending: 116 first readings and 19,884 evidence reviews, plus 310 eligible retries.
+
 ## 884-URL review batch — 2026-12-08
 
 - Completed 884 distinct canonical Microsoft Learn references from saved article bodies, compared with V164 catalog sources and titles. Recorded the scope and outcome for each URL.
