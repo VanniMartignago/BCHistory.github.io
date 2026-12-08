@@ -45,7 +45,7 @@ The regular maintenance cadence is every Saturday. Review previously approved so
 
 ### Source usage and stopping rule
 
-Continue requested feature research while reachable work remains. After each batch, save findings and proceed to the next pending URLs. When a page is inaccessible, record the gap, look for an approved alternative, and continue with other sources. Pause if the user asks, or when less than 25% of the session's starting token budget remains, if the runtime exposes enough information to measure it. If token budget or usage is unavailable, do not estimate a token cutoff.
+Continue requested feature research while reachable work remains. Save progress at intermediate checkpoints and proceed to the next pending URLs. When the user requests N URLs, the batch is complete only after N distinct canonical URLs have a documented, final content-review outcome in the register. Count each URL once, including completed reviews with no catalog changes. Exclude fetch-only attempts, partial reviews, redirects, duplicates, and access failures. Keep a cumulative count at each checkpoint and resume immediately from that count. If an applicable pause rule or an actual blocker prevents further work, report the completed count, remaining target, and reason, and keep the batch open. When a page is inaccessible, record the gap, look for an approved alternative, and continue with other sources. Pause if the user asks, or when less than 25% of the session's starting token budget remains, if the runtime exposes enough information to measure it. If token budget or usage is unavailable, do not estimate a token cutoff.
 
 ## Feature data and naming conventions
 
