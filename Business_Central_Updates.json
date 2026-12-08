@@ -21088,5 +21088,43 @@
     "officialDocumentation": null,
     "blogSource": null,
     "changeType": "Enhancement"
+  },
+  {
+    "majorVersion": "17",
+    "minorVersion": "17.0",
+    "releaseWave": "2020 release wave 2",
+    "productArea": "Governance and administration",
+    "countryRegion": null,
+    "functionalArea": "Administration",
+    "feature": "Migrate from Business Central 14.x on-premises to Business Central 16.x online",
+    "description": "Migrate data directly from a Business Central 14.x on-premises environment to Business Central 16.x online. The migration handles the upgrade logic, so an on-premises upgrade to version 16 is unnecessary.",
+    "releaseStatus": "General availability",
+    "previewDate": "October 2020",
+    "gaDate": "October 1, 2020",
+    "cloud": "Yes",
+    "onPrem": "No",
+    "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/migrate-business-central-14.x-on-premises-business-central-16.x-online",
+    "officialDocumentation": null,
+    "blogSource": null,
+    "changeType": "Enhancement"
+  },
+  {
+    "majorVersion": "17",
+    "minorVersion": "17.0",
+    "releaseWave": "2020 release wave 2",
+    "productArea": "Governance and administration",
+    "countryRegion": null,
+    "functionalArea": "Administration",
+    "feature": "Migrate from Business Central 15.x on-premises to Business Central 16.x online",
+    "description": "Migrate data directly from a Business Central 15.x on-premises environment to Business Central 16.x online. The migration handles the upgrade logic, so an on-premises upgrade to version 16 is unnecessary.",
+    "releaseStatus": "General availability",
+    "previewDate": "October 2020",
+    "gaDate": "October 1, 2020",
+    "cloud": "Yes",
+    "onPrem": "No",
+    "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/migrate-business-central-15.x-on-premises-business-central-16.x-online",
+    "officialDocumentation": null,
+    "blogSource": null,
+    "changeType": "Enhancement"
   }
 ]

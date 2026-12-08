@@ -2,7 +2,12 @@
 
 ## Resume here — 2026-12-08
 
-- **V165.** [Workbook](Business_Central_Updates_V165.xlsx) and JSON match across 1,110 records. Added one BC 17.0 improvement and updated two existing records with primary Microsoft evidence.
+- **V166.** [Workbook](Business_Central_Updates_V166.xlsx) and JSON match across 1,112 records. Added two direct cloud migration paths from the 2020 release wave 2 plan. BC 16.x is the target environment version, not the release of the migration capability.
+- **Queue.** Two canonical Microsoft articles fully reviewed and two legacy redirects resolved separately. Pending: 116 first readings and 14,847 detailed reviews, plus 310 eligible retries. Continue the detailed comparison of the early Microsoft release plans.
+
+## Resume here — 2026-12-08
+
+- **V165.** [Workbook](archive/Business_Central_Updates_V165.xlsx) and JSON match across 1,110 records. Added one BC 17.0 improvement and updated two existing records with primary Microsoft evidence.
 - **Queue.** Two canonical Microsoft articles and 33 NAV discussions reviewed. Two legacy redirects resolved separately. Pending: 116 first readings and 14,849 detailed reviews, plus 310 eligible retries. Continue reviewing the queue. Delete Extension Data remains queued because its release-plan date and the catalog version require reconciliation.
 
 ## 5,000-URL review batch — 2026-12-08
