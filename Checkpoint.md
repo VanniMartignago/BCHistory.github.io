@@ -1,5 +1,11 @@
 # Business Central research checkpoint
 
+## V167 — Microsoft release evidence and access review
+
+- Updated three records with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V167.xlsx) and JSON match across 1,112 records.
+- Completed three canonical content reviews. Attempted 424 first or second fetches separately. 195 URLs failed their second attempt and were archived as dead. 115 previously inaccessible URLs moved to evidence review.
+- Pending: 2 first readings and 11,048 evidence reviews, plus 2 access retries. Reuse `.work/access-dec8-queue.jsonl` for newly retrieved evidence. If a target is inaccessible, continue with approved alternative documentation.
+
 ## Canonical queue cleanup — 2026-12-08
 
 - Resolved 3,906 redundant queued entries using saved redirect targets, identical article-body hashes, or identical registered index article and official-reference targets. The canonical review remains pending when the retained target was still queued. These closures are excluded from the new content review count.
@@ -9,7 +15,7 @@
 
 ## Resume here — 2026-12-08
 
-- **V166.** [Workbook](Business_Central_Updates_V166.xlsx) and JSON match across 1,112 records. Added two direct cloud migration paths from the 2020 release wave 2 plan. BC 16.x is the target environment version, not the release of the migration capability.
+- **V166.** [Workbook](archive/Business_Central_Updates_V166.xlsx) and JSON match across 1,112 records. Added two direct cloud migration paths from the 2020 release wave 2 plan. BC 16.x is the target environment version, not the release of the migration capability.
 - **Queue.** Two canonical Microsoft articles fully reviewed and two legacy redirects resolved separately. Pending: 116 first readings and 14,847 detailed reviews, plus 310 eligible retries. Continue the detailed comparison of the early Microsoft release plans.
 
 ## Resume here — 2026-12-08
