@@ -3,7 +3,9 @@
 ## Canonical queue cleanup — 2026-12-08
 
 - Resolved 3,906 redundant queued entries using saved redirect targets, identical article-body hashes, or identical registered index article and official-reference targets. The canonical review remains pending when the retained target was still queued. These closures are excluded from the new content review count.
-- Queue after cleanup: 11,057 (116 first readings and 10,941 evidence reviews), plus 310 access retries. Keep processing canonical evidence to reach the requested 10,000 pending URLs.
+- Consolidated 234 additional redirects into 117 pending Microsoft Learn destinations, for a net reduction of 117 entries.
+- Current queue after both passes: 10,940 (116 first readings and 10,824 evidence reviews), plus 310 access retries.
+- Queue after the first pass: 11,057 (116 first readings and 10,941 evidence reviews), plus 310 access retries. Keep processing canonical evidence to reach the requested 10,000 pending URLs.
 
 ## Resume here — 2026-12-08
 
