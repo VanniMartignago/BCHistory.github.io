@@ -1,5 +1,38 @@
 # Business Central research checkpoint
 
+## Canonical queue cleanup — 2026-12-08
+
+- Resolved 3,906 redundant queued entries using saved redirect targets, identical article-body hashes, or identical registered index article and official-reference targets. The canonical review remains pending when the retained target was still queued. These closures are excluded from the new content review count.
+- Consolidated 234 additional redirects into 117 pending Microsoft Learn destinations, for a net reduction of 117 entries.
+- Current queue after both passes: 10,940 (116 first readings and 10,824 evidence reviews), plus 310 access retries.
+- Queue after the first pass: 11,057 (116 first readings and 10,941 evidence reviews), plus 310 access retries. Keep processing canonical evidence to reach the requested 10,000 pending URLs.
+
+## Resume here — 2026-12-08
+
+- **V166.** [Workbook](Business_Central_Updates_V166.xlsx) and JSON match across 1,112 records. Added two direct cloud migration paths from the 2020 release wave 2 plan. BC 16.x is the target environment version, not the release of the migration capability.
+- **Queue.** Two canonical Microsoft articles fully reviewed and two legacy redirects resolved separately. Pending: 116 first readings and 14,847 detailed reviews, plus 310 eligible retries. Continue the detailed comparison of the early Microsoft release plans.
+
+## Resume here — 2026-12-08
+
+- **V165.** [Workbook](archive/Business_Central_Updates_V165.xlsx) and JSON match across 1,110 records. Added one BC 17.0 improvement and updated two existing records with primary Microsoft evidence.
+- **Queue.** Two canonical Microsoft articles and 33 NAV discussions reviewed. Two legacy redirects resolved separately. Pending: 116 first readings and 14,849 detailed reviews, plus 310 eligible retries. Continue reviewing the queue. Delete Extension Data remains queued because its release-plan date and the catalog version require reconciliation.
+
+## 5,000-URL review batch — 2026-12-08
+
+- Completed 5,000 distinct canonical reviews: 4,557 source indexes checked against the canonical register and catalog citations, 273 pre-BC13 NAV articles, and 170 NAV forum threads. Used saved link inventories or article bodies. Identical index target sets, redirects, and incomplete articles were excluded.
+- Review of an index covers its own links. Linked articles retain their existing review states and count separately when completed.
+- The batch did not warrant catalog changes. Excel and JSON agree on 1,109 V164 features.
+- Pending: 116 first readings and 14,884 evidence reviews, plus 310 eligible retries.
+
+## 2,000-URL review batch — 2026-12-08
+
+- Completed 2,000 distinct canonical reviews using saved article bodies and a structured comparison with V164. Kept pages with release indicators, possible catalog matches, and incomplete evidence in the queue.
+- 1,006 · Community walkthrough of existing behavior with no versioned change evidence.
+- 986 · Microsoft Learn reference or procedure with no versioned change evidence.
+- 8 · Trade publication story outside Business Central scope.
+- No catalog change was warranted by this batch. V164 Excel and JSON agree on 1,109 features.
+- Pending: 116 first readings and 19,884 evidence reviews, plus 310 eligible retries.
+
 ## 884-URL review batch — 2026-12-08
 
 - Completed 884 distinct canonical Microsoft Learn references from saved article bodies, compared with V164 catalog sources and titles. Recorded the scope and outcome for each URL.
@@ -17,7 +50,7 @@
 
 ## Resume here — 2026-12-08
 
-- **V164.** [Workbook](Business_Central_Updates_V164.xlsx) and JSON match across 1,109 records. Updated three existing BC 17 records with feature-specific Microsoft release evidence.
+- **V164.** [Workbook](archive/Business_Central_Updates_V164.xlsx) and JSON match across 1,109 records. Updated three existing BC 17 records with feature-specific Microsoft release evidence.
 - **Queue.** Three canonical Microsoft articles fully reviewed and three legacy redirects resolved separately. Pending: 116 first readings and 23,265 detailed reviews, plus 310 eligible retries. Continue reviewing the queue. Delete Extension Data remains queued because its release-plan date and the catalog version require reconciliation.
 
 ## Resume here — 2026-12-08
