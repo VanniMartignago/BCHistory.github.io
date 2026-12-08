@@ -1,5 +1,12 @@
 # Business Central research checkpoint
 
+## 5,000-URL review batch — 2026-12-08
+
+- Completed 5,000 distinct canonical reviews: 4,557 source indexes checked against the canonical register and catalog citations, 273 pre-BC13 NAV articles, and 170 NAV forum threads. Used saved link inventories or article bodies. Identical index target sets, redirects, and incomplete articles were excluded.
+- Review of an index covers its own links. Linked articles retain their existing review states and count separately when completed.
+- The batch did not warrant catalog changes. Excel and JSON agree on 1,109 V164 features.
+- Pending: 116 first readings and 14,884 evidence reviews, plus 310 eligible retries.
+
 ## 2,000-URL review batch — 2026-12-08
 
 - Completed 2,000 distinct canonical reviews using saved article bodies and a structured comparison with V164. Kept pages with release indicators, possible catalog matches, and incomplete evidence in the queue.
