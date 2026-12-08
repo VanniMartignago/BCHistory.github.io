@@ -1,8 +1,43 @@
 # Business Central research checkpoint
 
+## 884-URL review batch — 2026-12-08
+
+- Completed 884 distinct canonical Microsoft Learn references from saved article bodies, compared with V164 catalog sources and titles. Recorded the scope and outcome for each URL.
+- 157 · AL analyzer or compiler diagnostic reference with no documented release change.
+- 244 · AL reference documented at runtime 1.0, before Business Central 13.
+- 483 · REST API reference with no documented Business Central release change.
+- Left pages with release or lifecycle signals, possible feature matches, partial evidence, duplicates, redirects, and access errors outside this batch.
+- V164 remains current and Excel and JSON match on 1,109 features. Pending: 116 first readings and 21,884 evidence reviews, plus 310 eligible retries.
+
+## 500-URL review batch — 2026-12-08
+
+- Completed 500 distinct canonical reviews across the batch. V164 recorded the first three feature-specific release-plan reviews. This checkpoint adds 497 Microsoft Learn object references compared against the catalog from saved full-text extracts.
+- The 497 object references supplied no scoped release-change evidence for a catalog update. References with lifecycle indicators or catalog candidates remain queued for deeper comparison.
+- V164 remains current. Excel and JSON match on 1,109 features. Pending: 116 first readings and 22,768 evidence reviews, plus 310 eligible retries.
+
+## Resume here — 2026-12-08
+
+- **V164.** [Workbook](Business_Central_Updates_V164.xlsx) and JSON match across 1,109 records. Updated three existing BC 17 records with feature-specific Microsoft release evidence.
+- **Queue.** Three canonical Microsoft articles fully reviewed and three legacy redirects resolved separately. Pending: 116 first readings and 23,265 detailed reviews, plus 310 eligible retries. Continue reviewing the queue. Delete Extension Data remains queued because its release-plan date and the catalog version require reconciliation.
+
+## Resume here — 2026-12-08
+
+- **V163.** [Workbook](archive/Business_Central_Updates_V163.xlsx) and JSON match across 1,109 records. Added two BC 17.0 features and updated two existing records with official release evidence.
+- **Queue.** Four canonical Microsoft articles fully reviewed and four legacy redirects resolved separately. Pending: 116 first readings and 23,268 detailed reviews, plus 310 eligible retries. Continue the detailed comparison of the early Microsoft release plans.
+
+## Resume here — 2026-12-08
+
+- **V162.** [Workbook](archive/Business_Central_Updates_V162.xlsx) and JSON match across 1,107 records. Added three BC 16.0 enhancements and updated three existing records with primary Microsoft evidence.
+- **Queue.** Six canonical Microsoft articles fully reviewed and six legacy redirects resolved separately. Pending: 116 first readings and 23,272 detailed reviews, plus 310 eligible retries. Continue the detailed comparison of the early Microsoft release plans.
+
+## Resume here — 2026-12-08
+
+- **V161.** [Workbook](archive/Business_Central_Updates_V161.xlsx) and JSON match across 1,104 records. Added one BC 16.0 feature and updated three existing records with official release evidence.
+- **Queue.** Four canonical Microsoft articles fully reviewed and four legacy redirects resolved separately. Pending: 116 first readings and 23,278 detailed reviews, plus 310 eligible retries. Continue the detailed comparison of the early Microsoft release plans.
+
 ## V160 — Minor release convention
 
-- [Workbook](Business_Central_Updates_V160.xlsx) and JSON match across 1,103 records. Assigned major.0 to 31 entries without a documented minor. Verify the exact minor when evidence becomes available.
+- [Workbook](archive/Business_Central_Updates_V160.xlsx) and JSON match across 1,103 records. Assigned major.0 to 31 entries without a documented minor. Verify the exact minor when evidence becomes available.
 
 ## Resume here — 2026-12-07
 
