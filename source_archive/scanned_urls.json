@@ -257676,12 +257676,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/dimension-issues-detection-repair-tool",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-09",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/dimension-issues-detection-repair-tool",
-    "scope": "Canonical Microsoft Learn destination for Dimension issues detection and repair tool. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Dimension issues detection and repair tool and updated V168."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/extension-validation-upgrade",
@@ -257721,12 +257721,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/more-control-over-settings-default-dimensions",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-09",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/more-control-over-settings-default-dimensions",
-    "scope": "Canonical Microsoft Learn destination for More control over settings for Default Dimensions. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Restrict allowed values for mandatory default dimensions and updated V168."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/service-service-authentication",
@@ -257739,12 +257739,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/simplified-bank-statement-file-import",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-09",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/simplified-bank-statement-file-import",
-    "scope": "Canonical Microsoft Learn destination for Simplified bank statement file import. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Import bank statement flat files using column mapping and updated V168."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/add-additional-columns-through-personalization-various-pages-gain-more-insight",

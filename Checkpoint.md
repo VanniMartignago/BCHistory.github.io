@@ -1,8 +1,14 @@
 # Business Central research checkpoint
 
+## V168 — Microsoft release evidence
+
+- Updated three records with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V168.xlsx) and JSON match across 1,112 records.
+- Completed three canonical content reviews. The remaining sources require further comparison with the catalog.
+- Pending: 0 first readings and 11,047 evidence reviews, plus 2 access retries.
+
 ## V167 — Microsoft release evidence and access review
 
-- Updated three records with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V167.xlsx) and JSON match across 1,112 records.
+- Updated three records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V167.xlsx) and JSON match across 1,112 records.
 - Completed three canonical content reviews. Attempted 424 first or second fetches separately. 195 URLs failed their second attempt and were archived as dead. 115 previously inaccessible URLs moved to evidence review.
 - Retrieved both queued Microsoft overview PDFs and extracted their text. Pending: 0 first readings and 11,050 evidence reviews, plus 2 access retries. Reuse `.work/access-dec8-queue.jsonl` for newly retrieved evidence. If a target is inaccessible, continue with approved alternative documentation.
 
