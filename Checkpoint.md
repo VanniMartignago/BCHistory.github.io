@@ -1,8 +1,14 @@
 # Business Central research checkpoint
 
+## V169 — Microsoft release evidence
+
+- Added one record and updated two with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V169.xlsx) and JSON match across 1,113 records.
+- Completed three canonical content reviews. The remaining sources require further comparison with the catalog.
+- Pending: 0 first readings and 11,044 evidence reviews, plus 2 access retries.
+
 ## V168 — Microsoft release evidence
 
-- Updated three records with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V168.xlsx) and JSON match across 1,112 records.
+- Updated three records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V168.xlsx) and JSON match across 1,112 records.
 - Completed three canonical content reviews. The remaining sources require further comparison with the catalog.
 - Pending: 0 first readings and 11,047 evidence reviews, plus 2 access retries.
 

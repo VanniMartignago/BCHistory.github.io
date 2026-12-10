@@ -257685,12 +257685,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/extension-validation-upgrade",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-10",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/extension-validation-upgrade",
-    "scope": "Canonical Microsoft Learn destination for Extension validation on upgrade. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Extension validation on upgrade and updated V169."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/get-report-raw-data-excel-request-page",
@@ -257703,21 +257703,21 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/in-app-contextual-help-improvements",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-10",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/in-app-contextual-help-improvements",
-    "scope": "Canonical Microsoft Learn destination for In-app contextual help improvements. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for in-app visual guidance and added the V169 record."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/integration-word-templates-interaction-templates",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-10",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/integration-word-templates-interaction-templates",
-    "scope": "Canonical Microsoft Learn destination for Integration of Word templates with interaction templates. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Integration of Word templates with interaction templates and updated V169."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/more-control-over-settings-default-dimensions",
