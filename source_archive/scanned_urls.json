@@ -257748,12 +257748,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/add-additional-columns-through-personalization-various-pages-gain-more-insight",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/add-additional-columns-through-personalization-various-pages-gain-more-insight",
-    "scope": "Canonical Microsoft Learn destination for Add additional columns through personalization in various pages to gain more insight. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Additional columns through personalization and updated V178."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/add-non-inventory-items-requisition-planning-worksheets",
@@ -257991,12 +257991,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/unlock-time-sheets-business-central-using-assisted-setup-data-entry-mobile-devices",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/unlock-time-sheets-business-central-using-assisted-setup-data-entry-mobile-devices",
-    "scope": "Canonical Microsoft Learn destination for Unlock time sheets in Business Central using assisted setup and data entry on mobile devices. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for the mobile time sheet experience and added the V178 record."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/use-new-templates-same-flexibility-as-configuration-templates",
