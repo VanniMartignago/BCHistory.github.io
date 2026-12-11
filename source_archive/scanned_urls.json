@@ -258333,12 +258333,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/enable-noimplicitwith-feature-default",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/enable-noimplicitwith-feature-default",
-    "scope": "Canonical Microsoft Learn destination for Enable NoImplicitWith feature by default. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Enable NoImplicitWith by default for new AL projects and updated V194."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/exclude-temporary-records-when-debugging-writing-records",
@@ -258369,21 +258369,21 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/field-applicationarea-defaults-page-value",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/field-applicationarea-defaults-page-value",
-    "scope": "Canonical Microsoft Learn destination for ApplicationArea on fields defaults to page value. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Inherit ApplicationArea from the page for page fields and updated V194."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/financial-reporting-replaces-account-schedules",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/financial-reporting-replaces-account-schedules",
-    "scope": "Canonical Microsoft Learn destination for Financial reporting replaces account schedules. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Financial reporting replaces account schedules and updated V194."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/find-posted-non-posted-document-lines-search",
@@ -258396,12 +258396,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/launch-specific-company-visual-studio-code",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/launch-specific-company-visual-studio-code",
-    "scope": "Canonical Microsoft Learn destination for Launch in a specific company from Visual Studio Code. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Launch an AL session in a specific company from Visual Studio Code and updated V194."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/legacy-list-views-are-hidden",
