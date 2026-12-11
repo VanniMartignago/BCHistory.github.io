@@ -21729,10 +21729,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/delegated-admins-job-queue-entries-are-run-user",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/delegated-admins-job-queue-entries-are-run-user; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/delegated-admins-job-queue-entries-are-run-user"
@@ -21869,10 +21869,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-started-more-sample-power-automate-templates-power-apps",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-started-more-sample-power-automate-templates-power-apps; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-started-more-sample-power-automate-templates-power-apps"
@@ -22019,10 +22019,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-telemetry-events-data",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-telemetry-events-data; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-telemetry-events-data"
@@ -22186,10 +22186,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/swedish-localization-app--delocalization",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/swedish-localization-app--delocalization; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/swedish-localization-app--delocalization"
@@ -259101,5 +259101,37 @@
     "status": "processed",
     "scanDate": "2026-12-11",
     "scope": "Verified the archived Microsoft release-plan article for Copy Links when posting general journals and updated V215."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-telemetry-events-data",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-telemetry-events-data",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Add diagnostic fields to web service and AL telemetry and updated V216."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/delegated-admins-job-queue-entries-are-run-user",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/delegated-admins-job-queue-entries-are-run-user",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Prepare job queue entries as a delegated administrator and updated V216."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/swedish-localization-app--delocalization",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/swedish-localization-app--delocalization",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Swedish localization delivered as extension and updated V216."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-started-more-sample-power-automate-templates-power-apps",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-started-more-sample-power-automate-templates-power-apps",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Get started with more sample Power Automate templates and Power Apps and updated V216."
   }
 ]
