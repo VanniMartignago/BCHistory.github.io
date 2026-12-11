@@ -258342,21 +258342,21 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/exclude-temporary-records-when-debugging-writing-records",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/exclude-temporary-records-when-debugging-writing-records",
-    "scope": "Canonical Microsoft Learn destination for Exclude temporary records when debugging record writes. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Skip temporary records when breaking on writes in the AL debugger and updated V195."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/exclude-try-functions-when-debugging-errors",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/exclude-try-functions-when-debugging-errors",
-    "scope": "Canonical Microsoft Learn destination for Exclude Try functions when debugging errors. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Exclude Try functions when breaking on errors in the AL debugger and updated V195."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/extended-text-functionality-vat-clauses",
@@ -258450,12 +258450,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/new-vat-date-field-documents-entries",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/new-vat-date-field-documents-entries",
-    "scope": "Canonical Microsoft Learn destination for New VAT Date field on documents and entries. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Use VAT Date on documents and entries and updated V195."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/performance--developers-use-database-rowversion-al",
@@ -258468,12 +258468,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/personalize-design-automate-action-group-web-client",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/personalize-design-automate-action-group-web-client",
-    "scope": "Canonical Microsoft Learn destination for Personalize and design the Automate actions in the web client. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Personalize and design Automate actions in the web client and updated V195."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/post-item-charges-each-step-process",
