@@ -258576,12 +258576,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/switch-companies-across-environments",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/switch-companies-across-environments",
-    "scope": "Canonical Microsoft Learn destination for Switch companies across environments. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Switch companies across environments and updated V191."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/track-items-that-are-used-projects-including-picks",
@@ -258594,12 +258594,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/use-option-access-syntax-formulas",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/use-option-access-syntax-formulas",
-    "scope": "Canonical Microsoft Learn destination for Use option access syntax in formulas. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Use symbolic option access syntax in AL formulas and updated V191."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/users-choose-report-layout-request-page",
@@ -258621,12 +258621,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/visualize-code-lines-executed-snapshot-capture",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/visualize-code-lines-executed-snapshot-capture",
-    "scope": "Canonical Microsoft Learn destination for Visualize code lines executed in snapshot capture. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Show executed lines during snapshot debugging playback and updated V191."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/improve-approval-processes-via-power-automate",
