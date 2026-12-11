@@ -258054,12 +258054,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/block-vat-general-posting-setups",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/block-vat-general-posting-setups",
-    "scope": "Canonical Microsoft Learn destination for Block VAT and General Posting Setups. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Block VAT and General Posting Setups and updated V182."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/blocking-deletion-gl-accounts",
@@ -258171,12 +258171,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/more-control-over-deferrals-posting",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/more-control-over-deferrals-posting",
-    "scope": "Canonical Microsoft Learn destination for More control over deferrals posting. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Control deferral posting periods and updated V182."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/multiple-layouts-same-type-reports-report-extensions",
