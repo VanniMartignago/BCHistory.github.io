@@ -257883,21 +257883,21 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/more-control-over-address-information-data-entry",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/more-control-over-address-information-data-entry",
-    "scope": "Canonical Microsoft Learn destination for More control over address information data entry. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for the address-entry setting and added the V175 record."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/more-control-over-currency-exchange-rate-adjustment",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/more-control-over-currency-exchange-rate-adjustment",
-    "scope": "Canonical Microsoft Learn destination for More control over currency exchange rate adjustment. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Filter currency exchange rate adjustments by account and updated V175."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/operations-log-enhancements",
