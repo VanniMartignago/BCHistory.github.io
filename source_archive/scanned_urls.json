@@ -258387,12 +258387,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/find-posted-non-posted-document-lines-search",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/find-posted-non-posted-document-lines-search",
-    "scope": "Canonical Microsoft Learn destination for Find posted and non-posted document lines in search. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release plan and added Find posted and unposted document lines in Tell Me in V199."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/launch-specific-company-visual-studio-code",
@@ -258405,12 +258405,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/legacy-list-views-are-hidden",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/legacy-list-views-are-hidden",
-    "scope": "Canonical Microsoft Learn destination for Legacy list views will be hidden. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release plan and added Hide legacy list views through Feature Management in V199."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/modern-action-bar",
@@ -258477,12 +258477,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/post-item-charges-each-step-process",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/post-item-charges-each-step-process",
-    "scope": "Canonical Microsoft Learn destination for Post item charges for each step of the process. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release plan and added Post item charges on partial invoices in V199."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/power-apps-power-automate-support-document-attachments",
