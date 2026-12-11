@@ -1,8 +1,14 @@
 # Business Central research checkpoint
 
+## V210 — Microsoft release evidence
+
+- Added one record and updated four with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V210.xlsx) and JSON match across 1,151 records.
+- Completed five additional canonical reviews. This brings the manual batch to 132 of 5,000.
+- Pending: 0 first readings and 10,909 evidence reviews, plus 0 access retries. Five redirects were excluded from the count. The five canonical destinations were reviewed and recorded.
+
 ## V209 — Microsoft release evidence
 
-- Added five records with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V209.xlsx) and JSON match across 1,150 records.
+- Added five records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V209.xlsx) and JSON match across 1,150 records.
 - Completed five additional canonical reviews. This brings the manual batch to 127 of 5,000.
 - Pending: 0 first readings and 10,914 evidence reviews, plus 0 access retries. Five redirects were excluded from the count. The five canonical destinations were reviewed and recorded.
 
