@@ -258018,12 +258018,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/action-group-run-chosen-instant-power-automate",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/action-group-run-chosen-instant-power-automate",
-    "scope": "Canonical Microsoft Learn destination for Action group to run chosen instant Power Automate flow. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Add action on card and list pages to trigger a chosen flow from Business Central web client and updated V188."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/allow-sell-to-bill-to-customers-be-different-jobs",
@@ -258126,12 +258126,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/improvements-power-automate-power-apps-connector",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/improvements-power-automate-power-apps-connector",
-    "scope": "Canonical Microsoft Learn destination for Improvements to the Power Automate and Power Apps connector. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Find data and add related records with the Power Platform connector and updated V188."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/in-client-performance-profiler",
@@ -258207,12 +258207,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-pwa-app-replaces-windows-desktop-app-uwp",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-pwa-app-replaces-windows-desktop-app-uwp",
-    "scope": "Canonical Microsoft Learn destination for New desktop app delivering full web client experience on desktop is listed in the Microsoft Store. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Install the Business Central web app from Microsoft Store and updated V188."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-ui-entering-demand-forecasts-add-support-variant-code-other-improvements",
