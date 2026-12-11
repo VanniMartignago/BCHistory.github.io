@@ -258216,12 +258216,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-ui-entering-demand-forecasts-add-support-variant-code-other-improvements",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-ui-entering-demand-forecasts-add-support-variant-code-other-improvements",
-    "scope": "Canonical Microsoft Learn destination for New UI for entering demand forecasts to add support for variant code and other improvements. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Enter demand forecasts by item variant and updated V189."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/outlook-add-in-add-attachments-emails-directly-business-central-documents",
@@ -258234,12 +258234,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/payment-reconciliation-journal",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/payment-reconciliation-journal",
-    "scope": "Canonical Microsoft Learn destination for Payment reconciliation journal - Preview Posting enabled. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Payment reconciliation journal - Preview Posting enabled and updated V189."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/release-reopen-multiple-documents",
