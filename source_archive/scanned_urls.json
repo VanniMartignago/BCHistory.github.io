@@ -13781,10 +13781,10 @@
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-improved-pages-report-layout-administration",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-improved-pages-report-layout-administration; excluded from review count.",
     "httpStatus": 200
   },
   {
@@ -21149,10 +21149,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/access-actions-navigation-menu-efficiently-keyboard",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/access-actions-navigation-menu-efficiently-keyboard; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/access-actions-navigation-menu-efficiently-keyboard"
@@ -21169,10 +21169,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/add-more-columns-through-personalization-gain-more-insight-more-pages",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/add-more-columns-through-personalization-gain-more-insight-more-pages; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/add-more-columns-through-personalization-gain-more-insight-more-pages"
@@ -21189,10 +21189,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/al-explorer-al-home-visual-studio-code-al-extension",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/al-explorer-al-home-visual-studio-code-al-extension; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/al-explorer-al-home-visual-studio-code-al-extension"
@@ -21209,70 +21209,70 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/allow-application-tenant-databases-differ-collation",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/allow-application-tenant-databases-differ-collation; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/allow-application-tenant-databases-differ-collation"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/analyze-group-pivot-data-list-pages-using-multiple-tabs",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/analyze-group-pivot-data-list-pages-using-multiple-tabs; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/analyze-group-pivot-data-list-pages-using-multiple-tabs"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/attach-al-debugger-active-session-or-next-session-specific-user",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/attach-al-debugger-active-session-or-next-session-specific-user; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/attach-al-debugger-active-session-or-next-session-specific-user"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/audit-file-export",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/audit-file-export; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/audit-file-export"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/automatic-account-codes",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/automatic-account-codes; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/automatic-account-codes"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/avoid-document-number-errors-when-post-item-journals",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/avoid-document-number-errors-when-post-item-journals; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/avoid-document-number-errors-when-post-item-journals"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/better-instream-support",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/better-instream-support; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/better-instream-support"
@@ -21289,80 +21289,80 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/business-central-server-runs-net-6",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/business-central-server-runs-net-6; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/business-central-server-runs-net-6"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/catalog-items-use-standard-number-series-be-included-blanket-sales-orders",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/catalog-items-use-standard-number-series-be-included-blanket-sales-orders; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/catalog-items-use-standard-number-series-be-included-blanket-sales-orders"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/code-action-removing-applicationarea-fields-when-same-as-page-level",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/code-action-removing-applicationarea-fields-when-same-as-page-level; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/code-action-removing-applicationarea-fields-when-same-as-page-level"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/code-navigability-event-subscribers",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/code-navigability-event-subscribers; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/code-navigability-event-subscribers"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/configure-security-controls-teams-cards",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/configure-security-controls-teams-cards; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/configure-security-controls-teams-cards"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/connect-dataverse-when-business-central-local-currency-if-different-dataverse-base-transaction-currency",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/connect-dataverse-when-business-central-local-currency-if-different-dataverse-base-transaction-currency; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/connect-dataverse-when-business-central-local-currency-if-different-dataverse-base-transaction-currency"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/control-database-locking-behavior",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/control-database-locking-behavior; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/control-database-locking-behavior"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/copy-links-when-posting-general-journals",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/copy-links-when-posting-general-journals; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/copy-links-when-posting-general-journals"
@@ -21439,10 +21439,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--british-virgin-islands",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--british-virgin-islands; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--british-virgin-islands"
@@ -21639,10 +21639,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--sao-tome-principe",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--sao-tome-principe; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--sao-tome-principe"
@@ -21689,20 +21689,20 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/create-resume-interactions-using-guided-experience",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/create-resume-interactions-using-guided-experience; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/create-resume-interactions-using-guided-experience"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/define-content-created-warehouse-documents-filters",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/define-content-created-warehouse-documents-filters; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/define-content-created-warehouse-documents-filters"
@@ -21719,30 +21719,30 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/define-regional-settings-per-report-using-region-property",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/define-regional-settings-per-report-using-region-property; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/define-regional-settings-per-report-using-region-property"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/delegated-admins-job-queue-entries-are-run-user",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/delegated-admins-job-queue-entries-are-run-user; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/delegated-admins-job-queue-entries-are-run-user"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/demo-tool-data-warehouse-inventory-scenarios",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/demo-tool-data-warehouse-inventory-scenarios; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/demo-tool-data-warehouse-inventory-scenarios"
@@ -21759,10 +21759,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/drag-drop-files-onto-file-upload-dialog",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/drag-drop-files-onto-file-upload-dialog; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/drag-drop-files-onto-file-upload-dialog"
@@ -21789,20 +21789,20 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/easily-set-up-access-365-licenses",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/easily-set-up-access-365-licenses; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/easily-set-up-access-365-licenses"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/experience-enhanced-adaptive-cards-teams",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/experience-enhanced-adaptive-cards-teams; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/experience-enhanced-adaptive-cards-teams"
@@ -21839,80 +21839,80 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-improved-cloud-migration-status-overview",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-improved-cloud-migration-status-overview; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-improved-cloud-migration-status-overview"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-more-productivity-out-optimized-action-bar-all-app-pages",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-more-productivity-out-optimized-action-bar-all-app-pages; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-more-productivity-out-optimized-action-bar-all-app-pages"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-reference-information-customer-ledger-entry-through-posting",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-reference-information-customer-ledger-entry-through-posting; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-reference-information-customer-ledger-entry-through-posting"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-started-more-sample-power-automate-templates-power-apps",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-started-more-sample-power-automate-templates-power-apps; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-started-more-sample-power-automate-templates-power-apps"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-unblocked-using-actionable-error-messages-select-application-areas",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-unblocked-using-actionable-error-messages-select-application-areas; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-unblocked-using-actionable-error-messages-select-application-areas"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/go-implementation-interfaces",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/go-implementation-interfaces; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/go-implementation-interfaces"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/improved-alignment-headers-statistics-pages",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/improved-alignment-headers-statistics-pages; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/improved-alignment-headers-statistics-pages"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/improved-compiler-resource-handling-faster-code-analyzers",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/improved-compiler-resource-handling-faster-code-analyzers; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/improved-compiler-resource-handling-faster-code-analyzers"
@@ -21929,20 +21929,20 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/intellisense-indicator-temporary-tables",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/intellisense-indicator-temporary-tables; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/intellisense-indicator-temporary-tables"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/intellisense-suggestion-enum-ordinal-value",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/intellisense-suggestion-enum-ordinal-value; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/intellisense-suggestion-enum-ordinal-value"
@@ -21969,20 +21969,20 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/iterating-foreach-text-variables",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/iterating-foreach-text-variables; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/iterating-foreach-text-variables"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/manage-user-permissions-using-security-groups",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/manage-user-permissions-using-security-groups; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/manage-user-permissions-using-security-groups"
@@ -21999,50 +21999,50 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-approval-workflow-experience-templates-power-automate",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-approval-workflow-experience-templates-power-automate; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-approval-workflow-experience-templates-power-automate"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-rule-enforce-pragma-warning-disable-specifying-disabled-rule",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-rule-enforce-pragma-warning-disable-specifying-disabled-rule; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-rule-enforce-pragma-warning-disable-specifying-disabled-rule"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-telemetry-events-data",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-telemetry-events-data; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-telemetry-events-data"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/non-deductible-partly-deductible-vat-expands-functionality",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/non-deductible-partly-deductible-vat-expands-functionality; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/non-deductible-partly-deductible-vat-expands-functionality"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/performance--odata-calls-are-now-faster",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/performance--odata-calls-are-now-faster; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/performance--odata-calls-are-now-faster"
@@ -22056,30 +22056,30 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/post-multiple-transfer-orders-at-same-time",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/post-multiple-transfer-orders-at-same-time; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/post-multiple-transfer-orders-at-same-time"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/preview-item-journals-before-posting",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/preview-item-journals-before-posting; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/preview-item-journals-before-posting"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/provide-title-custom-actions-error-dialogs",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/provide-title-custom-actions-error-dialogs; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/provide-title-custom-actions-error-dialogs"
@@ -22096,60 +22096,60 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/review-general-ledger-accounts-faster",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/review-general-ledger-accounts-faster; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/review-general-ledger-accounts-faster"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/select-dataverse-environment-used-actions-based-power-automate-flows",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/select-dataverse-environment-used-actions-based-power-automate-flows; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/select-dataverse-environment-used-actions-based-power-automate-flows"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/set-default-dimensions-locations-inventory-documents-journals",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/set-default-dimensions-locations-inventory-documents-journals; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/set-default-dimensions-locations-inventory-documents-journals"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/set-up-sync-master-data-across-companies",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/set-up-sync-master-data-across-companies; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/set-up-sync-master-data-across-companies"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/ship-receive-non-inventory-items-warehouse-documents",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/ship-receive-non-inventory-items-warehouse-documents; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/ship-receive-non-inventory-items-warehouse-documents"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/shopify-connector-becomes-extensible",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/shopify-connector-becomes-extensible; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/shopify-connector-becomes-extensible"
@@ -22166,50 +22166,50 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/support-multiple-al-package-cache-symbols-paths",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/support-multiple-al-package-cache-symbols-paths; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/support-multiple-al-package-cache-symbols-paths"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/supporting-more-countriesregions",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/supporting-more-countriesregions; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/supporting-more-countriesregions"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/swedish-localization-app--delocalization",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/swedish-localization-app--delocalization; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/swedish-localization-app--delocalization"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/synchronize-returns-refunds-shopify",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/synchronize-returns-refunds-shopify; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/synchronize-returns-refunds-shopify"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/tailor-action-bar-fit-needs-document-lines",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/tailor-action-bar-fit-needs-document-lines; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/tailor-action-bar-fit-needs-document-lines"
@@ -22226,30 +22226,30 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/turn-off-event-based-synch-specific-integration-table-mappings",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/turn-off-event-based-synch-specific-integration-table-mappings; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/turn-off-event-based-synch-specific-integration-table-mappings"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/undo-transfer-shipments",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/undo-transfer-shipments; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/undo-transfer-shipments"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/urls-includerulesets",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/urls-includerulesets; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/urls-includerulesets"
@@ -22266,40 +22266,40 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-item-tracking-codes-visibility-creation-new-entries",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-item-tracking-codes-visibility-creation-new-entries; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-item-tracking-codes-visibility-creation-new-entries"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-shopify-connector",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-shopify-connector; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-shopify-connector"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-transfer-order-select-multiple-items-mandatory-fields",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-transfer-order-select-multiple-items-mandatory-fields; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-transfer-order-select-multiple-items-mandatory-fields"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-warehouse-inventory-tracking-areas",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-warehouse-inventory-tracking-areas; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-warehouse-inventory-tracking-areas"
@@ -22316,20 +22316,20 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-attachments-document-lines-while-sending-emails",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-attachments-document-lines-while-sending-emails; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-attachments-document-lines-while-sending-emails"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-business-events-notify-trigger-external-systems",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-business-events-notify-trigger-external-systems; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-business-events-notify-trigger-external-systems"
@@ -22346,20 +22346,20 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-enhanced-mail-merge-word-templates",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-enhanced-mail-merge-word-templates; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-enhanced-mail-merge-word-templates"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-power-automate-post-adaptive-card-or-link-business-central-record",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-power-automate-post-adaptive-card-or-link-business-central-record; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-power-automate-post-adaptive-card-or-link-business-central-record"
@@ -257595,12 +257595,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/dataverse-data-change-events",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/dataverse-data-change-events",
-    "scope": "Canonical Microsoft Learn destination for Dataverse data change events. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Emit data change events from Business Central virtual tables and updated V185."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2019wave2/dynamics365-business-central/add-links-navigation-menu",
@@ -257748,30 +257748,30 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/add-additional-columns-through-personalization-various-pages-gain-more-insight",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/add-additional-columns-through-personalization-various-pages-gain-more-insight",
-    "scope": "Canonical Microsoft Learn destination for Add additional columns through personalization in various pages to gain more insight. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Additional columns through personalization and updated V178."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/add-non-inventory-items-requisition-planning-worksheets",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/add-non-inventory-items-requisition-planning-worksheets",
-    "scope": "Canonical Microsoft Learn destination for Add non-inventory items on requisition and planning worksheets. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Non-inventory items in requisition and planning worksheets and updated V173."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/al-api-sharing-files-365",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/al-api-sharing-files-365",
-    "scope": "Canonical Microsoft Learn destination for AL access to viewing and sharing files in OneDrive. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Use AL to view and share files in OneDrive and updated V174."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/al-compiler-diagnostic-messages-includes-urls",
@@ -257793,21 +257793,21 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/chart-accounts-overview-page--aligning-columns-chart-accounts-page",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/chart-accounts-overview-page--aligning-columns-chart-accounts-page",
-    "scope": "Canonical Microsoft Learn destination for Chart of Accounts Overview page \u00e2\u0080\u0093 aligning columns with Chart of Accounts page. Saved article body awaits content review."
+    "scope": "Verified archived Microsoft release article and cataloged Align columns on the Chart of Accounts Overview."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/copying-environments-different-types",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/copying-environments-different-types",
-    "scope": "Canonical Microsoft Learn destination for Copying environments of different types. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Copying environments of different types and updated V171."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/default-line-type-sales-purchase-documents",
@@ -257820,12 +257820,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/edit-excel-recurring-general-journals-intercompany-general-journals",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/edit-excel-recurring-general-journals-intercompany-general-journals",
-    "scope": "Canonical Microsoft Learn destination for Edit in Excel in recurring general journals and intercompany general journals. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Edit in Excel support and added the V172 record."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/enable-or-disable-item-reference-inventory-setup",
@@ -257847,12 +257847,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/force-sync-customer-specific-extensions-online-environments",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/force-sync-customer-specific-extensions-online-environments",
-    "scope": "Canonical Microsoft Learn destination for Force sync of customer-specific extensions in online environments. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Force schema synchronization for per-tenant extensions online and updated V173."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/improved-user-experience-keep-posting-setup-dimension-issues-going-wrong",
@@ -257874,57 +257874,57 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/locations-non-inventory-items",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/locations-non-inventory-items",
-    "scope": "Canonical Microsoft Learn destination for Locations for non-inventory items. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Specify locations for non-inventory items and updated V171."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/more-control-over-address-information-data-entry",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/more-control-over-address-information-data-entry",
-    "scope": "Canonical Microsoft Learn destination for More control over address information data entry. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for the address-entry setting and added the V175 record."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/more-control-over-currency-exchange-rate-adjustment",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/more-control-over-currency-exchange-rate-adjustment",
-    "scope": "Canonical Microsoft Learn destination for More control over currency exchange rate adjustment. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Filter currency exchange rate adjustments by account and updated V175."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/operations-log-enhancements",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/operations-log-enhancements",
-    "scope": "Canonical Microsoft Learn destination for Operations log enhancements. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Operations log enhancements and updated V171."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/production-boms-routes-stockkeeping-units-planning-scenarios",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/production-boms-routes-stockkeeping-units-planning-scenarios",
-    "scope": "Canonical Microsoft Learn destination for Production BOMs and routes on stockkeeping units in planning scenarios. Saved article body awaits content review."
+    "scope": "Verified archived Microsoft release article and cataloged Use stockkeeping unit production BOMs and routings in planning."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/remove-obsolete-reports-204-205-206-207",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/remove-obsolete-reports-204-205-206-207",
-    "scope": "Canonical Microsoft Learn destination for Remove obsolete reports 204, 205, 206, and 207. Saved article body awaits content review."
+    "scope": "Verified archived Microsoft release article and cataloged Remove legacy sales document reports 204 through 207."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/restarting-environments",
@@ -257937,696 +257937,696 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/richer-access-control-extension-source-cloud-environments",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/richer-access-control-extension-source-cloud-environments",
-    "scope": "Canonical Microsoft Learn destination for Richer access control for extension source in cloud environments. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Control access to AL extension source with resource exposure policies and updated V174."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/rounding-base-unit-measure",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/rounding-base-unit-measure",
-    "scope": "Canonical Microsoft Learn destination for Rounding for base unit of measure. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Set quantity rounding precision for the base unit of measure and updated V171."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/search-help-pane",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/search-help-pane",
-    "scope": "Canonical Microsoft Learn destination for Search from the Help pane. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Search Business Central documentation from the Help pane and updated V173."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/share-record-link-teams",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/share-record-link-teams",
-    "scope": "Canonical Microsoft Learn destination for Share a record link to Microsoft Teams. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Share Business Central record to Teams and updated V174."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/shipping-agent-information-copied-sales-orders-warehouse-shipments",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/shipping-agent-information-copied-sales-orders-warehouse-shipments",
-    "scope": "Canonical Microsoft Learn destination for Shipping agent information is copied from sales orders to warehouse shipments. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Shipping agent information is copied from sales orders to warehouse shipments and updated V172."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/tour-business-central-help-users-know-basics",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/tour-business-central-help-users-know-basics",
-    "scope": "Canonical Microsoft Learn destination for Tour of Business Central to help users get to know the basics. Saved article body awaits content review."
+    "scope": "Verified archived Microsoft release article and cataloged Include platform controls in Business Central tours."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/unlock-time-sheets-business-central-using-assisted-setup-data-entry-mobile-devices",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/unlock-time-sheets-business-central-using-assisted-setup-data-entry-mobile-devices",
-    "scope": "Canonical Microsoft Learn destination for Unlock time sheets in Business Central using assisted setup and data entry on mobile devices. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for the mobile time sheet experience and added the V178 record."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/use-new-templates-same-flexibility-as-configuration-templates",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/use-new-templates-same-flexibility-as-configuration-templates",
-    "scope": "Canonical Microsoft Learn destination for Use new templates with same flexibility as configuration templates. Saved article body awaits content review."
+    "scope": "Verified archived Microsoft release article and cataloged Apply and save flexible master data templates."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/use-two-dimensional-barcodes-reports-business-central-online",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/use-two-dimensional-barcodes-reports-business-central-online",
-    "scope": "Canonical Microsoft Learn destination for Use two-dimensional barcodes in reports (Business Central online). Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Use two-dimensional barcodes in reports (Business Central online) and updated V172."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/action-group-run-chosen-instant-power-automate",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/action-group-run-chosen-instant-power-automate",
-    "scope": "Canonical Microsoft Learn destination for Action group to run chosen instant Power Automate flow. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Add action on card and list pages to trigger a chosen flow from Business Central web client and updated V188."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/allow-sell-to-bill-to-customers-be-different-jobs",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/allow-sell-to-bill-to-customers-be-different-jobs",
-    "scope": "Canonical Microsoft Learn destination for Allow the sell-to and bill-to customers to be different for jobs. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Allow sell-to and bill-to customers to be different for jobs and updated V184."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/bank-deposits",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/bank-deposits",
-    "scope": "Canonical Microsoft Learn destination for Create bank deposits. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Create and post bank deposits and updated V183."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/bank-reconciliation",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/bank-reconciliation",
-    "scope": "Canonical Microsoft Learn destination for Bank Account Statement report. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Bank Account Statement report and updated V187."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/block-vat-general-posting-setups",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/block-vat-general-posting-setups",
-    "scope": "Canonical Microsoft Learn destination for Block VAT and General Posting Setups. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Block VAT and General Posting Setups and updated V182."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/blocking-deletion-gl-accounts",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/blocking-deletion-gl-accounts",
-    "scope": "Canonical Microsoft Learn destination for Blocking deletion of G/L accounts. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Blocking deletion of G/L accounts and updated V179."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/change-default-company-bank-account-sales-service-documents",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/change-default-company-bank-account-sales-service-documents",
-    "scope": "Canonical Microsoft Learn destination for Change default company bank account on sales and service documents. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Change default company bank account on sales and service documents and updated V184."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/check-documents-journals-background",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/check-documents-journals-background",
-    "scope": "Canonical Microsoft Learn destination for Check documents and journals in while you work. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Check documents and journals while you work and updated V187."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/consolidate-customer-vendor-balances",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/consolidate-customer-vendor-balances",
-    "scope": "Canonical Microsoft Learn destination for Consolidate customer and vendor balances. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Consolidate customer and vendor balances and updated V186."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/context-aware-links-help-pane-partners",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/context-aware-links-help-pane-partners",
-    "scope": "Canonical Microsoft Learn destination for Context-aware links in the Help pane from Microsoft and partners. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Show context-aware Microsoft and partner links in the Help pane and updated V187."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/finding-documents-entries-efficiently",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/finding-documents-entries-efficiently",
-    "scope": "Canonical Microsoft Learn destination for Finding documents and entries efficiently. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Finding documents and entries efficiently and updated V186."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/fixed-quantity-product-bills-materials",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/fixed-quantity-product-bills-materials",
-    "scope": "Canonical Microsoft Learn destination for Fixed Quantity in product bills of materials. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Fixed Quantity in production bills of materials and updated V181."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/improvements-power-automate-power-apps-connector",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/improvements-power-automate-power-apps-connector",
-    "scope": "Canonical Microsoft Learn destination for Improvements to the Power Automate and Power Apps connector. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Find data and add related records with the Power Platform connector and updated V188."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/in-client-performance-profiler",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/in-client-performance-profiler",
-    "scope": "Canonical Microsoft Learn destination for In-client performance profiler. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Profile performance from the Business Central client and updated V180."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/intercompany-postings-have-auto-accept-transaction-enabled-intercompany-general-journals",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/intercompany-postings-have-auto-accept-transaction-enabled-intercompany-general-journals",
-    "scope": "Canonical Microsoft Learn destination for Auto-accept transactions for intercompany journals. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Auto-accept transactions for intercompany journals and updated V187."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/introduce-copy-link-option-share-menu",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/introduce-copy-link-option-share-menu",
-    "scope": "Canonical Microsoft Learn destination for Copy link from Share menu. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Copy link from the Share menu and updated V183."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/log-emails-using-shared-mailbox-graph-api",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/log-emails-using-shared-mailbox-graph-api",
-    "scope": "Canonical Microsoft Learn destination for Log emails using a shared mailbox and Graph API. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Log emails using a shared mailbox and Microsoft Graph and updated V185."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/more-control-over-deferrals-posting",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/more-control-over-deferrals-posting",
-    "scope": "Canonical Microsoft Learn destination for More control over deferrals posting. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Control deferral posting periods and updated V182."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/multiple-layouts-same-type-reports-report-extensions",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/multiple-layouts-same-type-reports-report-extensions",
-    "scope": "Canonical Microsoft Learn destination for Multiple layouts of the same type in reports and report extensions. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Define multiple layouts of the same type in report objects and updated V180."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-capabilities-financial-reporting-account-schedules",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-capabilities-financial-reporting-account-schedules",
-    "scope": "Canonical Microsoft Learn destination for New capabilities for financial reporting with account schedules. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Customize account schedule report presentation and updated V186."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-isolated-event-oncompanyopencompleted",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-isolated-event-oncompanyopencompleted",
-    "scope": "Canonical Microsoft Learn destination for New isolated event OnCompanyOpenCompleted. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Subscribe to the isolated OnCompanyOpenCompleted event and updated V183."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-pwa-app-replaces-windows-desktop-app-uwp",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-pwa-app-replaces-windows-desktop-app-uwp",
-    "scope": "Canonical Microsoft Learn destination for New desktop app delivering full web client experience on desktop is listed in the Microsoft Store. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Install the Business Central web app from Microsoft Store and updated V188."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-ui-entering-demand-forecasts-add-support-variant-code-other-improvements",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-ui-entering-demand-forecasts-add-support-variant-code-other-improvements",
-    "scope": "Canonical Microsoft Learn destination for New UI for entering demand forecasts to add support for variant code and other improvements. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Enter demand forecasts by item variant and updated V189."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/outlook-add-in-add-attachments-emails-directly-business-central-documents",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/outlook-add-in-add-attachments-emails-directly-business-central-documents",
-    "scope": "Canonical Microsoft Learn destination for Outlook add-in \u00e2\u0080\u0093 add email attachments to Business Central records. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Add email attachments to records from the Outlook add-in and updated V184."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/payment-reconciliation-journal",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/payment-reconciliation-journal",
-    "scope": "Canonical Microsoft Learn destination for Payment reconciliation journal - Preview Posting enabled. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Payment reconciliation journal - Preview Posting enabled and updated V189."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/release-reopen-multiple-documents",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/release-reopen-multiple-documents",
-    "scope": "Canonical Microsoft Learn destination for Release and reopen multiple documents. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Release and reopen multiple documents and updated V181."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/set-default-dimensions-locations",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/set-default-dimensions-locations",
-    "scope": "Canonical Microsoft Learn destination for Set default dimensions on locations. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Set default dimensions on locations and updated V179."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/shopify-connector",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/shopify-connector",
-    "scope": "Canonical Microsoft Learn destination for Shopify connector. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Shopify Connector and updated V185."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/support-inventory-pick-warehouse-pick-operations-jobs",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/support-inventory-pick-warehouse-pick-operations-jobs",
-    "scope": "Canonical Microsoft Learn destination for Support inventory pick and warehouse pick operations for jobs. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Support inventory pick and warehouse pick operations for jobs and updated V183."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/support-rich-text-teaching-tips-tours",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/support-rich-text-teaching-tips-tours",
-    "scope": "Canonical Microsoft Learn destination for Support for rich text in teaching tips and tours. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Use rich text and links in teaching tips and tours and updated V180."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/users-export-report-datasets-xml",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/users-export-report-datasets-xml",
-    "scope": "Canonical Microsoft Learn destination for Users can export report datasets to XML. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Export report datasets to XML and updated V179."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/users-use-excel-design-layouts-reports",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/users-use-excel-design-layouts-reports",
-    "scope": "Canonical Microsoft Learn destination for Use Excel to design layouts for reports. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Design report layouts in Excel and updated V180."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/add-mediaimage-support-business-central-connectors",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/add-mediaimage-support-business-central-connectors",
-    "scope": "Canonical Microsoft Learn destination for Add media/image support for Business Central connectors. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release plan and recorded Media/image support for Business Central connectors in V200."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/better-bank-reconciliation-checks",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/better-bank-reconciliation-checks",
-    "scope": "Canonical Microsoft Learn destination for Better bank reconciliation for checks and improved reporting. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release plan and recorded Match bank reconciliation checks using check ledger entries in V200."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/configure-onedrive-integration",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/configure-onedrive-integration",
-    "scope": "Canonical Microsoft Learn destination for Configure OneDrive integration. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Configure OneDrive integration with assisted setup and updated V196."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/enable-noimplicitwith-feature-default",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/enable-noimplicitwith-feature-default",
-    "scope": "Canonical Microsoft Learn destination for Enable NoImplicitWith feature by default. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Enable NoImplicitWith by default for new AL projects and updated V194."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/exclude-temporary-records-when-debugging-writing-records",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/exclude-temporary-records-when-debugging-writing-records",
-    "scope": "Canonical Microsoft Learn destination for Exclude temporary records when debugging record writes. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Skip temporary records when breaking on writes in the AL debugger and updated V195."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/exclude-try-functions-when-debugging-errors",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/exclude-try-functions-when-debugging-errors",
-    "scope": "Canonical Microsoft Learn destination for Exclude Try functions when debugging errors. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Exclude Try functions when breaking on errors in the AL debugger and updated V195."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/extended-text-functionality-vat-clauses",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/extended-text-functionality-vat-clauses",
-    "scope": "Canonical Microsoft Learn destination for Extended text functionality for VAT clauses. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release plan and recorded Use extended text on VAT clauses in V200."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/field-applicationarea-defaults-page-value",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/field-applicationarea-defaults-page-value",
-    "scope": "Canonical Microsoft Learn destination for ApplicationArea on fields defaults to page value. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Inherit ApplicationArea from the page for page fields and updated V194."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/financial-reporting-replaces-account-schedules",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/financial-reporting-replaces-account-schedules",
-    "scope": "Canonical Microsoft Learn destination for Financial reporting replaces account schedules. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Financial reporting replaces account schedules and updated V194."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/find-posted-non-posted-document-lines-search",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/find-posted-non-posted-document-lines-search",
-    "scope": "Canonical Microsoft Learn destination for Find posted and non-posted document lines in search. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release plan and added Find posted and unposted document lines in Tell Me in V199."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/launch-specific-company-visual-studio-code",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/launch-specific-company-visual-studio-code",
-    "scope": "Canonical Microsoft Learn destination for Launch in a specific company from Visual Studio Code. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Launch an AL session in a specific company from Visual Studio Code and updated V194."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/legacy-list-views-are-hidden",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/legacy-list-views-are-hidden",
-    "scope": "Canonical Microsoft Learn destination for Legacy list views will be hidden. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release plan and added Hide legacy list views through Feature Management in V199."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/modern-action-bar",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/modern-action-bar",
-    "scope": "Canonical Microsoft Learn destination for Modern Action Bar. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Modern action bar and updated V198."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/more-improved-communications-admins",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/more-improved-communications-admins",
-    "scope": "Canonical Microsoft Learn destination for Get more, better communications as admin. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Get more, better communications as admin and updated V196."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/more-visibility-into-outages",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/more-visibility-into-outages",
-    "scope": "Canonical Microsoft Learn destination for Get more visibility into service interruptions. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Get more visibility into service interruptions and updated V196."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/new-command-generate-or-update-al-permission-set",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/new-command-generate-or-update-al-permission-set",
-    "scope": "Canonical Microsoft Learn destination for New command to generate or update AL permission set. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Generate or update AL permission sets from Visual Studio Code and updated V196."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/new-vat-date-field-documents-entries",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/new-vat-date-field-documents-entries",
-    "scope": "Canonical Microsoft Learn destination for New VAT Date field on documents and entries. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Use VAT Date on documents and entries and updated V195."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/performance--developers-use-database-rowversion-al",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/performance--developers-use-database-rowversion-al",
-    "scope": "Canonical Microsoft Learn destination for Access database row version from AL code. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Read the database row version from AL and updated V192."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/personalize-design-automate-action-group-web-client",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/personalize-design-automate-action-group-web-client",
-    "scope": "Canonical Microsoft Learn destination for Personalize and design the Automate actions in the web client. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Personalize and design Automate actions in the web client and updated V195."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/post-item-charges-each-step-process",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/post-item-charges-each-step-process",
-    "scope": "Canonical Microsoft Learn destination for Post item charges for each step of the process. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release plan and added Post item charges on partial invoices in V199."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/power-apps-power-automate-support-document-attachments",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/power-apps-power-automate-support-document-attachments",
-    "scope": "Canonical Microsoft Learn destination for Power Apps and Power Automate support for document attachments. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Power Apps and Power Automate support for document attachments and updated V198."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/primary-key-indicator-record-tooltip",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/primary-key-indicator-record-tooltip",
-    "scope": "Canonical Microsoft Learn destination for Record tooltip has new primary key indicator. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for See primary key field order in AL record tooltips and updated V192."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/rely-personalization-show-or-hide-power-bi-parts-lists",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/rely-personalization-show-or-hide-power-bi-parts-lists",
-    "scope": "Canonical Microsoft Learn destination for Rely on personalization to show or hide Power BI parts on lists. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Show or hide Power BI parts on lists using personalization and updated V192."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/resourceexposurepolicy-now-set-allow-debug-download-app-source-symbols-when-using-algo-project-template",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/resourceexposurepolicy-now-set-allow-debug-download-app-source-symbols-when-using-algo-project-template",
-    "scope": "Canonical Microsoft Learn destination for Resource exposure policies for apps are on by default. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Allow source access by default in the AL:Go! project template and updated V193."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/restore-deleted-environments",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/restore-deleted-environments",
-    "scope": "Canonical Microsoft Learn destination for Restore deleted environments. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Restore deleted environments and updated V193."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/reverse-payment-reconciliation-journal-entries",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/reverse-payment-reconciliation-journal-entries",
-    "scope": "Canonical Microsoft Learn destination for Reverse payment reconciliation journal entries. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Reverse payment reconciliation journal entries and updated V198."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/see-primary-key-table-fields-intellisense",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/see-primary-key-table-fields-intellisense",
-    "scope": "Canonical Microsoft Learn destination for See the primary key for table fields in IntelliSense. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for See primary key field order in AL IntelliSense and updated V190."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/service--minor-improvements",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/service--minor-improvements",
-    "scope": "Canonical Microsoft Learn destination for Service - minor improvements. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release plan and added Configure email body layouts for service reports, Include service and non-inventory items in standard service codes in V197."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/set-up-data-exchange-more-easily",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/set-up-data-exchange-more-easily",
-    "scope": "Canonical Microsoft Learn destination for Set up data exchange more easily. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release plan and added Group, sort, and transform external data in Data Exchange in V197."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/smoother-app-installation-autorun-apps-setup-page-post-installation",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/smoother-app-installation-autorun-apps-setup-page-post-installation",
-    "scope": "Canonical Microsoft Learn destination for Easily install and set up new apps. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Open app setup at the end of installation and updated V193."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/switch-companies-across-environments",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/switch-companies-across-environments",
-    "scope": "Canonical Microsoft Learn destination for Switch companies across environments. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Switch companies across environments and updated V191."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/track-items-that-are-used-projects-including-picks",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/track-items-that-are-used-projects-including-picks",
-    "scope": "Canonical Microsoft Learn destination for Track items that are used in projects, including picks. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release plan and added Track items on job planning lines in V197."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/use-option-access-syntax-formulas",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/use-option-access-syntax-formulas",
-    "scope": "Canonical Microsoft Learn destination for Use option access syntax in formulas. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Use symbolic option access syntax in AL formulas and updated V191."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/users-choose-report-layout-request-page",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/users-choose-report-layout-request-page",
-    "scope": "Canonical Microsoft Learn destination for Choose the report layout on request page. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Choose the report layout on the request page and updated V190."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/view-size-text-code-fields-page-inspection",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/view-size-text-code-fields-page-inspection",
-    "scope": "Canonical Microsoft Learn destination for View size of text, code fields in page inspection. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for View the length of Text and Code fields in page inspection and updated V190."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/visualize-code-lines-executed-snapshot-capture",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/visualize-code-lines-executed-snapshot-capture",
-    "scope": "Canonical Microsoft Learn destination for Visualize code lines executed in snapshot capture. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Show executed lines during snapshot debugging playback and updated V191."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/improve-approval-processes-via-power-automate",
@@ -258645,5 +258645,573 @@
     "httpStatus": 200,
     "linkedFrom": "https://learn.microsoft.com/en-us/business-applications-release-notes/april19/dynamics365-business-central/application-enhancements",
     "scope": "Canonical Microsoft Learn destination for Application enhancements. Saved article body awaits content review."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-improved-pages-report-layout-administration",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-improved-pages-report-layout-administration",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Manage layouts from the Report Layouts page and updated V190."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/access-actions-navigation-menu-efficiently-keyboard",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/access-actions-navigation-menu-efficiently-keyboard",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Navigate actions and menus using keyboard KeyTips and updated V201."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/al-explorer-al-home-visual-studio-code-al-extension",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/al-explorer-al-home-visual-studio-code-al-extension",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for AL Explorer and AL Home in Visual Studio Code and updated V201."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-attachments-document-lines-while-sending-emails",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-attachments-document-lines-while-sending-emails",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Use attachments from document lines while sending emails and updated V201."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/add-more-columns-through-personalization-gain-more-insight-more-pages",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/add-more-columns-through-personalization-gain-more-insight-more-pages",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Personalize pages with more posting and inventory fields and updated V202."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-enhanced-mail-merge-word-templates",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-enhanced-mail-merge-word-templates",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Use related entities and calculated fields in Word templates and updated V202."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-power-automate-post-adaptive-card-or-link-business-central-record",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-power-automate-post-adaptive-card-or-link-business-central-record",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Post adaptive card or link to Business Central record with Power Automate and updated V202."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-warehouse-inventory-tracking-areas",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-warehouse-inventory-tracking-areas",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Streamline warehouse document creation and item tracking and updated V203."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-business-events-notify-trigger-external-systems",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-business-events-notify-trigger-external-systems",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Use business events to notify and trigger external systems and updated V203."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-transfer-order-select-multiple-items-mandatory-fields",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-transfer-order-select-multiple-items-mandatory-fields",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Select multiple items and identify required fields in transfer orders and updated V204."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/undo-transfer-shipments",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/undo-transfer-shipments",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Undo transfer shipments and updated V204."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/tailor-action-bar-fit-needs-document-lines",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/tailor-action-bar-fit-needs-document-lines",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Personalize actions on document line parts and updated V204."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/ship-receive-non-inventory-items-warehouse-documents",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/ship-receive-non-inventory-items-warehouse-documents",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Ship and receive non-inventory items on warehouse documents and updated V204."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/drag-drop-files-onto-file-upload-dialog",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/drag-drop-files-onto-file-upload-dialog",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Drag and drop a file onto the file upload dialog and updated V204."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/set-up-sync-master-data-across-companies",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/set-up-sync-master-data-across-companies",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Synchronize master data across companies and updated V205."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/set-default-dimensions-locations-inventory-documents-journals",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/set-default-dimensions-locations-inventory-documents-journals",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Apply default location dimensions to inventory documents and journals and updated V205."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/review-general-ledger-accounts-faster",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/review-general-ledger-accounts-faster",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Review general ledger accounts faster and updated V205."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/post-multiple-transfer-orders-at-same-time",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/post-multiple-transfer-orders-at-same-time",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Post multiple transfer orders at the same time and updated V205."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/preview-item-journals-before-posting",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/preview-item-journals-before-posting",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Preview posting for journals and documents and updated V205."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/provide-title-custom-actions-error-dialogs",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/provide-title-custom-actions-error-dialogs",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Set a title and custom actions on AL error dialogs and updated V206."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/manage-user-permissions-using-security-groups",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/manage-user-permissions-using-security-groups",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Manage Business Central permissions with security groups and updated V206."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/define-content-created-warehouse-documents-filters",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/define-content-created-warehouse-documents-filters",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Filter the content of created inventory warehouse documents and updated V206."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/catalog-items-use-standard-number-series-be-included-blanket-sales-orders",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/catalog-items-use-standard-number-series-be-included-blanket-sales-orders",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Use item number series for catalog items and add them to blanket orders and updated V206."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/allow-application-tenant-databases-differ-collation",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/allow-application-tenant-databases-differ-collation",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Allow application and tenant databases to differ in collation and updated V206."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/control-database-locking-behavior",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/control-database-locking-behavior",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Set record read isolation in AL and updated V207."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/analyze-group-pivot-data-list-pages-using-multiple-tabs",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/analyze-group-pivot-data-list-pages-using-multiple-tabs",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Analyze, group, and pivot data on list pages and updated V207."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/iterating-foreach-text-variables",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/iterating-foreach-text-variables",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Iterate over Text variables with foreach in AL and updated V208."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/intellisense-suggestion-enum-ordinal-value",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/intellisense-suggestion-enum-ordinal-value",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Get enum ordinal suggestions in AL IntelliSense and updated V208."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/intellisense-indicator-temporary-tables",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/intellisense-indicator-temporary-tables",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Identify temporary tables in AL editor hints and updated V208."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/go-implementation-interfaces",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/go-implementation-interfaces",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Go to AL interface implementations in Visual Studio Code and updated V208."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/support-multiple-al-package-cache-symbols-paths",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/support-multiple-al-package-cache-symbols-paths",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Use multiple symbol cache directories in AL and updated V208."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/urls-includerulesets",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/urls-includerulesets",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Reference shared AL analyzer rulesets by URL and updated V209."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-rule-enforce-pragma-warning-disable-specifying-disabled-rule",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-rule-enforce-pragma-warning-disable-specifying-disabled-rule",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Require explicit diagnostic codes in AL warning suppressions and updated V209."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/code-navigability-event-subscribers",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/code-navigability-event-subscribers",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Navigate AL event subscribers and publishers by identifier and updated V209."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/code-action-removing-applicationarea-fields-when-same-as-page-level",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/code-action-removing-applicationarea-fields-when-same-as-page-level",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Refactor redundant ApplicationArea declarations with AL code actions and updated V209."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/better-instream-support",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/better-instream-support",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Read AL InStream length and position and updated V209."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/shopify-connector-becomes-extensible",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/shopify-connector-becomes-extensible",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Extend the Shopify Connector at supported extension points and updated V210."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/turn-off-event-based-synch-specific-integration-table-mappings",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/turn-off-event-based-synch-specific-integration-table-mappings",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Turn off event-based sync for specific integration table mappings and updated V210."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/synchronize-returns-refunds-shopify",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/synchronize-returns-refunds-shopify",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Synchronize returns, refunds from Shopify and updated V210."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/select-dataverse-environment-used-actions-based-power-automate-flows",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/select-dataverse-environment-used-actions-based-power-automate-flows",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Select Dataverse environment for Power Automate flow actions and updated V210."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/connect-dataverse-when-business-central-local-currency-if-different-dataverse-base-transaction-currency",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/connect-dataverse-when-business-central-local-currency-if-different-dataverse-base-transaction-currency",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Connect to Dataverse when Business Central local currency is different from Dataverse base transaction currency and updated V210."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-more-productivity-out-optimized-action-bar-all-app-pages",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-more-productivity-out-optimized-action-bar-all-app-pages",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Extend Modern Action Bar optimizations to more application pages and updated V211."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/non-deductible-partly-deductible-vat-expands-functionality",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/non-deductible-partly-deductible-vat-expands-functionality",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Non-deductible, partly deductible VAT expands functionality and updated V211."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-approval-workflow-experience-templates-power-automate",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-approval-workflow-experience-templates-power-automate",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for New approval workflow experience with Power Automate templates and updated V211."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-improved-cloud-migration-status-overview",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-improved-cloud-migration-status-overview",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Review failures and skipped data in cloud migration and updated V212."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/define-regional-settings-per-report-using-region-property",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/define-regional-settings-per-report-using-region-property",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Configure date and number formats by report region and updated V212."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/business-central-server-runs-net-6",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/business-central-server-runs-net-6",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Run Business Central Server on .NET 6 and updated V212."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/performance--odata-calls-are-now-faster",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/performance--odata-calls-are-now-faster",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Improve OData session startup and metadata performance and updated V212."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/improved-compiler-resource-handling-faster-code-analyzers",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/improved-compiler-resource-handling-faster-code-analyzers",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Configure background analysis scope for AL code analyzers and updated V213."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/attach-al-debugger-active-session-or-next-session-specific-user",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/attach-al-debugger-active-session-or-next-session-specific-user",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Attach AL debugger to active session or next session and updated V213."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-item-tracking-codes-visibility-creation-new-entries",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-item-tracking-codes-visibility-creation-new-entries",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Simplify item tracking code setup and visibility and updated V214."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/demo-tool-data-warehouse-inventory-scenarios",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/demo-tool-data-warehouse-inventory-scenarios",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Generate Contoso Coffee demo data for warehouse and inventory scenarios and updated V214."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/automatic-account-codes",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/automatic-account-codes",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Save time with automatic account codes and updated V214."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/experience-enhanced-adaptive-cards-teams",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/experience-enhanced-adaptive-cards-teams",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Improve Business Central record cards in Microsoft Teams and updated V215."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/easily-set-up-access-365-licenses",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/easily-set-up-access-365-licenses",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Set up Business Central access with Microsoft 365 licenses through a wizard and updated V215."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/configure-security-controls-teams-cards",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/configure-security-controls-teams-cards",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Hide Business Central record summaries on new Teams cards and updated V215."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/copy-links-when-posting-general-journals",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/copy-links-when-posting-general-journals",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Copy Links when posting general journals and updated V215."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-telemetry-events-data",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-telemetry-events-data",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Add diagnostic fields to web service and AL telemetry and updated V216."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/delegated-admins-job-queue-entries-are-run-user",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/delegated-admins-job-queue-entries-are-run-user",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Prepare job queue entries as a delegated administrator and updated V216."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/swedish-localization-app--delocalization",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/swedish-localization-app--delocalization",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Swedish localization delivered as extension and updated V216."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-started-more-sample-power-automate-templates-power-apps",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-started-more-sample-power-automate-templates-power-apps",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Get started with more sample Power Automate templates and Power Apps and updated V216."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/avoid-document-number-errors-when-post-item-journals",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/avoid-document-number-errors-when-post-item-journals",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Renumber document numbers in item journals and updated V217."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/create-resume-interactions-using-guided-experience",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/create-resume-interactions-using-guided-experience",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Create contact interactions using guided steps and updated V217."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-reference-information-customer-ledger-entry-through-posting",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-reference-information-customer-ledger-entry-through-posting",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Carry Your Reference through customer ledger posting and updated V217."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/audit-file-export",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/audit-file-export",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for W1 \u2014 Provide SAF-T through the Audit File Export extension and updated V218."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-unblocked-using-actionable-error-messages-select-application-areas",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-unblocked-using-actionable-error-messages-select-application-areas",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Get unblocked using actionable error messages in select application areas and updated V218."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-shopify-connector",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-shopify-connector",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Configure Shopify templates, order release, and shop synchronization and updated V219."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/improved-alignment-headers-statistics-pages",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/improved-alignment-headers-statistics-pages",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Automatically align headers in fixed-layout page groups and updated V220."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--british-virgin-islands",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--british-virgin-islands",
+    "scope": "Reviewed Microsoft release note: July 2023 online availability through partner localization for British Virgin Islands. Covered by the BC 22.3 country/region expansion; no separate feature."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--sao-tome-principe",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--sao-tome-principe",
+    "scope": "Reviewed Microsoft release note: July 2023 online availability through partner localization for S\u00e3o Tom\u00e9 and Pr\u00edncipe. Covered by the BC 22.3 country/region expansion; no separate feature."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/supporting-more-countriesregions",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/supporting-more-countriesregions",
+    "scope": "Reviewed Microsoft release note: July 2023 online availability through partner localization for British Virgin Islands and S\u00e3o Tom\u00e9 and Pr\u00edncipe. Covered by the BC 22.3 country/region expansion; no separate feature."
   }
 ]

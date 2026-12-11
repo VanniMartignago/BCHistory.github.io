@@ -1,8 +1,308 @@
 # Business Central research checkpoint
 
+## V220 — Microsoft release evidence
+
+- Added one record with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V220.xlsx) and JSON match across 1,169 records.
+- Completed four additional canonical reviews. This brings the manual batch to 14 of 2,000 since V215.
+- Pending: 0 first readings and 10,879 evidence reviews, plus 0 access retries. Four redirects were excluded from the count. The three localization reviews found coverage in the existing BC 22.3 regional expansion record.
+
+## V219 — Microsoft release evidence
+
+- Added one record with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V219.xlsx) and JSON match across 1,168 records.
+- Completed one additional canonical review. This brings the manual batch to 10 of 2,000 since V215.
+- Pending: 0 first readings and 10,883 evidence reviews, plus 0 access retries. One redirect was excluded from the count. The canonical destination was reviewed and recorded.
+
+## V218 — Microsoft release evidence
+
+- Updated two records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V218.xlsx) and JSON match across 1,167 records.
+- Completed two additional canonical reviews. This brings the manual batch to 9 of 2,000 since V215.
+- Pending: 0 first readings and 10,884 evidence reviews, plus 0 access retries. Two redirects were excluded from the count. The two canonical destinations were reviewed and recorded.
+
+## V217 — Microsoft release evidence
+
+- Added three records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V217.xlsx) and JSON match across 1,167 records.
+- Completed three additional canonical reviews. This brings the manual batch to 7 of 2,000 since V215.
+- Pending: 0 first readings and 10,886 evidence reviews, plus 0 access retries. Three redirects were excluded from the count. The three canonical destinations were reviewed and recorded.
+
+## V216 — Microsoft release evidence
+
+- Added two records and updated two with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V216.xlsx) and JSON match across 1,164 records.
+- Completed four additional canonical reviews. This brings the manual batch to 4 of 2,000 since V215.
+- Pending: 0 first readings and 10,889 evidence reviews, plus 0 access retries. Four redirects were excluded from the count. The four canonical destinations were reviewed and recorded.
+
+## V215 — Microsoft release evidence
+
+- Added three records and updated one with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V215.xlsx) and JSON match across 1,162 records.
+- Completed four additional canonical reviews. This brings the manual batch to 148 of 5,000.
+- Pending: 0 first readings and 10,893 evidence reviews, plus 0 access retries. Four redirects were excluded from the count. The four canonical destinations were reviewed and recorded.
+
+## V214 — Microsoft release evidence
+
+- Added two records and updated one with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V214.xlsx) and JSON match across 1,159 records.
+- Completed three additional canonical reviews. This brings the manual batch to 144 of 5,000.
+- Pending: 0 first readings and 10,897 evidence reviews, plus 0 access retries. Three redirects were excluded from the count. The three canonical destinations were reviewed and recorded.
+
+## V213 — Microsoft release evidence
+
+- Added one record and updated one with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V213.xlsx) and JSON match across 1,157 records.
+- Completed two additional canonical reviews. This brings the manual batch to 141 of 5,000.
+- Pending: 0 first readings and 10,900 evidence reviews, plus 0 access retries. Two redirects were excluded from the count. The two canonical destinations were reviewed and recorded. DataTransfer remains pending: current documentation discusses both upgrade and install, while the BC 22 release note describes the install scenario separately.
+
+## V212 — Microsoft release evidence
+
+- Added four records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V212.xlsx) and JSON match across 1,156 records.
+- Completed four additional canonical reviews. This brings the manual batch to 139 of 5,000.
+- Pending: 0 first readings and 10,902 evidence reviews, plus 0 access retries. Four redirects were excluded from the count. The four canonical destinations were reviewed and recorded. The DataTransfer install-code note remains pending reconciliation with the BC 21 upgrade-code record.
+
+## V211 — Microsoft release evidence
+
+- Added one record and updated two with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V211.xlsx) and JSON match across 1,152 records.
+- Completed three additional canonical reviews. This brings the manual batch to 135 of 5,000.
+- Pending: 0 first readings and 10,906 evidence reviews, plus 0 access retries. Three redirects were excluded from the count. The three canonical destinations were reviewed and recorded.
+
+## V210 — Microsoft release evidence
+
+- Added one record and updated four with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V210.xlsx) and JSON match across 1,151 records.
+- Completed five additional canonical reviews. This brings the manual batch to 132 of 5,000.
+- Pending: 0 first readings and 10,909 evidence reviews, plus 0 access retries. Five redirects were excluded from the count. The five canonical destinations were reviewed and recorded.
+
+## V209 — Microsoft release evidence
+
+- Added five records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V209.xlsx) and JSON match across 1,150 records.
+- Completed five additional canonical reviews. This brings the manual batch to 127 of 5,000.
+- Pending: 0 first readings and 10,914 evidence reviews, plus 0 access retries. Five redirects were excluded from the count. The five canonical destinations were reviewed and recorded.
+
+## V208 — Microsoft release evidence
+
+- Added five records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V208.xlsx) and JSON match across 1,145 records.
+- Completed five additional canonical reviews. This brings the manual batch to 122 of 5,000.
+- Pending: 0 first readings and 10,919 evidence reviews, plus 0 access retries. Five redirects were excluded from the count. The five canonical destinations were reviewed and recorded.
+
+## V207 — Microsoft release evidence
+
+- Updated two records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V207.xlsx) and JSON match across 1,140 records.
+- Completed two additional canonical reviews. This brings the manual batch to 117 of 5,000.
+- Pending: 0 first readings and 10,924 evidence reviews, plus 0 access retries. Two redirects were excluded from the count. The two canonical destinations were reviewed and recorded.
+
+## V206 — Microsoft release evidence
+
+- Updated five records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V206.xlsx) and JSON match across 1,140 records.
+- Completed five additional canonical reviews. This brings the manual batch to 115 of 5,000.
+- Pending: 0 first readings and 10,926 evidence reviews, plus 0 access retries. Five redirects were excluded from the count. The five canonical destinations were reviewed and recorded.
+
+## V205 — Microsoft release evidence
+
+- Updated five records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V205.xlsx) and JSON match across 1,140 records.
+- Completed five additional canonical reviews. This brings the manual batch to 110 of 5,000.
+- Pending: 0 first readings and 10,931 evidence reviews, plus 0 access retries. Five redirects were excluded from the count. The five canonical destinations were reviewed and recorded.
+
+## V204 — Microsoft release evidence
+
+- Updated five records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V204.xlsx) and JSON match across 1,140 records.
+- Completed five additional canonical reviews. This brings the manual batch to 105 of 5,000.
+- Pending: 0 first readings and 10,936 evidence reviews, plus 0 access retries. Five redirects were excluded from the count. The five canonical destinations were reviewed and recorded.
+
+## V203 — Microsoft release evidence
+
+- Added one record and updated one with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V203.xlsx) and JSON match across 1,140 records.
+- Completed two additional canonical reviews. This brings the manual batch to 100 of 5,000.
+- Pending: 0 first readings and 10,941 evidence reviews, plus 0 access retries. Two redirects were excluded from the count. The three canonical destinations were reviewed and recorded.
+
+## V202 — Microsoft release evidence
+
+- Added two records and updated one with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V202.xlsx) and JSON match across 1,139 records.
+- Completed three additional canonical reviews. This brings the manual batch to 98 of 5,000.
+- Pending: 0 first readings and 10,943 evidence reviews, plus 0 access retries. Three redirects were excluded from the count. The three canonical destinations were reviewed and recorded.
+
+## V201 — Microsoft release evidence
+
+- Updated three records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V201.xlsx) and JSON match across 1,137 records.
+- Completed three additional canonical reviews. This brings the manual batch to 95 of 5,000.
+- Pending: 0 first readings and 10,946 evidence reviews, plus 0 access retries. Three redirects were excluded from the count. The three canonical destinations were reviewed and recorded.
+
+## V200 — Microsoft release evidence
+
+- Added two records and updated one with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V200.xlsx) and JSON match across 1,137 records.
+- Completed three additional canonical reviews. This brings the manual batch to 92 of 5,000.
+- Pending: 0 first readings and 10,949 evidence reviews, plus 0 access retries. The exact BC 21 minor for restoring deleted environments remains unverified. The catalog retains 21.0 as the major-release fallback.
+
+## V199 — Microsoft release evidence
+
+- Added three records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V199.xlsx) and JSON match across 1,135 records.
+- Completed three additional canonical reviews. This brings the manual batch to 89 of 5,000.
+- Pending: 0 first readings and 10,952 evidence reviews, plus 0 access retries. The exact BC 21 minor for restoring deleted environments remains unverified. The catalog retains 21.0 as the major-release fallback.
+
+## V198 — Microsoft release evidence
+
+- Updated three records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V198.xlsx) and JSON match across 1,132 records.
+- Completed three additional canonical reviews. This brings the manual batch to 86 of 5,000.
+- Pending: 0 first readings and 10,955 evidence reviews, plus 0 access retries. The exact BC 21 minor for restoring deleted environments remains unverified. The catalog retains 21.0 as the major-release fallback.
+
+## V197 — Microsoft release evidence
+
+- Added four records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V197.xlsx) and JSON match across 1,132 records.
+- Completed three additional canonical reviews. This brings the manual batch to 83 of 5,000.
+- Pending: 0 first readings and 10,958 evidence reviews, plus 0 access retries. The exact BC 21 minor for restoring deleted environments remains unverified. The catalog retains 21.0 as the major-release fallback.
+
+## V196 — Microsoft release evidence
+
+- Updated four records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V196.xlsx) and JSON match across 1,128 records.
+- Completed four additional canonical reviews. This brings the manual batch to 80 of 5,000.
+- Pending: 0 first readings and 10,961 evidence reviews, plus 0 access retries. The exact BC 21 minor for restoring deleted environments remains unverified. The catalog retains 21.0 as the major-release fallback.
+
+## V195 — Microsoft release evidence
+
+- Updated four records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V195.xlsx) and JSON match across 1,128 records.
+- Completed four additional canonical reviews. This brings the manual batch to 76 of 5,000.
+- Pending: 0 first readings and 10,965 evidence reviews, plus 0 access retries. The exact BC 21 minor for restoring deleted environments remains unverified. The catalog retains 21.0 as the major-release fallback.
+
+## V194 — Microsoft release evidence
+
+- Updated four records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V194.xlsx) and JSON match across 1,128 records.
+- Completed four additional canonical reviews. This brings the manual batch to 72 of 5,000.
+- Pending: 0 first readings and 10,969 evidence reviews, plus 0 access retries. The exact BC 21 minor for restoring deleted environments remains unverified. The catalog retains 21.0 as the major-release fallback.
+
+## V193 — Microsoft release evidence
+
+- Updated three records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V193.xlsx) and JSON match across 1,128 records.
+- Completed three additional canonical reviews. This brings the manual batch to 68 of 5,000.
+- Pending: 0 first readings and 10,973 evidence reviews, plus 0 access retries. The exact BC 21 minor for restoring deleted environments remains unverified. The catalog retains 21.0 as the major-release fallback.
+
+## V192 — Microsoft release evidence
+
+- Updated three records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V192.xlsx) and JSON match across 1,128 records.
+- Completed three additional canonical reviews. This brings the manual batch to 65 of 5,000.
+- Pending: 0 first readings and 10,976 evidence reviews, plus 0 access retries. The 19.0 item-variant forecast article remains pending reconciliation with the BC 20.0 entry.
+
+## V191 — Microsoft release evidence
+
+- Updated three records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V191.xlsx) and JSON match across 1,128 records.
+- Completed three additional canonical reviews. This brings the manual batch to 62 of 5,000.
+- Pending: 0 first readings and 10,979 evidence reviews, plus 0 access retries. The 19.0 item-variant forecast article remains pending reconciliation with the BC 20.0 entry.
+
+## V190 — Microsoft release evidence
+
+- Added one feature and updated three records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V190.xlsx) and JSON match across 1,128 records.
+- Completed four additional canonical reviews. This brings the manual batch to 59 of 5,000.
+- Pending: 0 first readings and 10,982 evidence reviews, plus 0 access retries. One legacy redirect to the new canonical entry was excluded from the count.
+
+## V189 — Microsoft release evidence
+
+- Updated two records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V189.xlsx) and JSON match across 1,127 records.
+- Completed two additional canonical reviews. This brings the manual batch to 55 of 5,000.
+- Pending: 0 first readings and 10,986 evidence reviews, plus 0 access retries. The BC 20 article confirms the redesigned forecast interface. The original minor for variant-level entries and the timing of the earlier posting preview reference remain open.
+
+## V188 — Microsoft release evidence
+
+- Added one feature and updated two records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V188.xlsx) and JSON match across 1,127 records.
+- Completed three additional canonical reviews. This brings the manual batch to 53 of 5,000.
+- Pending: 0 first readings and 10,988 evidence reviews, plus 0 access retries. The 19.0 item-variant forecast article remains pending reconciliation with the BC 20.0 entry.
+
+## V187 — Microsoft release evidence
+
+- Updated four records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V187.xlsx) and JSON match across 1,126 records.
+- Completed four additional canonical reviews. This brings the manual batch to 50 of 5,000.
+- Pending: 0 first readings and 10,991 evidence reviews, plus 0 access retries. The 19.0 item-variant forecast article remains pending reconciliation with the BC 20.0 entry.
+
+## V186 — Microsoft release evidence
+
+- Updated three records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V186.xlsx) and JSON match across 1,126 records.
+- Completed three additional canonical reviews. This brings the manual batch to 46 of 5,000.
+- Pending: 0 first readings and 10,995 evidence reviews, plus 0 access retries. The 19.0 item-variant forecast article remains pending reconciliation with the BC 20.0 entry.
+
+## V185 — Microsoft release evidence
+
+- Added two features and updated one record with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V185.xlsx) and JSON match across 1,126 records.
+- Completed three additional canonical reviews. This brings the manual batch to 43 of 5,000.
+- Pending: 0 first readings and 10,998 evidence reviews, plus 0 access retries. The 19.0 item-variant forecast article remains pending reconciliation with the BC 20.0 entry.
+
+## V184 — Microsoft release evidence
+
+- Updated three records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V184.xlsx) and JSON match across 1,124 records.
+- Completed three additional canonical reviews. This brings the manual batch to 40 of 5,000.
+- Pending: 0 first readings and 11,001 evidence reviews, plus 0 access retries. The 19.0 item-variant forecast article remains pending reconciliation with the BC 20.0 entry.
+
+## V183 — Microsoft release evidence
+
+- Added one feature and updated three records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V183.xlsx) and JSON match across 1,124 records.
+- Completed four additional canonical reviews. This brings the manual batch to 37 of 5,000.
+- Pending: 0 first readings and 11,004 evidence reviews, plus 0 access retries. The 19.0 item-variant forecast article remains pending reconciliation with the BC 20.0 entry.
+
+## V182 — Microsoft release evidence
+
+- Added one feature and updated one record with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V182.xlsx) and JSON match across 1,123 records.
+- Completed two additional canonical reviews. This brings the manual batch to 33 of 5,000.
+- Pending: 0 first readings and 11,008 evidence reviews, plus 0 access retries. The 19.0 item-variant forecast article remains pending reconciliation with the BC 20.0 entry.
+
+## V181 — Microsoft release evidence
+
+- Updated two records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V181.xlsx) and JSON match across 1,122 records.
+- Completed two additional canonical reviews. This brings the manual batch to 31 of 5,000.
+- Pending: 0 first readings and 11,010 evidence reviews, plus 0 access retries. The 19.0 item-variant forecast article remains pending reconciliation with the BC 20.0 entry.
+
+## V180 — Microsoft release evidence
+
+- Updated four records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V180.xlsx) and JSON match across 1,122 records.
+- Completed four additional canonical reviews. This brings the manual batch to 29 of 5,000.
+- Pending: 0 first readings and 11,012 evidence reviews, plus 0 access retries. The 19.0 item-variant forecast article remains pending reconciliation with the BC 20.0 entry.
+
+## V179 — Microsoft release evidence
+
+- Updated three records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V179.xlsx) and JSON match across 1,122 records.
+- Completed three additional canonical reviews. This brings the manual batch to 25 of 5,000.
+- Pending: 0 first readings and 11,016 evidence reviews, plus 0 access retries. The 19.0 item-variant forecast article remains pending reconciliation with the BC 20.0 entry.
+
+## V178 — Microsoft release evidence
+
+- Added one record and updated one with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V178.xlsx) and JSON match across 1,122 records.
+- Completed two additional canonical content reviews. Cumulative manual batch progress is 22 of 5,000.
+- Pending: 0 first readings and 11,019 evidence reviews, plus 0 access retries.
+
+## V177 — Microsoft release evidence
+
+- Added two records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V177.xlsx) and JSON match across 1,121 records.
+- Completed two additional canonical content reviews. Cumulative manual batch progress is 20 of 5,000.
+- Pending: 0 first readings and 11,021 evidence reviews, plus 0 access retries.
+
+## V176 — Microsoft release evidence
+
+- Added three records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V176.xlsx) and JSON match across 1,119 records.
+- Completed three additional canonical content reviews. Cumulative manual batch progress is 18 of 5,000.
+- Pending: 0 first readings and 11,023 evidence reviews, plus 0 access retries.
+
+## V175 — Microsoft release evidence
+
+- Added one record and updated one with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V175.xlsx) and JSON match across 1,116 records.
+- Completed two additional canonical content reviews. Cumulative manual batch progress is 15 of 5,000.
+- Pending: 0 first readings and 11,026 evidence reviews, plus 0 access retries.
+
+## V174 — Microsoft release evidence
+
+- Updated three records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V174.xlsx) and JSON match across 1,115 records.
+- Completed three additional canonical reviews. This brings the manual batch to 13 of 5,000.
+- Pending: 0 first readings and 11,028 evidence reviews, plus 0 access retries. The 19.0 item-variant forecast article remains pending reconciliation with the BC 20.0 entry.
+
+## V173 — Microsoft release evidence
+
+- Updated three records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V173.xlsx) and JSON match across 1,115 records.
+- Completed three additional canonical reviews. This brings the manual batch to 10 of 5,000.
+- Pending: 0 first readings and 11,031 evidence reviews, plus 0 access retries. The 19.0 item-variant forecast article remains pending reconciliation with the BC 20.0 entry.
+
+## V172 — Microsoft release evidence
+
+- Added one record and updated two with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V172.xlsx) and JSON match across 1,115 records.
+- Completed three additional canonical content reviews. Cumulative manual batch progress is 7 of 5,000, including the four completed in V171.
+- Pending: 0 first readings and 11,034 evidence reviews, plus 0 access retries.
+
+## V171 — Microsoft release evidence
+
+- Updated four records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V171.xlsx) and JSON match across 1,114 records.
+- Completed four canonical content reviews. The remaining sources require further comparison with the catalog.
+- Pending: 0 first readings and 11,037 evidence reviews, plus 0 access retries. The 19.0 item-variant forecast article remains pending reconciliation with the BC 20.0 entry.
+
 ## V170 — Microsoft release evidence
 
-- Added one record and updated two with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V170.xlsx) and JSON match across 1,114 records.
+- Added one record and updated two with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V170.xlsx) and JSON match across 1,114 records.
 - Completed three canonical content reviews. Two feed URLs returned HTTP 403 on their second attempt and were archived separately. The remaining sources require further comparison with the catalog.
 - Pending: 0 first readings and 11,041 evidence reviews, plus 0 access retries.
 
