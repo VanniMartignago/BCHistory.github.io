@@ -21269,10 +21269,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/better-instream-support",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/better-instream-support; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/better-instream-support"
@@ -21309,20 +21309,20 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/code-action-removing-applicationarea-fields-when-same-as-page-level",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/code-action-removing-applicationarea-fields-when-same-as-page-level; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/code-action-removing-applicationarea-fields-when-same-as-page-level"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/code-navigability-event-subscribers",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/code-navigability-event-subscribers; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/code-navigability-event-subscribers"
@@ -22009,10 +22009,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-rule-enforce-pragma-warning-disable-specifying-disabled-rule",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-rule-enforce-pragma-warning-disable-specifying-disabled-rule; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-rule-enforce-pragma-warning-disable-specifying-disabled-rule"
@@ -22246,10 +22246,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/urls-includerulesets",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/urls-includerulesets; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/urls-includerulesets"
@@ -258893,5 +258893,45 @@
     "status": "processed",
     "scanDate": "2026-12-11",
     "scope": "Verified the archived Microsoft release-plan article for Use multiple symbol cache directories in AL and updated V208."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/urls-includerulesets",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/urls-includerulesets",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Reference shared AL analyzer rulesets by URL and updated V209."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-rule-enforce-pragma-warning-disable-specifying-disabled-rule",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/new-rule-enforce-pragma-warning-disable-specifying-disabled-rule",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Require explicit diagnostic codes in AL warning suppressions and updated V209."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/code-navigability-event-subscribers",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/code-navigability-event-subscribers",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Navigate AL event subscribers and publishers by identifier and updated V209."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/code-action-removing-applicationarea-fields-when-same-as-page-level",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/code-action-removing-applicationarea-fields-when-same-as-page-level",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Refactor redundant ApplicationArea declarations with AL code actions and updated V209."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/better-instream-support",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/better-instream-support",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Read AL InStream length and position and updated V209."
   }
 ]
