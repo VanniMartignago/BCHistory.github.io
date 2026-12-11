@@ -21259,10 +21259,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/avoid-document-number-errors-when-post-item-journals",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/avoid-document-number-errors-when-post-item-journals; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/avoid-document-number-errors-when-post-item-journals"
@@ -21689,10 +21689,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/create-resume-interactions-using-guided-experience",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/create-resume-interactions-using-guided-experience; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/create-resume-interactions-using-guided-experience"
@@ -21859,10 +21859,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-reference-information-customer-ledger-entry-through-posting",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-reference-information-customer-ledger-entry-through-posting; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-reference-information-customer-ledger-entry-through-posting"
@@ -259133,5 +259133,29 @@
     "status": "processed",
     "scanDate": "2026-12-11",
     "scope": "Verified the archived Microsoft release-plan article for Get started with more sample Power Automate templates and Power Apps and updated V216."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/avoid-document-number-errors-when-post-item-journals",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/avoid-document-number-errors-when-post-item-journals",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Renumber document numbers in item journals and updated V217."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/create-resume-interactions-using-guided-experience",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/create-resume-interactions-using-guided-experience",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Create contact interactions using guided steps and updated V217."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-reference-information-customer-ledger-entry-through-posting",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/get-reference-information-customer-ledger-entry-through-posting",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Carry Your Reference through customer ledger posting and updated V217."
   }
 ]
