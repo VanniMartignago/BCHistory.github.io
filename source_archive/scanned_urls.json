@@ -257757,12 +257757,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/add-non-inventory-items-requisition-planning-worksheets",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/add-non-inventory-items-requisition-planning-worksheets",
-    "scope": "Canonical Microsoft Learn destination for Add non-inventory items on requisition and planning worksheets. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Non-inventory items in requisition and planning worksheets and updated V173."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/al-api-sharing-files-365",
@@ -257847,12 +257847,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/force-sync-customer-specific-extensions-online-environments",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/force-sync-customer-specific-extensions-online-environments",
-    "scope": "Canonical Microsoft Learn destination for Force sync of customer-specific extensions in online environments. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Force schema synchronization for per-tenant extensions online and updated V173."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/improved-user-experience-keep-posting-setup-dimension-issues-going-wrong",
@@ -257955,12 +257955,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/search-help-pane",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/search-help-pane",
-    "scope": "Canonical Microsoft Learn destination for Search from the Help pane. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Search Business Central documentation from the Help pane and updated V173."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/share-record-link-teams",
