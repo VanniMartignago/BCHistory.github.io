@@ -1,8 +1,14 @@
 # Business Central research checkpoint
 
+## V170 — Microsoft release evidence
+
+- Added one record and updated two with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V170.xlsx) and JSON match across 1,114 records.
+- Completed three canonical content reviews. Two feed URLs returned HTTP 403 on their second attempt and were archived separately. The remaining sources require further comparison with the catalog.
+- Pending: 0 first readings and 11,041 evidence reviews, plus 0 access retries.
+
 ## V169 — Microsoft release evidence
 
-- Added one record and updated two with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V169.xlsx) and JSON match across 1,113 records.
+- Added one record and updated two with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V169.xlsx) and JSON match across 1,113 records.
 - Completed three canonical content reviews. The remaining sources require further comparison with the catalog.
 - Pending: 0 first readings and 11,044 evidence reviews, plus 2 access retries.
 

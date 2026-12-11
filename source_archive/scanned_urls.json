@@ -33128,19 +33128,19 @@
   {
     "url": "https://www.hougaard.com/comments/feed/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-08",
-    "status": "error",
-    "scope": "Linked candidate Access checked 2026-12-08 (HTTP 403). Access failed.",
-    "accessFailures": 1,
+    "lastAttemptDate": "2026-12-11",
+    "status": "dead",
+    "scope": "Second access attempt returned HTTP 403; archived according to the retry policy.",
+    "accessFailures": 2,
     "httpStatus": 403
   },
   {
     "url": "https://www.hougaard.com/feed/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-08",
-    "status": "error",
-    "scope": "Linked candidate Access checked 2026-12-08 (HTTP 403). Access failed.",
-    "accessFailures": 1,
+    "lastAttemptDate": "2026-12-11",
+    "status": "dead",
+    "scope": "Second access attempt returned HTTP 403; archived according to the retry policy.",
+    "accessFailures": 2,
     "httpStatus": 403
   },
   {
@@ -257775,12 +257775,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/al-compiler-diagnostic-messages-includes-urls",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/al-compiler-diagnostic-messages-includes-urls",
-    "scope": "Canonical Microsoft Learn destination for AL compiler diagnostic messages includes URLs. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for AL compiler diagnostic messages includes URLs and updated V170."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/bank-payment-reconciliations",
@@ -257811,12 +257811,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/default-line-type-sales-purchase-documents",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/default-line-type-sales-purchase-documents",
-    "scope": "Canonical Microsoft Learn destination for Default line type in the sales and purchase documents. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for the default document line type and added the V170 record."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/edit-excel-recurring-general-journals-intercompany-general-journals",
@@ -257928,12 +257928,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/restarting-environments",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/restarting-environments",
-    "scope": "Canonical Microsoft Learn destination for Restart environments. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Restart environments and updated V170."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/richer-access-control-extension-source-cloud-environments",
