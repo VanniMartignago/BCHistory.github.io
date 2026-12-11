@@ -1,8 +1,26 @@
 # Business Central research checkpoint
 
+## V170 — Microsoft release evidence
+
+- Added one record and updated two with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V170.xlsx) and JSON match across 1,114 records.
+- Completed three canonical content reviews. Two feed URLs returned HTTP 403 on their second attempt and were archived separately. The remaining sources require further comparison with the catalog.
+- Pending: 0 first readings and 11,041 evidence reviews, plus 0 access retries.
+
+## V169 — Microsoft release evidence
+
+- Added one record and updated two with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V169.xlsx) and JSON match across 1,113 records.
+- Completed three canonical content reviews. The remaining sources require further comparison with the catalog.
+- Pending: 0 first readings and 11,044 evidence reviews, plus 2 access retries.
+
+## V168 — Microsoft release evidence
+
+- Updated three records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V168.xlsx) and JSON match across 1,112 records.
+- Completed three canonical content reviews. The remaining sources require further comparison with the catalog.
+- Pending: 0 first readings and 11,047 evidence reviews, plus 2 access retries.
+
 ## V167 — Microsoft release evidence and access review
 
-- Updated three records with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V167.xlsx) and JSON match across 1,112 records.
+- Updated three records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V167.xlsx) and JSON match across 1,112 records.
 - Completed three canonical content reviews. Attempted 424 first or second fetches separately. 195 URLs failed their second attempt and were archived as dead. 115 previously inaccessible URLs moved to evidence review.
 - Retrieved both queued Microsoft overview PDFs and extracted their text. Pending: 0 first readings and 11,050 evidence reviews, plus 2 access retries. Reuse `.work/access-dec8-queue.jsonl` for newly retrieved evidence. If a target is inaccessible, continue with approved alternative documentation.
 
