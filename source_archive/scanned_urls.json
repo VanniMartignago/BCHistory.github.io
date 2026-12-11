@@ -13781,10 +13781,10 @@
   },
   {
     "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-improved-pages-report-layout-administration",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-improved-pages-report-layout-administration; excluded from review count.",
     "httpStatus": 200
   },
   {
@@ -258540,12 +258540,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/see-primary-key-table-fields-intellisense",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/see-primary-key-table-fields-intellisense",
-    "scope": "Canonical Microsoft Learn destination for See the primary key for table fields in IntelliSense. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for See primary key field order in AL IntelliSense and updated V190."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/service--minor-improvements",
@@ -258603,21 +258603,21 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/users-choose-report-layout-request-page",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/users-choose-report-layout-request-page",
-    "scope": "Canonical Microsoft Learn destination for Choose the report layout on request page. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Choose the report layout on the request page and updated V190."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/view-size-text-code-fields-page-inspection",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/view-size-text-code-fields-page-inspection",
-    "scope": "Canonical Microsoft Learn destination for View size of text, code fields in page inspection. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for View the length of Text and Code fields in page inspection and updated V190."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/visualize-code-lines-executed-snapshot-capture",
@@ -258645,5 +258645,13 @@
     "httpStatus": 200,
     "linkedFrom": "https://learn.microsoft.com/en-us/business-applications-release-notes/april19/dynamics365-business-central/application-enhancements",
     "scope": "Canonical Microsoft Learn destination for Application enhancements. Saved article body awaits content review."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-improved-pages-report-layout-administration",
+    "httpStatus": 200,
+    "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-improved-pages-report-layout-administration",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Manage layouts from the Report Layouts page and updated V190."
   }
 ]
