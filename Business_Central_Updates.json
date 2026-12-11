@@ -22190,5 +22190,24 @@
     "officialDocumentation": null,
     "blogSource": null,
     "changeType": "Enhancement"
+  },
+  {
+    "majorVersion": "22",
+    "minorVersion": "22.0",
+    "releaseWave": "2023 release wave 1",
+    "productArea": "Modern client",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "Automatically align headers in fixed-layout page groups",
+    "description": "Business Central aligns each column header to the first visible value in a fixed-layout group. This applies to layouts such as statistics pages and journal footers without developer configuration.",
+    "releaseStatus": "General availability",
+    "previewDate": "February 1, 2023",
+    "gaDate": "April 3, 2023",
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/improved-alignment-headers-statistics-pages",
+    "officialDocumentation": null,
+    "blogSource": null,
+    "changeType": "Enhancement"
   }
 ]
