@@ -257793,12 +257793,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/chart-accounts-overview-page--aligning-columns-chart-accounts-page",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/chart-accounts-overview-page--aligning-columns-chart-accounts-page",
-    "scope": "Canonical Microsoft Learn destination for Chart of Accounts Overview page \u00e2\u0080\u0093 aligning columns with Chart of Accounts page. Saved article body awaits content review."
+    "scope": "Verified archived Microsoft release article and cataloged Align columns on the Chart of Accounts Overview."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/copying-environments-different-types",
@@ -257910,21 +257910,21 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/production-boms-routes-stockkeeping-units-planning-scenarios",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/production-boms-routes-stockkeeping-units-planning-scenarios",
-    "scope": "Canonical Microsoft Learn destination for Production BOMs and routes on stockkeeping units in planning scenarios. Saved article body awaits content review."
+    "scope": "Verified archived Microsoft release article and cataloged Use stockkeeping unit production BOMs and routings in planning."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/remove-obsolete-reports-204-205-206-207",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/remove-obsolete-reports-204-205-206-207",
-    "scope": "Canonical Microsoft Learn destination for Remove obsolete reports 204, 205, 206, and 207. Saved article body awaits content review."
+    "scope": "Verified archived Microsoft release article and cataloged Remove legacy sales document reports 204 through 207."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/restarting-environments",

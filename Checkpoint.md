@@ -1,8 +1,14 @@
 # Business Central research checkpoint
 
+## V176 — Microsoft release evidence
+
+- Added three records with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V176.xlsx) and JSON match across 1,119 records.
+- Completed three additional canonical content reviews. Cumulative manual batch progress is 18 of 5,000.
+- Pending: 0 first readings and 11,023 evidence reviews, plus 0 access retries.
+
 ## V175 — Microsoft release evidence
 
-- Added one record and updated one with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V175.xlsx) and JSON match across 1,116 records.
+- Added one record and updated one with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V175.xlsx) and JSON match across 1,116 records.
 - Completed two additional canonical content reviews. Cumulative manual batch progress is 15 of 5,000.
 - Pending: 0 first readings and 11,026 evidence reviews, plus 0 access retries.
 
