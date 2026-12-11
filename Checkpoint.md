@@ -1,8 +1,14 @@
 # Business Central research checkpoint
 
+## V179 — Microsoft release evidence
+
+- Updated three records with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V179.xlsx) and JSON match across 1,122 records.
+- Completed three additional canonical reviews. This brings the manual batch to 25 of 5,000.
+- Pending: 0 first readings and 11,016 evidence reviews, plus 0 access retries. The 19.0 item-variant forecast article remains pending reconciliation with the BC 20.0 entry.
+
 ## V178 — Microsoft release evidence
 
-- Added one record and updated one with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V178.xlsx) and JSON match across 1,122 records.
+- Added one record and updated one with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V178.xlsx) and JSON match across 1,122 records.
 - Completed two additional canonical content reviews. Cumulative manual batch progress is 22 of 5,000.
 - Pending: 0 first readings and 11,019 evidence reviews, plus 0 access retries.
 
