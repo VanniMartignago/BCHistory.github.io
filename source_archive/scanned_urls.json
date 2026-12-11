@@ -258324,12 +258324,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/configure-onedrive-integration",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/configure-onedrive-integration",
-    "scope": "Canonical Microsoft Learn destination for Configure OneDrive integration. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Configure OneDrive integration with assisted setup and updated V196."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/enable-noimplicitwith-feature-default",
@@ -258423,30 +258423,30 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/more-improved-communications-admins",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/more-improved-communications-admins",
-    "scope": "Canonical Microsoft Learn destination for Get more, better communications as admin. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Get more, better communications as admin and updated V196."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/more-visibility-into-outages",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/more-visibility-into-outages",
-    "scope": "Canonical Microsoft Learn destination for Get more visibility into service interruptions. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Get more visibility into service interruptions and updated V196."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/new-command-generate-or-update-al-permission-set",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/new-command-generate-or-update-al-permission-set",
-    "scope": "Canonical Microsoft Learn destination for New command to generate or update AL permission set. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Generate or update AL permission sets from Visual Studio Code and updated V196."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/new-vat-date-field-documents-entries",
