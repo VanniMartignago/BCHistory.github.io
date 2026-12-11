@@ -258549,21 +258549,21 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/service--minor-improvements",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/service--minor-improvements",
-    "scope": "Canonical Microsoft Learn destination for Service - minor improvements. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release plan and added Configure email body layouts for service reports, Include service and non-inventory items in standard service codes in V197."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/set-up-data-exchange-more-easily",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/set-up-data-exchange-more-easily",
-    "scope": "Canonical Microsoft Learn destination for Set up data exchange more easily. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release plan and added Group, sort, and transform external data in Data Exchange in V197."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/smoother-app-installation-autorun-apps-setup-page-post-installation",
@@ -258585,12 +258585,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/track-items-that-are-used-projects-including-picks",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/track-items-that-are-used-projects-including-picks",
-    "scope": "Canonical Microsoft Learn destination for Track items that are used in projects, including picks. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release plan and added Track items on job planning lines in V197."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/use-option-access-syntax-formulas",
