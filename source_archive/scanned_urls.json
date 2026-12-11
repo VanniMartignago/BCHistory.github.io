@@ -257820,12 +257820,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/edit-excel-recurring-general-journals-intercompany-general-journals",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/edit-excel-recurring-general-journals-intercompany-general-journals",
-    "scope": "Canonical Microsoft Learn destination for Edit in Excel in recurring general journals and intercompany general journals. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Edit in Excel support and added the V172 record."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/enable-or-disable-item-reference-inventory-setup",
@@ -257973,12 +257973,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/shipping-agent-information-copied-sales-orders-warehouse-shipments",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/shipping-agent-information-copied-sales-orders-warehouse-shipments",
-    "scope": "Canonical Microsoft Learn destination for Shipping agent information is copied from sales orders to warehouse shipments. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Shipping agent information is copied from sales orders to warehouse shipments and updated V172."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/tour-business-central-help-users-know-basics",
@@ -258009,12 +258009,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/use-two-dimensional-barcodes-reports-business-central-online",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/use-two-dimensional-barcodes-reports-business-central-online",
-    "scope": "Canonical Microsoft Learn destination for Use two-dimensional barcodes in reports (Business Central online). Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Use two-dimensional barcodes in reports (Business Central online) and updated V172."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/action-group-run-chosen-instant-power-automate",
