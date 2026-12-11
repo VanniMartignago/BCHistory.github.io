@@ -258045,12 +258045,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/bank-reconciliation",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/bank-reconciliation",
-    "scope": "Canonical Microsoft Learn destination for Bank Account Statement report. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Bank Account Statement report and updated V187."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/block-vat-general-posting-setups",
@@ -258081,12 +258081,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/check-documents-journals-background",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/check-documents-journals-background",
-    "scope": "Canonical Microsoft Learn destination for Check documents and journals in while you work. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Check documents and journals while you work and updated V187."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/consolidate-customer-vendor-balances",
@@ -258099,12 +258099,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/context-aware-links-help-pane-partners",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/context-aware-links-help-pane-partners",
-    "scope": "Canonical Microsoft Learn destination for Context-aware links in the Help pane from Microsoft and partners. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Show context-aware Microsoft and partner links in the Help pane and updated V187."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/finding-documents-entries-efficiently",
@@ -258144,12 +258144,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/intercompany-postings-have-auto-accept-transaction-enabled-intercompany-general-journals",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/intercompany-postings-have-auto-accept-transaction-enabled-intercompany-general-journals",
-    "scope": "Canonical Microsoft Learn destination for Auto-accept transactions for intercompany journals. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Auto-accept transactions for intercompany journals and updated V187."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/introduce-copy-link-option-share-menu",
