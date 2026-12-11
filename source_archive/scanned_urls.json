@@ -257982,12 +257982,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/tour-business-central-help-users-know-basics",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/tour-business-central-help-users-know-basics",
-    "scope": "Canonical Microsoft Learn destination for Tour of Business Central to help users get to know the basics. Saved article body awaits content review."
+    "scope": "Verified archived Microsoft release article and cataloged Include platform controls in Business Central tours."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/unlock-time-sheets-business-central-using-assisted-setup-data-entry-mobile-devices",
@@ -258000,12 +258000,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/use-new-templates-same-flexibility-as-configuration-templates",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/use-new-templates-same-flexibility-as-configuration-templates",
-    "scope": "Canonical Microsoft Learn destination for Use new templates with same flexibility as configuration templates. Saved article body awaits content review."
+    "scope": "Verified archived Microsoft release article and cataloged Apply and save flexible master data templates."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/use-two-dimensional-barcodes-reports-business-central-online",

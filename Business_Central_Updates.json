@@ -21259,5 +21259,43 @@
     "officialDocumentation": null,
     "blogSource": null,
     "changeType": "Removal"
+  },
+  {
+    "majorVersion": "19",
+    "minorVersion": "19.0",
+    "releaseWave": "2021 release wave 2",
+    "productArea": "Application",
+    "countryRegion": null,
+    "functionalArea": "Administration",
+    "feature": "Apply and save flexible master data templates",
+    "description": "Add fields to customer, vendor, item, and employee templates, apply a template from a master data list, or save an existing record as a template.",
+    "releaseStatus": "General availability",
+    "previewDate": null,
+    "gaDate": "October 1, 2021",
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/use-new-templates-same-flexibility-as-configuration-templates",
+    "officialDocumentation": null,
+    "blogSource": null,
+    "changeType": "Enhancement"
+  },
+  {
+    "majorVersion": "19",
+    "minorVersion": "19.0",
+    "releaseWave": "2021 release wave 2",
+    "productArea": "User experience",
+    "countryRegion": null,
+    "functionalArea": "User Interface",
+    "feature": "Include platform controls in Business Central tours",
+    "description": "Use platform-defined teaching tips to include system controls such as the top navigation bar and sorting and filtering controls in Business Central tours. Earlier tours covered only pages and controls defined in AL.",
+    "releaseStatus": "General availability",
+    "previewDate": "September 2021",
+    "gaDate": "October 1, 2021",
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/tour-business-central-help-users-know-basics",
+    "officialDocumentation": null,
+    "blogSource": null,
+    "changeType": "Enhancement"
   }
 ]
