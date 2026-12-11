@@ -257595,12 +257595,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/dataverse-data-change-events",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/dataverse-data-change-events",
-    "scope": "Canonical Microsoft Learn destination for Dataverse data change events. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Emit data change events from Business Central virtual tables and updated V185."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2019wave2/dynamics365-business-central/add-links-navigation-menu",
@@ -258162,12 +258162,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/log-emails-using-shared-mailbox-graph-api",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/log-emails-using-shared-mailbox-graph-api",
-    "scope": "Canonical Microsoft Learn destination for Log emails using a shared mailbox and Graph API. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Log emails using a shared mailbox and Microsoft Graph and updated V185."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/more-control-over-deferrals-posting",
@@ -258261,12 +258261,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/shopify-connector",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/shopify-connector",
-    "scope": "Canonical Microsoft Learn destination for Shopify connector. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Shopify Connector and updated V185."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/support-inventory-pick-warehouse-pick-operations-jobs",
