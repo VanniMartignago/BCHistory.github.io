@@ -258036,12 +258036,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/bank-deposits",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/bank-deposits",
-    "scope": "Canonical Microsoft Learn destination for Create bank deposits. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Create and post bank deposits and updated V183."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/bank-reconciliation",
@@ -258153,12 +258153,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/introduce-copy-link-option-share-menu",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/introduce-copy-link-option-share-menu",
-    "scope": "Canonical Microsoft Learn destination for Copy link from Share menu. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Copy link from the Share menu and updated V183."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/log-emails-using-shared-mailbox-graph-api",
@@ -258198,12 +258198,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-isolated-event-oncompanyopencompleted",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-isolated-event-oncompanyopencompleted",
-    "scope": "Canonical Microsoft Learn destination for New isolated event OnCompanyOpenCompleted. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Subscribe to the isolated OnCompanyOpenCompleted event and updated V183."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-pwa-app-replaces-windows-desktop-app-uwp",
@@ -258270,12 +258270,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/support-inventory-pick-warehouse-pick-operations-jobs",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/support-inventory-pick-warehouse-pick-operations-jobs",
-    "scope": "Canonical Microsoft Learn destination for Support inventory pick and warehouse pick operations for jobs. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Support inventory pick and warehouse pick operations for jobs and updated V183."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/support-rich-text-teaching-tips-tours",
