@@ -258135,12 +258135,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/in-client-performance-profiler",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/in-client-performance-profiler",
-    "scope": "Canonical Microsoft Learn destination for In-client performance profiler. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Profile performance from the Business Central client and updated V180."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/intercompany-postings-have-auto-accept-transaction-enabled-intercompany-general-journals",
@@ -258180,12 +258180,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/multiple-layouts-same-type-reports-report-extensions",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/multiple-layouts-same-type-reports-report-extensions",
-    "scope": "Canonical Microsoft Learn destination for Multiple layouts of the same type in reports and report extensions. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Define multiple layouts of the same type in report objects and updated V180."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/new-capabilities-financial-reporting-account-schedules",
@@ -258279,12 +258279,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/support-rich-text-teaching-tips-tours",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/support-rich-text-teaching-tips-tours",
-    "scope": "Canonical Microsoft Learn destination for Support for rich text in teaching tips and tours. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Use rich text and links in teaching tips and tours and updated V180."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/users-export-report-datasets-xml",
@@ -258297,12 +258297,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/users-use-excel-design-layouts-reports",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/users-use-excel-design-layouts-reports",
-    "scope": "Canonical Microsoft Learn destination for Use Excel to design layouts for reports. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Design report layouts in Excel and updated V180."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/add-mediaimage-support-business-central-connectors",
