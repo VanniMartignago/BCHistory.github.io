@@ -22296,10 +22296,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-warehouse-inventory-tracking-areas",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-warehouse-inventory-tracking-areas; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-warehouse-inventory-tracking-areas"
@@ -22326,10 +22326,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-business-events-notify-trigger-external-systems",
-    "scanDate": null,
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to canonical URL https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-business-events-notify-trigger-external-systems; excluded from review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-business-events-notify-trigger-external-systems"
@@ -258701,5 +258701,21 @@
     "status": "processed",
     "scanDate": "2026-12-11",
     "scope": "Verified the archived Microsoft release-plan article for Post adaptive card or link to Business Central record with Power Automate and updated V202."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-warehouse-inventory-tracking-areas",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/usability-improves-warehouse-inventory-tracking-areas",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Streamline warehouse document creation and item tracking and updated V203."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-business-events-notify-trigger-external-systems",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-business-events-notify-trigger-external-systems",
+    "status": "processed",
+    "scanDate": "2026-12-11",
+    "scope": "Verified the archived Microsoft release-plan article for Use business events to notify and trigger external systems and updated V203."
   }
 ]
