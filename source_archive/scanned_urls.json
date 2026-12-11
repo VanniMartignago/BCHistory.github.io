@@ -258459,12 +258459,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/performance--developers-use-database-rowversion-al",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/performance--developers-use-database-rowversion-al",
-    "scope": "Canonical Microsoft Learn destination for Access database row version from AL code. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Read the database row version from AL and updated V192."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/personalize-design-automate-action-group-web-client",
@@ -258495,21 +258495,21 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/primary-key-indicator-record-tooltip",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/primary-key-indicator-record-tooltip",
-    "scope": "Canonical Microsoft Learn destination for Record tooltip has new primary key indicator. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for See primary key field order in AL record tooltips and updated V192."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/rely-personalization-show-or-hide-power-bi-parts-lists",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/rely-personalization-show-or-hide-power-bi-parts-lists",
-    "scope": "Canonical Microsoft Learn destination for Rely on personalization to show or hide Power BI parts on lists. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Show or hide Power BI parts on lists using personalization and updated V192."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/resourceexposurepolicy-now-set-allow-debug-download-app-source-symbols-when-using-algo-project-template",
