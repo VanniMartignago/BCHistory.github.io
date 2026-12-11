@@ -1,8 +1,14 @@
 # Business Central research checkpoint
 
+## V212 — Microsoft release evidence
+
+- Added four records with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V212.xlsx) and JSON match across 1,156 records.
+- Completed four additional canonical reviews. This brings the manual batch to 139 of 5,000.
+- Pending: 0 first readings and 10,902 evidence reviews, plus 0 access retries. Four redirects were excluded from the count. The four canonical destinations were reviewed and recorded. The DataTransfer install-code note remains pending reconciliation with the BC 21 upgrade-code record.
+
 ## V211 — Microsoft release evidence
 
-- Added one record and updated two with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V211.xlsx) and JSON match across 1,152 records.
+- Added one record and updated two with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V211.xlsx) and JSON match across 1,152 records.
 - Completed three additional canonical reviews. This brings the manual batch to 135 of 5,000.
 - Pending: 0 first readings and 10,906 evidence reviews, plus 0 access retries. Three redirects were excluded from the count. The three canonical destinations were reviewed and recorded.
 
