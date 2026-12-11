@@ -258306,21 +258306,21 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/add-mediaimage-support-business-central-connectors",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/add-mediaimage-support-business-central-connectors",
-    "scope": "Canonical Microsoft Learn destination for Add media/image support for Business Central connectors. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release plan and recorded Media/image support for Business Central connectors in V200."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/better-bank-reconciliation-checks",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/better-bank-reconciliation-checks",
-    "scope": "Canonical Microsoft Learn destination for Better bank reconciliation for checks and improved reporting. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release plan and recorded Match bank reconciliation checks using check ledger entries in V200."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/configure-onedrive-integration",
@@ -258360,12 +258360,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/extended-text-functionality-vat-clauses",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/extended-text-functionality-vat-clauses",
-    "scope": "Canonical Microsoft Learn destination for Extended text functionality for VAT clauses. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release plan and recorded Use extended text on VAT clauses in V200."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/field-applicationarea-defaults-page-value",
