@@ -1,8 +1,14 @@
 # Business Central research checkpoint
 
+## V171 — Microsoft release evidence
+
+- Updated four records with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V171.xlsx) and JSON match across 1,114 records.
+- Completed four canonical content reviews. The remaining sources require further comparison with the catalog.
+- Pending: 0 first readings and 11,037 evidence reviews, plus 0 access retries. The 19.0 item-variant forecast article remains pending reconciliation with the BC 20.0 entry.
+
 ## V170 — Microsoft release evidence
 
-- Added one record and updated two with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V170.xlsx) and JSON match across 1,114 records.
+- Added one record and updated two with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V170.xlsx) and JSON match across 1,114 records.
 - Completed three canonical content reviews. Two feed URLs returned HTTP 403 on their second attempt and were archived separately. The remaining sources require further comparison with the catalog.
 - Pending: 0 first readings and 11,041 evidence reviews, plus 0 access retries.
 
