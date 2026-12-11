@@ -1,8 +1,14 @@
 # Business Central research checkpoint
 
+## V193 — Microsoft release evidence
+
+- Updated three records with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V193.xlsx) and JSON match across 1,128 records.
+- Completed three additional canonical reviews. This brings the manual batch to 68 of 5,000.
+- Pending: 0 first readings and 10,973 evidence reviews, plus 0 access retries. The exact BC 21 minor for restoring deleted environments remains unverified. The catalog retains 21.0 as the major-release fallback.
+
 ## V192 — Microsoft release evidence
 
-- Updated three records with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V192.xlsx) and JSON match across 1,128 records.
+- Updated three records with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V192.xlsx) and JSON match across 1,128 records.
 - Completed three additional canonical reviews. This brings the manual batch to 65 of 5,000.
 - Pending: 0 first readings and 10,976 evidence reviews, plus 0 access retries. The 19.0 item-variant forecast article remains pending reconciliation with the BC 20.0 entry.
 

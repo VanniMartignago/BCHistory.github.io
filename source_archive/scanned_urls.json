@@ -258513,21 +258513,21 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/resourceexposurepolicy-now-set-allow-debug-download-app-source-symbols-when-using-algo-project-template",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/resourceexposurepolicy-now-set-allow-debug-download-app-source-symbols-when-using-algo-project-template",
-    "scope": "Canonical Microsoft Learn destination for Resource exposure policies for apps are on by default. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Allow source access by default in the AL:Go! project template and updated V193."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/restore-deleted-environments",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/restore-deleted-environments",
-    "scope": "Canonical Microsoft Learn destination for Restore deleted environments. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Restore deleted environments and updated V193."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/reverse-payment-reconciliation-journal-entries",
@@ -258567,12 +258567,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/smoother-app-installation-autorun-apps-setup-page-post-installation",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-11",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/smoother-app-installation-autorun-apps-setup-page-post-installation",
-    "scope": "Canonical Microsoft Learn destination for Easily install and set up new apps. Saved article body awaits content review."
+    "scope": "Verified the archived Microsoft release-plan article for Open app setup at the end of installation and updated V193."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/switch-companies-across-environments",
