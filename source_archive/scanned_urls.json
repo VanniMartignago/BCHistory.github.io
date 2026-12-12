@@ -21619,20 +21619,20 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--nepal",
-    "scanDate": null,
+    "scanDate": "2026-12-12",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--nepal; omitted from content review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--nepal"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--san-marino",
-    "scanDate": null,
+    "scanDate": "2026-12-12",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--san-marino; omitted from content review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--san-marino"
@@ -21679,10 +21679,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--zambia",
-    "scanDate": null,
+    "scanDate": "2026-12-12",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--zambia; omitted from content review count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--zambia"
@@ -259213,5 +259213,29 @@
     "httpStatus": 200,
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/supporting-more-countriesregions",
     "scope": "Reviewed Microsoft release note: July 2023 online availability through partner localization for British Virgin Islands and S\u00e3o Tom\u00e9 and Pr\u00edncipe. Covered by the BC 22.3 country/region expansion; no separate feature."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--zambia",
+    "status": "processed",
+    "scanDate": "2026-12-12",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--zambia",
+    "scope": "Compared with the BC 22 regional expansion record. Microsoft describes partner-led AppSource rollout to Zambia (Jul 1, 2023) without a separate change to Business Central functionality."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--san-marino",
+    "status": "processed",
+    "scanDate": "2026-12-12",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--san-marino",
+    "scope": "Compared with the BC 22 regional expansion record. Microsoft describes partner-led AppSource rollout to San Marino (Jun 1, 2023) without a separate change to Business Central functionality."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--nepal",
+    "status": "processed",
+    "scanDate": "2026-12-12",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/countryregional-expansion--nepal",
+    "scope": "Compared with the BC 22 regional expansion record. Microsoft describes partner-led AppSource rollout to Nepal (Jul 1, 2023) without a separate change to Business Central functionality."
   }
 ]
