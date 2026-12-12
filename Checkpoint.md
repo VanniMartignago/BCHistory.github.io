@@ -1,5 +1,10 @@
 # Business Central research checkpoint
 
+## 2026-12-12 — Scheduled source review
+
+- Completed three canonical content reviews. The three redirect aliases were excluded. No catalog changes.
+- Pending: 0 first readings and 10,876 content reviews, plus 0 access retries.
+
 ## V220 — Microsoft release evidence
 
 - Added one record with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V220.xlsx) and JSON match across 1,169 records.
