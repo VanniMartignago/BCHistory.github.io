@@ -2,9 +2,8 @@
 
 ## 2026-12-13 — Requested batch of 500
 
-- Baseline b6f87c3994265d4644e73b00b11086c8ecaf76ac. Completed 139 of 500. Continue from source_archive/pending_urls.py review. Evidence and URLs in .work/reviews-500-dec13.txt.
+- Baseline b6f87c3994265d4644e73b00b11086c8ecaf76ac. Completed 205 of 500. Continue from source_archive/pending_urls.py review. Evidence and URLs in .work/reviews-500-dec13.txt.
 
-- Outstanding catalog checks from reviewed content: Payables Agent country expansion needs a substantive description; BC 28.0 inbound e-document linking documentation says intercompany only and requires IC Partner Code; Scope 3 item charge emissions support only Average model. Their source URLs remain pending until records are verified and updated.
 - Completed URLs for resumption:
   - https://www.kauffmann.nl/2012/04/04/binary-data-with-nav-web-service/
   - https://www.kauffmann.nl/2014/09/24/nav-2015-automatic-deployment-of-net-assemblies/
@@ -165,9 +164,87 @@
 
   - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/mock-outbound-httpclient-web-service-calls-during-testing
 
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/track-item-charges-across-value-chain-automation-scope-3
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/use-payables-agent-more-countries-regions
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/link-inbound-e-documents-purchase-invoices
+
+## V223 — Feature detail corrections
+
+- Updated Payables Agent country coverage, inbound e-document intercompany requirements and Scope 3 item charge calculation scope. Workbook and JSON match on 1,169 records.
+
 ## V222 — HTTP test availability
 
 - Updated Mock outbound HttpClient web service calls during testing, marking cloud No, clarifying on-premises scope and linking Microsoft developer guidance. Workbook and JSON match on 1,169 records.
+
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/performance-gain-reducing-locks-database
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/use-actions-navigate-or-fix-errors-inline-validation-dialog
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave2/smb/dynamics365-business-central/manage-environment-updates-more-flexibly
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave2/smb/dynamics365-business-central/package-resources-extensions-access-al
+
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/add-more-fields-columns-personalizing-pages
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/synchronize-market-specific-prices-shopify
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/use-enhanced-analysis-assist-copilot
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/approve-requisition-worksheets-item-journals
+
+  - https://totovic.com/2016/04/17/project-madeira-tax-and-email-setup/
+  - https://totovic.com/2016/03/17/what-about-fefo-and-costing/
+  - https://totovic.com/2016/04/15/project-madeira-data-migration/
+  - https://totovic.com/2016/03/25/navug-european-congress/
+  - https://totovic.com/2016/04/01/microsoft-envision-the-final-countdown/
+  - https://totovic.com/2016/11/30/modern-dev-experience-in-nav/
+  - https://totovic.com/2014/12/30/2014-in-review/
+  - https://totovic.com/2015/11/13/do-you-have-suggestions-for-better-nav/
+  - https://totovic.com/2017/04/07/summit-emea-2017-navug-axug-crmug/
+  - https://totovic.com/2016/12/20/new-development-tools-for-nav/
+  - https://totovic.com/2017/01/15/my-2016-as-infographic/
+  - https://totovic.com/2014/09/09/reservations-and-planningprojected-availability-calculation/
+
+  - https://totovic.com/2016/04/26/posting-groups-in-project-madeira/
+  - https://totovic.com/2015/05/03/ms-network-5-retrospection/
+  - https://totovic.com/2015/05/21/posting-groups-feedback/
+  - https://totovic.com/2015/06/12/how-to-upgrade-nav/
+  - https://totovic.com/2015/09/02/new-dynamics-logos/
+  - https://totovic.com/2015/12/24/a-merry-christmas-and-happy-new-year/
+  - https://totovic.com/2015/12/07/new-azure-portal/
+  - https://totovic.com/2016/02/02/what-is-microsoft-azure-stack/
+  - https://totovic.com/2015/08/12/what-is-a-cloud-sure-step/
+  - https://totovic.com/2015/10/28/my-ppts-from-directions-emea-and-na/
+  - https://totovic.com/2016/02/16/registration-opened-for-directions-emea-2016/
+
+  - https://totovic.com/2015/05/22/posting-groups-15-fa-purchase-posting/
+  - https://totovic.com/2015/05/25/posting-groups-16-fa-depreciation-posting/
+  - https://totovic.com/2015/05/26/posting-groups-17-fa-reclassification-journal-posting/
+  - https://totovic.com/2015/05/27/posting-groups-18-fa-sales-posting/
+  - https://totovic.com/2015/06/01/posting-groups-19-fa-sales-credit-memo-posting/
+  - https://totovic.com/2015/06/03/posting-groups-20-fa-write-down-and-appreciation/
+  - https://totovic.com/2015/06/05/posting-groups-21-fa-disposal-posting/
+  - https://totovic.com/2015/06/08/posting-groups-22-item-purchase-for-job/
+  - https://totovic.com/2015/06/12/posting-groups-24-job-wip-posting-2/
+  - https://totovic.com/2015/12/27/my-2015-infograf/
+  - https://totovic.com/2016/04/21/project-madeira-the-final-configuation/
+
+  - https://totovic.com/2015/05/01/posting-groups-3-item-charges-purchase-posting/
+  - https://totovic.com/2015/05/04/posting-groups-4-adjust-cost-item-entries-posting/
+  - https://totovic.com/2015/05/05/posting-groups-5-manufacturing-posting/
+  - https://totovic.com/2015/05/06/posting-groups-6-manufacturing-posting-std-cost-type/
+  - https://totovic.com/2015/05/07/posting-groups-7-change-standard-cost/
+  - https://totovic.com/2015/05/07/posting-groups-8-revaluation-posting/
+  - https://totovic.com/2015/05/08/posting-groups-9-item-sale-posting-with-payment-method/
+  - https://totovic.com/2015/05/10/posting-groups-10-item-returns-posting-sale-purchase/
+  - https://totovic.com/2015/05/11/posting-groups-11-prepayments-posting/
+  - https://totovic.com/2015/05/12/posting-groups-12-payment-posting/
+  - https://totovic.com/2015/05/14/posting-groups-13-finance-charge-and-reminders/
+
+  - https://totovic.com/2017/11/08/translation-in-extensions-in-nav-d365-tenerife/
+  - https://totovic.com/2015/12/30/2015-in-review/
+  - https://totovic.com/2016/06/13/microsoft-to-acquire-linkedin/
+  - https://totovic.com/2016/04/25/project-madeira-and-power-bi/
+  - https://totovic.com/2016/09/01/my-sessions-on-directions-na-and-emea/
+  - https://totovic.com/2016/10/12/directions-emea-2017/
+  - https://totovic.com/2016/06/27/new-extensions-for-project-madeira/
+  - https://totovic.com/2016/06/29/invoices-in-project-madeira-via-outlook/
+  - https://totovic.com/2016/06/30/advanced-scenario-with-project-madeira-and-outlook/
+  - https://totovic.com/2015/06/18/posting-groups-25-job-wip-posting-3-cost-value/
 
 ## 2026-12-13 — Manual source review
 

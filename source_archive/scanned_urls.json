@@ -23182,10 +23182,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/performance-gain-reducing-locks-database",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/performance-gain-reducing-locks-database; alias excluded from batch count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/performance-gain-reducing-locks-database"
@@ -23469,10 +23469,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/use-actions-navigate-or-fix-errors-inline-validation-dialog",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/use-actions-navigate-or-fix-errors-inline-validation-dialog; alias excluded from batch count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/use-actions-navigate-or-fix-errors-inline-validation-dialog"
@@ -24698,10 +24698,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave2/smb/dynamics365-business-central/manage-environment-updates-more-flexibly",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave2/smb/dynamics365-business-central/manage-environment-updates-more-flexibly; alias excluded from batch count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave2/smb/dynamics365-business-central/manage-environment-updates-more-flexibly"
@@ -24758,10 +24758,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave2/smb/dynamics365-business-central/package-resources-extensions-access-al",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave2/smb/dynamics365-business-central/package-resources-extensions-access-al; alias excluded from batch count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave2/smb/dynamics365-business-central/package-resources-extensions-access-al"
@@ -26576,10 +26576,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/add-more-fields-columns-personalizing-pages",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/add-more-fields-columns-personalizing-pages; alias excluded from batch count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/add-more-fields-columns-personalizing-pages"
@@ -27243,10 +27243,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/synchronize-market-specific-prices-shopify",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/synchronize-market-specific-prices-shopify; alias excluded from batch count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/synchronize-market-specific-prices-shopify"
@@ -27273,10 +27273,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/track-item-charges-across-value-chain-automation-scope-3",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/track-item-charges-across-value-chain-automation-scope-3; alias excluded from batch count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/track-item-charges-across-value-chain-automation-scope-3"
@@ -27433,10 +27433,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/use-enhanced-analysis-assist-copilot",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/use-enhanced-analysis-assist-copilot; alias excluded from batch count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/use-enhanced-analysis-assist-copilot"
@@ -27563,10 +27563,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/use-payables-agent-more-countries-regions",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/use-payables-agent-more-countries-regions; alias excluded from batch count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/use-payables-agent-more-countries-regions"
@@ -27711,10 +27711,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/approve-requisition-worksheets-item-journals",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/approve-requisition-worksheets-item-journals; alias excluded from batch count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/approve-requisition-worksheets-item-journals"
@@ -28005,10 +28005,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/link-inbound-e-documents-purchase-invoices",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/link-inbound-e-documents-purchase-invoices; alias excluded from batch count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/link-inbound-e-documents-purchase-invoices"
@@ -90475,10 +90475,10 @@
   },
   {
     "url": "https://totovic.com/2017/11/08/translation-in-extensions-in-nav-d365-tenerife/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/microsoft/page/5/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2017 NAV developer preview extension translations, predating BC 13.",
     "linkedFrom": "https://totovic.com/2017/11/10/the-end-of-nav2013-and-nav2013r2-lives/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/1fa80d00d2a901ac10c71a46ce441bff1b46a4a3cdf5f284674a61fff1a87fde.json"
@@ -91816,10 +91816,10 @@
   },
   {
     "url": "https://totovic.com/2015/12/30/2015-in-review/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/14/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2015 WordPress blog statistics.",
     "linkedFrom": "https://totovic.com/category/general/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/6a38bc60763b339f8db5b23e2d4139d28f1ecd5ccf790d4f56035eba21d0e8a0.json"
@@ -91847,10 +91847,10 @@
   },
   {
     "url": "https://totovic.com/2016/06/13/microsoft-to-acquire-linkedin/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/microsoft/page/7/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2016 Microsoft LinkedIn acquisition announcement.",
     "linkedFrom": "https://totovic.com/category/general/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/623989fa1ffdc9be4599183f9b87c8f9de9404fbe317fe4beabc71f9fa376132.json"
@@ -92297,10 +92297,10 @@
   },
   {
     "url": "https://totovic.com/2016/04/25/project-madeira-and-power-bi/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/11/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2016 Project Madeira Power BI connection walkthrough.",
     "linkedFrom": "https://totovic.com/category/power-bi/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/4c9cbe643975cf981c19479325b5cbf8f2e7b027a44bfd0fcd079ff5841fbad1.json"
@@ -92327,10 +92327,10 @@
   },
   {
     "url": "https://totovic.com/2016/09/01/my-sessions-on-directions-na-and-emea/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/8/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2016 Directions conference session schedule.",
     "linkedFrom": "https://totovic.com/category/power-bi/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/bf06ca2a395b1a1978d7f43052c4494ebfd01c9ae88f230262478c4109c6017e.json"
@@ -92707,10 +92707,10 @@
   },
   {
     "url": "https://totovic.com/2016/10/12/directions-emea-2017/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/page/14/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. Announcement of 2017 Directions conference venue.",
     "linkedFrom": "https://totovic.com/category/uncategorized/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/62e0a78e5e867db94ab19d799ca4bec5d5324058233505bd56f3f1f5bce23b41.json"
@@ -92947,30 +92947,30 @@
   },
   {
     "url": "https://totovic.com/2016/06/27/new-extensions-for-project-madeira/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/10/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2016 Project Madeira extension list and author suggestions.",
     "linkedFrom": "https://totovic.com/category/o365/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/b527d79cdb7619abe19f64b628be7e4efb6c4306c0b33a265f8ce851aa826859.json"
   },
   {
     "url": "https://totovic.com/2016/06/29/invoices-in-project-madeira-via-outlook/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/10/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2016 Project Madeira Outlook invoice demonstration.",
     "linkedFrom": "https://totovic.com/category/o365/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/09b64283667514f43aff2ec8ce4f53c788e306165b14bda120f3a3d6d7bd5059.json"
   },
   {
     "url": "https://totovic.com/2016/06/30/advanced-scenario-with-project-madeira-and-outlook/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/10/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2016 Project Madeira Outlook quote and invoice workflow walkthrough.",
     "linkedFrom": "https://totovic.com/category/o365/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/9388e789f5b47f09264092100389132d4b2184311df37ccd1e67c207c831ff6b.json"
@@ -93337,10 +93337,10 @@
   },
   {
     "url": "https://totovic.com/2015/06/18/posting-groups-25-job-wip-posting-3-cost-value/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2015 NAV job WIP cost value posting tutorial.",
     "linkedFrom": "https://totovic.com/2015/06/25/how-to-deploy-nav-2015-on-azure/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/ff9c0c510d5f2fcd882ab939c8debfa2166e3ab83bad976006abee5e58b75743.json"
@@ -93437,110 +93437,110 @@
   },
   {
     "url": "https://totovic.com/2015/05/01/posting-groups-3-item-charges-purchase-posting/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2015 NAV item charges posting tutorial.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/7fdbd1017706374937499a54a8046b00c94027557ccd49e4fd3e1261c33c22ec.json"
   },
   {
     "url": "https://totovic.com/2015/05/04/posting-groups-4-adjust-cost-item-entries-posting/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2015 NAV adjust item costs posting tutorial.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/9d5aec7692c7fa396db6c64d27e1fd842b591081977c055cb07158ddce09d4e2.json"
   },
   {
     "url": "https://totovic.com/2015/05/05/posting-groups-5-manufacturing-posting/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2015 NAV manufacturing posting tutorial.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/7eff372c0cf4c51ef6f4fb7c656fcddd0b1cba2b670cc6a77f5d1401bbf4aa71.json"
   },
   {
     "url": "https://totovic.com/2015/05/06/posting-groups-6-manufacturing-posting-std-cost-type/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2015 NAV standard-cost manufacturing posting tutorial.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/b7d3258bc2b9a8093ca0f497993b89a3a665f730a12175dc2273db5a863e9d66.json"
   },
   {
     "url": "https://totovic.com/2015/05/07/posting-groups-7-change-standard-cost/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2015 NAV standard cost change and revaluation tutorial.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/84bdf992b2c4d35860ce882aee2439ae809e20b2372c2811fe5b0f1da68c9361.json"
   },
   {
     "url": "https://totovic.com/2015/05/07/posting-groups-8-revaluation-posting/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2015 NAV inventory revaluation tutorial.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/1545d4aec0d8698d547f3717ee4783bd5a2e1fa672437821d6fb58c7cdcfe825.json"
   },
   {
     "url": "https://totovic.com/2015/05/08/posting-groups-9-item-sale-posting-with-payment-method/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2015 NAV sales payment method posting tutorial.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/28744ce86d1fcc3742836efe73cbd7b2fb9a49b0a2ce2e40028e99583abee20b.json"
   },
   {
     "url": "https://totovic.com/2015/05/10/posting-groups-10-item-returns-posting-sale-purchase/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2015 NAV sales and purchase return posting tutorial.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/1aab1646041bc922dcf89d4e3baa7e38db7d46e7188ed87bdfa6e1667506ad93.json"
   },
   {
     "url": "https://totovic.com/2015/05/11/posting-groups-11-prepayments-posting/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2015 NAV purchase and sales prepayment tutorial.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/9bb2ff42b21f7921b71ccc060805df9de1f870bb6dc1eaeae06569a57fcee359.json"
   },
   {
     "url": "https://totovic.com/2015/05/12/posting-groups-12-payment-posting/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2015 NAV payment posting and currency adjustment tutorial.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/e7fd6d2b00ac6104bf7ff37c6617ca2a6d69fb7722c388070d052b4c7e08bfd6.json"
   },
   {
     "url": "https://totovic.com/2015/05/14/posting-groups-13-finance-charge-and-reminders/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2015 NAV posting group tutorial for finance charges and reminders.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/6ac376f4dee28b2445da9c05569dde3e7ddf6262e73ece9cbd5948459b936a40.json"
@@ -93557,80 +93557,80 @@
   },
   {
     "url": "https://totovic.com/2015/05/22/posting-groups-15-fa-purchase-posting/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2015 NAV fixed asset purchase posting tutorial, not an introduced BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/f999c9627ceb894c957d0b9575320eb66e58724d601a3913d20cf631f941e7a2.json"
   },
   {
     "url": "https://totovic.com/2015/05/25/posting-groups-16-fa-depreciation-posting/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2015 NAV fixed asset depreciation tutorial, not an introduced BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/9374526e1917eee07d0c73fa7462b70764db090821fb56a28ca95605e891a414.json"
   },
   {
     "url": "https://totovic.com/2015/05/26/posting-groups-17-fa-reclassification-journal-posting/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2015 NAV fixed asset reclassification tutorial, not an introduced BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/dc9a61f6b16bfabd16a08ad5068077f68af90a1dbf4f615ab36e8317d782101f.json"
   },
   {
     "url": "https://totovic.com/2015/05/27/posting-groups-18-fa-sales-posting/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2015 NAV fixed asset sale posting tutorial, not an introduced BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/17200c9c71d6c09cbf379166157d61e0c266408b517465adf3c77725d0d16371.json"
   },
   {
     "url": "https://totovic.com/2015/06/01/posting-groups-19-fa-sales-credit-memo-posting/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2015 NAV fixed asset credit memo tutorial, not an introduced BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/8edb2f2354f98f57a794579b0196a84d6970edc1a572a48916c5fa47ac5d66b9.json"
   },
   {
     "url": "https://totovic.com/2015/06/03/posting-groups-20-fa-write-down-and-appreciation/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2015 NAV fixed asset posting tutorial, not an introduced BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/fbd9ebb652c3dde3f8918d9c9b2777bf46af0a9077ee29e9479081a4caeec245.json"
   },
   {
     "url": "https://totovic.com/2015/06/05/posting-groups-21-fa-disposal-posting/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2015 NAV fixed asset disposal tutorial, not an introduced BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/44ef08a3847e3842ec40c8df6990ee9898a7a6f72dc423c54a0ddf98257969cc.json"
   },
   {
     "url": "https://totovic.com/2015/06/08/posting-groups-22-item-purchase-for-job/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2015 NAV job purchasing and posting tutorial, not an introduced BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/ae88f5b2a61fccbb7f1c213215d3f862064f6d0191c27b14889041246d062eb1.json"
@@ -93647,10 +93647,10 @@
   },
   {
     "url": "https://totovic.com/2015/06/12/posting-groups-24-job-wip-posting-2/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2015 NAV WIP posting tutorial, not an introduced BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/2e8030a31056424360cf0583cb6a2dd487c29b6610f83ef3bc04c79c6d415543.json"
@@ -93779,10 +93779,10 @@
   },
   {
     "url": "https://totovic.com/2015/12/27/my-2015-infograf/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/14/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2015 personal retrospective with no product change.",
     "linkedFrom": "https://totovic.com/2015/12/30/2015-in-review/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/ed42482b0761ac69578fc5bb37ffd5df82ddfc286ed6eb03c3f6719bcb40cacb.json"
@@ -93899,20 +93899,20 @@
   },
   {
     "url": "https://totovic.com/2016/04/21/project-madeira-the-final-configuation/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/11/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2016 Project Madeira setup of Office add-ins and workflows, predating BC 13.",
     "linkedFrom": "https://totovic.com/2016/04/25/project-madeira-and-power-bi/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/55fe64a7c758a87bfbe30a63d106c5f0f998b96b2d5a67a90145896c12e5eb0f.json"
   },
   {
     "url": "https://totovic.com/2016/04/26/posting-groups-in-project-madeira/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/11/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2016 Project Madeira configuration walkthrough; no BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2016/04/25/project-madeira-and-power-bi/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/b7a2df2569727119496e107da1e42fc69e3054657de6509056e8eb090612936e.json"
@@ -94323,10 +94323,10 @@
   },
   {
     "url": "https://totovic.com/2015/05/03/ms-network-5-retrospection/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2015 conference retrospective; no BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2015/05/01/posting-groups-3-item-charges-purchase-posting/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/bac6c0460df497af6fc992b1ccc1902695dc0c60e2e3d444070ab28862641bb6.json"
@@ -94503,10 +94503,10 @@
   },
   {
     "url": "https://totovic.com/2015/05/21/posting-groups-feedback/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/22/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2015 reader feedback about NAV posting group tutorials; no BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2015/05/19/posting-groups-14-payment-discounts/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/1eeebee4e8d70c0e7ddfe2438ba9af88320d0dadbf1bb53cf2b26e86d8bfe741.json"
@@ -94803,10 +94803,10 @@
   },
   {
     "url": "https://totovic.com/2015/06/12/how-to-upgrade-nav/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/21/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2015 links to NAV 2013 R2 and NAV 2015 upgrade guidance; no BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2015/06/10/posting-groups-23-job-wip-posting-1/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/8117e8de3f6523315db719048358c5bad00e7e8b054104a61b0f40c1702291ab.json"
@@ -95363,10 +95363,10 @@
   },
   {
     "url": "https://totovic.com/2015/09/02/new-dynamics-logos/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/18/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2015 Dynamics branding guidelines; no BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2015/09/04/bank-data-conversion-service-for-nav-2015/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/ce6887d7234c2779a9500d50ee1edbd52b00468b7eb2d6df3d097dd6012fbb65.json"
@@ -95554,10 +95554,10 @@
   },
   {
     "url": "https://totovic.com/2015/12/24/a-merry-christmas-and-happy-new-year/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/14/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2015 personal retrospective; no BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2015/12/27/my-2015-infograf/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/ea12798aac301d0510ef75538e7b5d64c4000406fb4e46e485e0bb627859333a.json"
@@ -95574,10 +95574,10 @@
   },
   {
     "url": "https://totovic.com/2015/12/07/new-azure-portal/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/14/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2015 Azure portal announcement; no BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2016/01/16/vms-in-new-azure-portal/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/f2ba4a8eaf0d3cc861baec0dc7e6a339176126273554e2a8b0deae67244d6a2a.json"
@@ -95674,10 +95674,10 @@
   },
   {
     "url": "https://totovic.com/2016/02/02/what-is-microsoft-azure-stack/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/13/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2016 Azure Stack preview explanation; no BC 13+ product feature.",
     "linkedFrom": "https://totovic.com/2016/02/03/posting-groups-26-deferrals-in-sales/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/d9edd1ebc445cdea47f8e4d5ec7c0b608df2fc2a2efb8a2fc81815ec2ac5c20d.json"
@@ -96196,10 +96196,10 @@
   },
   {
     "url": "https://totovic.com/2015/08/12/what-is-a-cloud-sure-step/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/19/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2015 partner cloud migration program; no BC 13+ product feature.",
     "linkedFrom": "https://totovic.com/2015/08/09/crm-online-and-nav2016/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/b4fb22e773fd7d56b74016f3c0875674780ebd77b93e9fb4dc5e1f0afc1dbc9a.json"
@@ -96257,10 +96257,10 @@
   },
   {
     "url": "https://totovic.com/2015/10/28/my-ppts-from-directions-emea-and-na/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/16/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2015 conference presentation links on NAV implementations; no BC 13+ change.",
     "linkedFrom": "https://totovic.com/2015/11/01/nav-2016-universal-app-system-requirements/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/bd3f0fdcd711cd0dad8e0a96ad95fa6445b9fe04eea11a2f254e2d18c775ce36.json"
@@ -96469,10 +96469,10 @@
   },
   {
     "url": "https://totovic.com/2016/02/16/registration-opened-for-directions-emea-2016/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/12/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2016 Directions EMEA conference registration; no BC 13+ change.",
     "linkedFrom": "https://totovic.com/2016/02/18/posting-groups-in-service-management-with-warranty/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/a8d7553cf892de56b8dfe2b68b16c5da121ce710999e928b1d717a72fe260750.json"
@@ -96539,20 +96539,20 @@
   },
   {
     "url": "https://totovic.com/2016/04/17/project-madeira-tax-and-email-setup/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/11/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2016 Project Madeira tax and email configuration walkthrough; no BC 13+ feature change.",
     "linkedFrom": "https://totovic.com/2016/04/21/project-madeira-the-final-configuation/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/9a0b9212c4484fc161fc78c2e521aab59e7bec7c2c037ed264a6b3d2aca7e773.json"
   },
   {
     "url": "https://totovic.com/2016/03/17/what-about-fefo-and-costing/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/12/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2016 NAV FEFO picking explanation; no BC 13+ feature change.",
     "linkedFrom": "https://totovic.com/2016/03/16/calculating-cogs-in-nav/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/e90d4a74c959e0470466a618a41da3a473da9ca160841d675e728a1201df88c8.json"
@@ -96569,10 +96569,10 @@
   },
   {
     "url": "https://totovic.com/2016/04/15/project-madeira-data-migration/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/11/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2016 Project Madeira configuration walkthrough; no BC 13+ feature change.",
     "linkedFrom": "https://totovic.com/2016/04/26/posting-groups-in-project-madeira/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/f87a33a49e9735a9ce4515d6fadaedae993116d7777750561267099642cd9c80.json"
@@ -97283,10 +97283,10 @@
   },
   {
     "url": "https://totovic.com/2016/03/25/navug-european-congress/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.waldo.be/2016/04/06/navug-european-congress-2016/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2016 NAV user conference announcement; no BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2016/03/17/what-about-fefo-and-costing/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/c75f8e20371dff1a32a70388d4e84881d974a5948be340e2068cff5e5c98e036.json"
@@ -97868,10 +97868,10 @@
   },
   {
     "url": "https://totovic.com/2016/04/01/microsoft-envision-the-final-countdown/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/11/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2016 Microsoft conference registration and agenda; no BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2016/03/25/navug-european-congress/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/6085a71148a1655ee355cac54929ac6b025f94f29dc1622014cd1512a920e9a5.json"
@@ -98311,10 +98311,10 @@
   },
   {
     "url": "https://totovic.com/2016/11/30/modern-dev-experience-in-nav/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/7/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2016 NAV developer preview announcement, preceding BC 13.",
     "linkedFrom": "https://totovic.com/2016/11/22/nav-techdays-2016-presentations/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/30a3c4b53db47ff4d6d38f50c6322046ef92a91123009ebc6a0a8e18b16f1b6c.json"
@@ -98634,10 +98634,10 @@
   },
   {
     "url": "https://totovic.com/2014/12/30/2014-in-review/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/26/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2014 blog statistics; no product feature change.",
     "linkedFrom": "https://totovic.com/2015/01/14/video-series-on-partner-source-site/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/28bedbd929b2704c42354e279a8a0c59d38edd50fff26633abfc32c845da665e.json"
@@ -100070,10 +100070,10 @@
   },
   {
     "url": "https://totovic.com/2015/11/13/do-you-have-suggestions-for-better-nav/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/15/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2015 request for NAV product feedback; no BC 13+ change.",
     "linkedFrom": "https://totovic.com/2015/11/23/nav-on-azure-sql-on-navtechdays/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/cf0d27d174d127327803697e37d7d849c4fff08dad4c4c5fa589746a7c61f6ee.json"
@@ -100100,10 +100100,10 @@
   },
   {
     "url": "https://totovic.com/2017/04/07/summit-emea-2017-navug-axug-crmug/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/6/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2017 conference retrospective, no BC 13+ feature change.",
     "linkedFrom": "https://totovic.com/2017/06/06/dynamics-365-for-talent/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/7e2acf37796a02172bfad27dc5aff803b579c708ae68c52bb9e02eea6d9c39db.json"
@@ -100361,10 +100361,10 @@
   },
   {
     "url": "https://totovic.com/2016/12/20/new-development-tools-for-nav/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/6/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2016 preview of NAV in-client designer and Visual Studio Code tools, preceding BC 13; no later BC change specified.",
     "linkedFrom": "https://totovic.com/category/azure/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/64287f840d46fb720acb232bdb5faba6d38d8188aabc4aa2913d488d2c324e36.json"
@@ -100511,10 +100511,10 @@
   },
   {
     "url": "https://totovic.com/2017/01/15/my-2016-as-infographic/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/6/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. Personal 2016 retrospective with no product feature change.",
     "linkedFrom": "https://totovic.com/2016/12/20/new-development-tools-for-nav/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/cf7f294cebe64b69c85a7d88389616bcaac5a0bdff972271bf9b6dbef78b7036.json"
@@ -101363,10 +101363,10 @@
   },
   {
     "url": "https://totovic.com/2014/09/09/reservations-and-planningprojected-availability-calculation/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/28/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2014 reference to NAV reservations and planning; no BC 13+ change described.",
     "linkedFrom": "https://totovic.com/tag/calculation/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/733651d4a5829d70467bfd85fe54980d1b7c9594fa5d953c86e3f8793f057491.json"
@@ -260429,5 +260429,93 @@
     "httpStatus": 200,
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/mock-outbound-httpclient-web-service-calls-during-testing",
     "scope": "Reviewed BC 26.0 release note and Microsoft developer guidance. Updated existing mock outbound HttpClient tests feature in V222: on-premises only; added official documentation."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/performance-gain-reducing-locks-database",
+    "status": "processed",
+    "scanDate": "2026-12-13",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/performance-gain-reducing-locks-database",
+    "scope": "Reviewed Microsoft release note. BC 23.0 tri-state database locking matches existing entry."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/use-actions-navigate-or-fix-errors-inline-validation-dialog",
+    "status": "processed",
+    "scanDate": "2026-12-13",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/use-actions-navigate-or-fix-errors-inline-validation-dialog",
+    "scope": "Reviewed Microsoft release note. BC 23.1 inline validation error actions match existing entry."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave2/smb/dynamics365-business-central/manage-environment-updates-more-flexibly",
+    "status": "processed",
+    "scanDate": "2026-12-13",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave2/smb/dynamics365-business-central/manage-environment-updates-more-flexibly",
+    "scope": "Reviewed Microsoft release note. Environment major update periods and optional minor versions match existing entry."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave2/smb/dynamics365-business-central/package-resources-extensions-access-al",
+    "status": "processed",
+    "scanDate": "2026-12-13",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave2/smb/dynamics365-business-central/package-resources-extensions-access-al",
+    "scope": "Reviewed Microsoft release note. BC 25.4 packaging and accessing resources in AL extension matches existing entry."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/add-more-fields-columns-personalizing-pages",
+    "status": "processed",
+    "scanDate": "2026-12-13",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/add-more-fields-columns-personalizing-pages",
+    "scope": "Reviewed Microsoft release note. BC 27.0 additional page personalization fields match existing entry."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/synchronize-market-specific-prices-shopify",
+    "status": "processed",
+    "scanDate": "2026-12-13",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/synchronize-market-specific-prices-shopify",
+    "scope": "Reviewed Microsoft release note. BC 27.0 Shopify market catalog price synchronization matches existing entry."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/use-enhanced-analysis-assist-copilot",
+    "status": "processed",
+    "scanDate": "2026-12-13",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/use-enhanced-analysis-assist-copilot",
+    "scope": "Reviewed Microsoft release note. BC 27.0 Copilot analysis assist permissions, related fields and performance feedback match existing entry."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/approve-requisition-worksheets-item-journals",
+    "status": "processed",
+    "scanDate": "2026-12-13",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/approve-requisition-worksheets-item-journals",
+    "scope": "Reviewed Microsoft release note. BC 28.0 approval workflows for item journals and requisition or planning worksheets match existing entry."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/track-item-charges-across-value-chain-automation-scope-3",
+    "status": "processed",
+    "scanDate": "2026-12-13",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/track-item-charges-across-value-chain-automation-scope-3",
+    "scope": "Reviewed Microsoft release note. Compared BC 27.0 release note with existing record; V223 documents item charge emissions and Average calculation limit."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/use-payables-agent-more-countries-regions",
+    "status": "processed",
+    "scanDate": "2026-12-13",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/use-payables-agent-more-countries-regions",
+    "scope": "Reviewed Microsoft release note. Compared Payables Agent release note with existing record; V223 adds the six supported countries and confirms general availability."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/link-inbound-e-documents-purchase-invoices",
+    "status": "processed",
+    "scanDate": "2026-12-13",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/link-inbound-e-documents-purchase-invoices",
+    "scope": "Reviewed Microsoft release note. Compared BC 28.0 release note with existing record; V223 adds intercompany-only scope and IC Partner Code prerequisite."
   }
 ]
