@@ -2,8 +2,10 @@
 
 ## 2026-12-13 — Requested batch of 500
 
-- Baseline b6f87c3994265d4644e73b00b11086c8ecaf76ac. Completed 231 of 500. Continue from source_archive/pending_urls.py review. Evidence and URLs in .work/reviews-500-dec13.txt.
+- Baseline b6f87c3994265d4644e73b00b11086c8ecaf76ac. Completed 252 of 500. Continue from source_archive/pending_urls.py review. Evidence and URLs in .work/reviews-500-dec13.txt.
 
+- Outstanding candidate: BC 14.46 cumulative update 45 adds Registration No. to customers and vendors, while a related contacts feature exists in BC 22.1. Compare lifecycle and determine whether a separate entry is required. BC 14.48 cumulative update 47 has the related contacts change. Both source pages remain queued.
+- Outstanding candidate: Microsoft 1099 historical changes include 2018, 2020 and 2022 updates whose eligible functionality and release versions need catalog comparison. Two existing 25.2 IRS 1099 e-filing records have similar titles and need review before any consolidation.
 - Completed URLs for resumption:
   - https://www.kauffmann.nl/2012/04/04/binary-data-with-nav-web-service/
   - https://www.kauffmann.nl/2014/09/24/nav-2015-automatic-deployment-of-net-assemblies/
@@ -176,6 +178,38 @@
 ## V224 — Quality demo availability
 
 - Clarified that the quality management Install Demo Data action is online-only. On-premises availability of the separately described checklist remains to verify. Workbook and JSON match on 1,169 records.
+
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/onboarding-welcome-banner
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-webservices-access-key-trace
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/analyzers/appsourcecop-as0105
+
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/contoso-coffee/service/contoso-coffee-service-intro
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/database-missing-indexes
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-gp-validation
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/report-outage
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-email-trace
+
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-httpclient-mock-outbound-calls
+
+  - https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2022/12/cumulative-update-43-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu
+  - https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2023/05/cumulative-update-48-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu
+
+  - https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/01/update-21-16-for-microsoft-dynamics-365-business-central-on-premises-2022-release-wave-2-application
+  - https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2023/01/cumulative-update-44-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu
+
+  - https://totovic.com/2016/06/24/contacts-in-project-madeira-via-outlook-client/
+  - https://www.kauffmann.nl/2014/08/28/nav-service-failed-to-start-http-could-not-register-url/
+  - https://www.kauffmann.nl/2013/08/31/directions-emea-2013-calendar/
+  - https://www.kauffmann.nl/2011/05/10/dutch-dynamics-community-event-may-19/
+  - https://www.kauffmann.nl/2011/04/14/better-late-than-never-congratulations-to-mark-luc/
+
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-test-explorer-vscode
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/achieve-greater-accuracy-manufacturing-costing
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/define-item-attributes-item-variants
+
+## V225 — Manufacturing and developer guidance
+
+- Updated manufacturing costing, Test Explorer environment restrictions and item variant attribute synchronization. Workbook and JSON match on 1,169 records.
 
 ## V223 — Feature detail corrections
 

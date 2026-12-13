@@ -18961,10 +18961,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/contoso-coffee/service/contoso-coffee-service-intro",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Retrieved page and extracted relevant links. Feature-level evidence review remains open. Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed Contoso Coffee service data setup and walkthroughs, compared with existing BC 23.0 demo entry.",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/d2fe78850749e28db9ecadaac5627eb7008faed9bbfd69a22d15b53e954735ee.json"
   },
@@ -19015,10 +19015,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/database-missing-indexes",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Retrieved page and extracted relevant links. Feature-level evidence review remains open. Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed missing index diagnostics and version 26.0 usage statistics, compared with existing entry.",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/c44d6798f08ac48612568b070d65b80e1f1e8718cf1db4d80f8b173645deb28c.json"
   },
@@ -19033,10 +19033,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-gp-validation",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Retrieved page and extracted relevant links. Feature-level evidence review remains open. Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed Dynamics GP migration data validation and results, compared with existing BC 28.1 entry.",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/24e268cd8a53f7819719b043156f82110591b8fd95c69ec74055b6c8650761bc.json"
   },
@@ -19087,10 +19087,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/onboarding-welcome-banner",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Retrieved page and extracted relevant links. Feature-level evidence review remains open. Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed partner customization of welcome banner text, compared with existing BC 22.1 feature.",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/791ee70d4be9abbaa21316c563b011f328cea313ccc2557edd9a28e5bfeb41d4.json"
   },
@@ -19114,10 +19114,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/report-outage",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Retrieved page and extracted relevant links. Feature-level evidence review remains open. Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed reporting production environment outage through administration center, compared with existing BC 15.0 entry.",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/753be407b907bdfdf73e6bdd5a35e012b859596f12bfaa62f420398eda2aeae4.json"
   },
@@ -19141,10 +19141,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-email-trace",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Retrieved page and extracted relevant links. Feature-level evidence review remains open. Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed email send success and failure telemetry, compared with existing BC 17.2 entry.",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/b0685603528a0939d563b65073bfd459a68932db5e295801219f646ad184513d.json"
   },
@@ -19232,10 +19232,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-webservices-access-key-trace",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Retrieved page and extracted relevant links. Feature-level evidence review remains open. Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed web-service access-key authentication telemetry and online deprecation, compared with existing BC 17.3 feature.",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/9ebf1e80baab83a5be41d8542cebd59d37dce8eb64d4adb107c2f3452d81efc0.json"
   },
@@ -19495,10 +19495,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/analyzers/appsourcecop-as0105",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Retrieved page and extracted relevant links. Feature-level evidence review remains open. Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed AppSourceCop AS0105 obsolete tag validation and configuration, compared with existing BC 20.3 feature.",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/c4636379a5cb64b647d55a93cea6f1207635d7f55c2677ef5bad96adfe639df6.json"
   },
@@ -19683,10 +19683,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-test-explorer-vscode",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed Microsoft Test Explorer guidance and updated V225 with supported environments and testing limitations.",
     "httpStatus": 200,
     "accessFailures": 1
   },
@@ -25227,10 +25227,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/achieve-greater-accuracy-manufacturing-costing",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/achieve-greater-accuracy-manufacturing-costing; alias excluded from batch count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/achieve-greater-accuracy-manufacturing-costing"
@@ -27825,10 +27825,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/define-item-attributes-item-variants",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/define-item-attributes-item-variants; alias excluded from batch count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/define-item-attributes-item-variants"
@@ -29465,10 +29465,10 @@
   },
   {
     "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2022/12/cumulative-update-43-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Screened regulatory sections of Spring 2019 CU 43 (application 14.44). Additional feature evidence and remaining release-note scope are pending. Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed BC 14.44 cumulative update. Swiss QR bill open amount is present in existing catalog; other listed issues are fixes.",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/734ddbb56de8c156516c4bbb1ffbeeaeaac6aa384db9a80b46f20cc562cf1eb2.json"
   },
@@ -92937,10 +92937,10 @@
   },
   {
     "url": "https://totovic.com/2016/06/24/contacts-in-project-madeira-via-outlook-client/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/10/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2016 Project Madeira Outlook contact workflow, preceding BC 13.",
     "linkedFrom": "https://totovic.com/category/o365/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/8300e43faf0b5c6076d5acd2d6d780bab415c5ae091366e988195ca3cedef34b.json"
@@ -126710,10 +126710,10 @@
   },
   {
     "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/01/update-21-16-for-microsoft-dynamics-365-business-central-on-premises-2022-release-wave-2-application",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Alternative-route or transient-error retry for BC 21.16, KB 5035205: HTTP 200. Content extracted and screened on 2026-11-27; full feature review remains queued. Verified Microsoft issues 493484 in V117.",
+    "status": "processed",
+    "scope": "Reviewed BC 21.16 update. The SII multiple-document method matches an existing entry.",
     "httpStatus": 200
   },
   {
@@ -140939,10 +140939,10 @@
   },
   {
     "url": "https://www.kauffmann.nl/2014/08/28/nav-service-failed-to-start-http-could-not-register-url/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.kauffmann.nl/page/9/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2014 NAV server URL registration troubleshooting, not an introduced BC 13+ feature.",
     "httpStatus": 200
   },
   {
@@ -142529,10 +142529,10 @@
   },
   {
     "url": "https://www.kauffmann.nl/2013/08/31/directions-emea-2013-calendar/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.kauffmann.nl/page/10/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2013 conference calendar, no BC 13+ feature.",
     "httpStatus": 200
   },
   {
@@ -143003,18 +143003,18 @@
   },
   {
     "url": "https://www.kauffmann.nl/2011/05/10/dutch-dynamics-community-event-may-19/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.kauffmann.nl/page/12/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2011 Dutch NAV community event announcement, no BC 13+ feature.",
     "httpStatus": 200
   },
   {
     "url": "https://www.kauffmann.nl/2011/04/14/better-late-than-never-congratulations-to-mark-luc/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.kauffmann.nl/page/12/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope. 2011 MVP congratulations and community event notice, no BC 13+ feature.",
     "httpStatus": 200
   },
   {
@@ -181638,10 +181638,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-httpclient-mock-outbound-calls",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://svirlan.com/use-test-runner-app-to-test-your-app-and-mock-your-outbound-api-calls/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-13",
+    "lastAttemptDate": "2026-12-13",
+    "status": "processed",
+    "scope": "Reviewed Microsoft developer guidance for BC 26.0 HttpClient mocking, including on-premises availability and handler limitations; compared against the corrected V222 record.",
     "httpStatus": 200
   },
   {
@@ -256335,11 +256335,11 @@
   },
   {
     "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2023/01/cumulative-update-44-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
-    "scanDate": null,
-    "status": "retry",
+    "scanDate": "2026-12-13",
+    "status": "processed",
     "lastAttemptDate": "2026-11-27",
     "httpStatus": 200,
-    "scope": "Confirmed change 460000 in Spring 2019 CU 44 and cataloged it in V104. Additional release-note scope remains pending. Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending."
+    "scope": "Reviewed BC 14.45 cumulative update. The new North America CFDI stamp cancellation status matches an existing entry; other listed items are fixes."
   },
   {
     "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2023/02/cumulative-update-45-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
@@ -256367,11 +256367,11 @@
   },
   {
     "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2023/05/cumulative-update-48-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
-    "scanDate": null,
-    "status": "retry",
+    "scanDate": "2026-12-13",
+    "status": "processed",
     "lastAttemptDate": "2026-11-27",
     "httpStatus": 200,
-    "scope": "Confirmed change 470995 in Spring 2019 CU 48 and cataloged it in V104. Additional release-note scope remains pending. Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending."
+    "scope": "Reviewed BC 14.49 cumulative update. Swiss DTA Payment Journal action is present in existing catalog; remaining listed application issues are fixes."
   },
   {
     "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2023/06/cumulative-update-49-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
@@ -260549,5 +260549,21 @@
     "httpStatus": 200,
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/combine-service-shipments-single-service-invoice",
     "scope": "Reviewed Microsoft release note. BC 26.0 batch combination of service shipments into invoices matches existing entry."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/achieve-greater-accuracy-manufacturing-costing",
+    "status": "processed",
+    "scanDate": "2026-12-13",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/achieve-greater-accuracy-manufacturing-costing",
+    "scope": "Reviewed Microsoft release note. BC 26.0 release note compared with existing entry. V225 adds standard costing for SKU production BOM and routing versions and the assembly limitation."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/define-item-attributes-item-variants",
+    "status": "processed",
+    "scanDate": "2026-12-13",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/define-item-attributes-item-variants",
+    "scope": "Reviewed Microsoft release note. BC 28.0 release note compared with existing entry. V225 adds the update variant attributes synchronization action."
   }
 ]
