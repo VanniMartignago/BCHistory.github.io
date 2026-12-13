@@ -2,7 +2,7 @@
 
 ## 2026-12-13 — Requested batch of 500
 
-- Baseline b6f87c3994265d4644e73b00b11086c8ecaf76ac. Completed 205 of 500. Continue from source_archive/pending_urls.py review. Evidence and URLs in .work/reviews-500-dec13.txt.
+- Baseline b6f87c3994265d4644e73b00b11086c8ecaf76ac. Completed 231 of 500. Continue from source_archive/pending_urls.py review. Evidence and URLs in .work/reviews-500-dec13.txt.
 
 - Completed URLs for resumption:
   - https://www.kauffmann.nl/2012/04/04/binary-data-with-nav-web-service/
@@ -168,6 +168,15 @@
   - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/use-payables-agent-more-countries-regions
   - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/link-inbound-e-documents-purchase-invoices
 
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-analysis-view-package
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-extend-exchange-rates
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/manage-indexes
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/qms-contoso-coffee-demo-data
+
+## V224 — Quality demo availability
+
+- Clarified that the quality management Install Demo Data action is online-only. On-premises availability of the separately described checklist remains to verify. Workbook and JSON match on 1,169 records.
+
 ## V223 — Feature detail corrections
 
 - Updated Payables Agent country coverage, inbound e-document intercompany requirements and Scope 3 item charge calculation scope. Workbook and JSON match on 1,169 records.
@@ -245,6 +254,31 @@
   - https://totovic.com/2016/06/29/invoices-in-project-madeira-via-outlook/
   - https://totovic.com/2016/06/30/advanced-scenario-with-project-madeira-and-outlook/
   - https://totovic.com/2015/06/18/posting-groups-25-job-wip-posting-3-cost-value/
+
+  - https://totovic.com/2017/07/21/new-app-microsoft-invoicing/
+  - https://totovic.com/2015/04/25/posting-groups-1-item-purchase-posting/
+  - https://totovic.com/2015/04/27/posting-groups-2-item-sale-posting/
+  - https://totovic.com/2016/02/15/posting-groups-in-service-management-in-nav/
+  - https://totovic.com/2016/02/18/posting-groups-in-service-management-with-warranty/
+  - https://totovic.com/2015/09/10/surface-pro-3-vs-ipad-pro/
+  - https://totovic.com/2016/01/16/vms-in-new-azure-portal/
+  - https://totovic.com/2015/01/21/project-management-is-a-boolean/
+  - https://totovic.com/2016/10/22/my-presentations-from-directions-conferences/
+  - https://waldo.be/2013/12/30/a-merry-christmas-and-a-brilliant-new-year/
+
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/easily-integrate-generative-ai-al-solutions
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/assemble-project
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/autofill-fields-copilot
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/combine-service-shipments-single-service-invoice
+
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/admin-optimize-text-search-language
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-tri-state-locking
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-using-access-modifiers
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/webservices/use-odata-batch
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/inventory-how-import-item-pictures
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/LocalFunctionality/Czech/how-to-setup-vat-date
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/denmark/how-to-use-saft-audit-files-export
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/norway/how-to-set-up-customers-for-ehf
 
 ## 2026-12-13 — Manual source review
 

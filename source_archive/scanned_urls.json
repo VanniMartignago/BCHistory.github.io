@@ -18877,10 +18877,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/admin-optimize-text-search-language",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Retrieved page and extracted relevant links. Feature-level evidence review remains open. Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed environment text search language setting and reindexing behavior; compared with existing BC 28.2 Sales Order Agent entry.",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/bc4d3591e075d0b31c354cac74efa094526e724edefa90bda20e90ee64ec40a6.json"
   },
@@ -19538,10 +19538,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-analysis-view-package",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Retrieved page and extracted relevant links. Feature-level evidence review remains open. Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed analysis view export, packaging and AL extension deployment; compared with existing BC 28.0 feature.",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/07826df8f1bfc8a45b6b549fdad40ea0d4f33b0d8496f722bad0c1108ec364d2.json"
   },
@@ -19590,10 +19590,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-extend-exchange-rates",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Existing catalog reference; URL-level scan evidence unavailable Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed currency exchange adjustment extensibility and validation of legacy extension event subscribers; compared with existing BC 23.0 feature.",
     "httpStatus": 200,
     "accessFailures": 1
   },
@@ -19692,19 +19692,19 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-tri-state-locking",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Existing catalog reference; URL-level scan evidence unavailable Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed tri-state locking behavior and version-specific on-premises settings; compared with existing BC 23.0 entry.",
     "httpStatus": 200,
     "accessFailures": 1
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-using-access-modifiers",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Existing catalog reference; URL-level scan evidence unavailable Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed AL access modifiers, module accessibility and compile-time scope; compared with existing BC 15.0 feature.",
     "httpStatus": 200,
     "accessFailures": 1
   },
@@ -19783,10 +19783,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/webservices/use-odata-batch",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Existing catalog reference; URL-level scan evidence unavailable Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed OData transactional batch isolation, rollback and explicit COMMIT behavior; compared with existing BC 17.1 feature.",
     "httpStatus": 200,
     "accessFailures": 1
   },
@@ -20552,10 +20552,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/inventory-how-import-item-pictures",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Existing catalog reference; URL-level scan evidence unavailable Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed ZIP import of item pictures and file naming guidance; compared with existing BC 14.0 feature.",
     "httpStatus": 200,
     "accessFailures": 1
   },
@@ -20595,10 +20595,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/LocalFunctionality/Czech/how-to-setup-vat-date",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Retrieved page and extracted relevant links. Feature-level evidence review remains open. Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed Czech VAT date setup and editing of original document VAT date; compared with existing BC 28.0 entry.",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/a724fdae5e527ef2d1ad314a7f47f7b7526ea6d0a5117e6657aa3d47be737e0d.json"
   },
@@ -20629,10 +20629,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/denmark/how-to-use-saft-audit-files-export",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Existing catalog reference; URL-level scan evidence unavailable Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed Denmark SAF-T file import and retention guidance; compared with existing BC 23.2 entry.",
     "httpStatus": 200,
     "accessFailures": 1
   },
@@ -20688,10 +20688,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/norway/how-to-set-up-customers-for-ehf",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Existing catalog reference; URL-level scan evidence unavailable Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed Norwegian EHF customer setup and historical invoice workflow; compared with existing BC 13.2 EHF entry.",
     "httpStatus": 200,
     "accessFailures": 1
   },
@@ -20776,10 +20776,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/manage-indexes",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed index usage and per-company index management guidance; compared with existing BC 28.0 feature.",
     "httpStatus": 200,
     "accessFailures": 1
   },
@@ -20836,10 +20836,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/qms-contoso-coffee-demo-data",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Existing catalog reference; URL-level scan evidence unavailable Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed quality management demo dataset installation instructions; V224 clarifies that the Install Demo Data action is online-only. The entry also covers a separate checklist whose deployment scope is not established by this page.",
     "httpStatus": 200,
     "accessFailures": 1
   },
@@ -22744,10 +22744,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/easily-integrate-generative-ai-al-solutions",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/easily-integrate-generative-ai-al-solutions; alias excluded from batch count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/easily-integrate-generative-ai-al-solutions"
@@ -23606,10 +23606,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/assemble-project",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Date audit fetch attempt Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/assemble-project; alias excluded from batch count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/assemble-project"
@@ -25347,10 +25347,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/autofill-fields-copilot",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/autofill-fields-copilot; alias excluded from batch count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/autofill-fields-copilot"
@@ -25484,10 +25484,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/combine-service-shipments-single-service-invoice",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Linked release-plan feature page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Redirect to https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/combine-service-shipments-single-service-invoice; alias excluded from batch count.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/combine-service-shipments-single-service-invoice"
@@ -92997,10 +92997,10 @@
   },
   {
     "url": "https://totovic.com/2017/07/21/new-app-microsoft-invoicing/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/microsoft/page/5/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2017 Microsoft Invoicing mobile app preview, no BC 13+ change.",
     "linkedFrom": "https://totovic.com/category/o365/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/5a5c3fab3294f02564fa13a5bf4b76e6f46ac9e240e53a4c9542a82a57b6b83e.json"
@@ -93417,20 +93417,20 @@
   },
   {
     "url": "https://totovic.com/2015/04/25/posting-groups-1-item-purchase-posting/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2015 NAV purchase posting tutorial, not an introduced BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/3f8cca7abf39f41a3375dca2041b6160f289764fedd67505aeeee518963f4ab5.json"
   },
   {
     "url": "https://totovic.com/2015/04/27/posting-groups-2-item-sale-posting/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2015 NAV sales posting tutorial, not an introduced BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/4468bc92ac301db1003922fe4bab34943bf1ccfd93a89daea89d45e7a574684f.json"
@@ -93677,10 +93677,10 @@
   },
   {
     "url": "https://totovic.com/2016/02/15/posting-groups-in-service-management-in-nav/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2016 NAV service posting tutorial, not an introduced BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/b4dd073112a637b4b759a83b80119da487fe66a72bc082b3dff6da131c2ba398.json"
@@ -93697,10 +93697,10 @@
   },
   {
     "url": "https://totovic.com/2016/02/18/posting-groups-in-service-management-with-warranty/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/24/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2016 NAV warranty service posting tutorial, not an introduced BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2015/04/25/using-of-posting-groups/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/2f5f593cb19eef2cf957b287dde6aad7220d3e800c0486eca31342d3fa001ecd.json"
@@ -93829,10 +93829,10 @@
   },
   {
     "url": "https://totovic.com/2015/09/10/surface-pro-3-vs-ipad-pro/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/microsoft/page/15/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2015 comparison of Surface and iPad devices, no BC 13+ feature.",
     "linkedFrom": "https://totovic.com/2015/09/10/nav-2015-certification-is-starting-soon/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/e17d8db3179f5bb20510c410a497af49dab4e4887e0084e18848317aca9b1e2c.json"
@@ -93869,10 +93869,10 @@
   },
   {
     "url": "https://totovic.com/2016/01/16/vms-in-new-azure-portal/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/14/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2016 Azure virtual machine management guidance, no BC 13+ change.",
     "linkedFrom": "https://totovic.com/2016/01/14/bricks-in-nav-2016-phone-client/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/ad3b738c62bb2503b19993cc93601c5d025989f70288d6859d1de1aa91336453.json"
@@ -96883,10 +96883,10 @@
   },
   {
     "url": "https://totovic.com/2015/01/21/project-management-is-a-boolean/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/25/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2015 project management opinion, no Business Central feature.",
     "linkedFrom": "https://totovic.com/2015/01/23/cu3-for-microsoft-dynamics-nav-2015/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/226a6345cd086a40eb7c9b399e733039fb605e469fae785aabde6a34275e4368.json"
@@ -98281,10 +98281,10 @@
   },
   {
     "url": "https://totovic.com/2016/10/22/my-presentations-from-directions-conferences/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://totovic.com/tag/nav/page/7/ Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2016 Directions presentations on NAV implementation and Azure, preceding BC 13.",
     "linkedFrom": "https://totovic.com/2016/10/12/directions-emea-2017/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/04592d411a18409644fb31e2574b9d6cdc99aab545730fba0f79ad55af1df58f.json"
@@ -158627,10 +158627,10 @@
   },
   {
     "url": "https://waldo.be/2013/12/30/a-merry-christmas-and-a-brilliant-new-year/",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://waldo.be/page/33/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "status": "processed",
+    "scope": "Reviewed article against catalog scope; no BC 13+ change described. 2013 holiday greeting with no product change.",
     "httpStatus": 200
   },
   {
@@ -260517,5 +260517,37 @@
     "httpStatus": 200,
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/link-inbound-e-documents-purchase-invoices",
     "scope": "Reviewed Microsoft release note. Compared BC 28.0 release note with existing record; V223 adds intercompany-only scope and IC Partner Code prerequisite."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/easily-integrate-generative-ai-al-solutions",
+    "status": "processed",
+    "scanDate": "2026-12-13",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/easily-integrate-generative-ai-al-solutions",
+    "scope": "Reviewed Microsoft release note. BC 23.2 Copilot toolkit System.AI and PromptDialog capabilities match existing entry."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/assemble-project",
+    "status": "processed",
+    "scanDate": "2026-12-13",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/assemble-project",
+    "scope": "Reviewed Microsoft release note. BC 24.0 assemble-to-project integration with project planning matches existing entry."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/autofill-fields-copilot",
+    "status": "processed",
+    "scanDate": "2026-12-13",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/autofill-fields-copilot",
+    "scope": "Reviewed Microsoft release note. BC 26.0 Copilot autofill and later web-based suggestions match existing entry."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/combine-service-shipments-single-service-invoice",
+    "status": "processed",
+    "scanDate": "2026-12-13",
+    "httpStatus": 200,
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/combine-service-shipments-single-service-invoice",
+    "scope": "Reviewed Microsoft release note. BC 26.0 batch combination of service shipments into invoices matches existing entry."
   }
 ]
