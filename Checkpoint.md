@@ -1,5 +1,174 @@
 # Business Central research checkpoint
 
+## 2026-12-13 — Requested batch of 500
+
+- Baseline b6f87c3994265d4644e73b00b11086c8ecaf76ac. Completed 139 of 500. Continue from source_archive/pending_urls.py review. Evidence and URLs in .work/reviews-500-dec13.txt.
+
+- Outstanding catalog checks from reviewed content: Payables Agent country expansion needs a substantive description; BC 28.0 inbound e-document linking documentation says intercompany only and requires IC Partner Code; Scope 3 item charge emissions support only Average model. Their source URLs remain pending until records are verified and updated.
+- Completed URLs for resumption:
+  - https://www.kauffmann.nl/2012/04/04/binary-data-with-nav-web-service/
+  - https://www.kauffmann.nl/2014/09/24/nav-2015-automatic-deployment-of-net-assemblies/
+  - https://waldo.be/2017/12/01/microsoft-dynamics-nav-2018-is-available-for-download/
+  - https://waldo.be/2013/02/11/is-my-factbox-visible/
+  - https://vjeko.com/2014/10/17/cal-rollback-without-error/
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2019wave2/dynamics365-business-central/add-links-navigation-menu
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2019wave2/dynamics365-business-central/add-notes-links-data
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2019wave2/dynamics365-business-central/resize-columns
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2019wave2/dynamics365-business-central/saving-personalizing-list-views
+  - https://www.kauffmann.nl/2018/01/26/dynamics-nav-2018-image-library/
+  - https://waldo.be/2018/07/03/crs-al-language-extension-file-management/
+  - https://www.kauffmann.nl/2017/12/02/running-nav-docker-containers-on-a-local-hyper-v-virtual-machine/
+  - https://www.kauffmann.nl/2017/09/12/how-to-get-access-to-code-in-nav-developer-preview-september-update/
+  - https://www.sauravdhyani.com/2018/04/data-upgrade-to-microsoft-dynamics-nav.html
+
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/demo-tool-data-service-scenarios
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/suggest-next-step-sales-production-orders
+
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/stop-all-active-tasks-selected-agent
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/sync-images-product-variants-between-business-central-shopify
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/use-checkout-currency-when-create-sales-documents-shopify-orders
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/use-new-sales-document-reports-layout-that-show-carbon-footprint
+
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/discover-emails-mailbox-that-have-been-processed-payables-agent
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/evaluate-al-coding-agents-bc-bench
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/modernizing-analytical-reports-inventory
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/post-purchase-invoices-drop-shipments-independently-related-sales-invoices
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/reverse-drop-shipments-when-sales-purchase-documents-arent-invoiced
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/send-posted-sales-shipments-return-receipts-email
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/set-default-e-document-type-vendor-templates
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/use-carbon-footprint-oioubl-e-invoicing-format
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/use-payment-practices-uk-localization
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/use-payments-e-document-framework
+
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/new-contoso-coffee-demo-dataset-intrastat-czechia
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/print-audit-trail-report
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/require-approvals-sustainability-journals
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/set-up-clearance-model-e-documents-framework
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/tenant-administrators-set-feature-management-switches-api
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/track-energy-consumption-sustainability
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/use-account-payables-administrator-role-center
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/use-admin-permission-set-e-documents
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/use-e-documents-shipment-transfer-shipment-document-types
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/use-enhanced-inventory-power-bi-app-forecast-future-inventory
+
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/move-tables-fields-data-across-extensions-as-part-refactoring
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/overloaded-jsonobject-data-type-getvalue-method
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/post-cash-documents-projects-czech-localization
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/use-enhanced-analytics-projects
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/use-enhanced-analytics-purchasing
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/use-enhanced-excel-reports-sustainability
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/use-refreshed-demo-data-sustainability
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/validate-report-layouts-errors-as-admin
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/generate-csrd-preparation-report
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/migrate-record-links-notes-cloud-migration-tooling
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/new-contoso-coffee-demo-dataset-intrastat
+
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/access-report-request-metadata-word-layouts
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/add-unit-cost-subscription-lines
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/align-subscription-billing-standard-user-experience-terminology
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/allow-adjusting-factbox-pane-width
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/allowing-calculation-posting-vat-settlement-activity-code-italy
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/convert-simple-type-values-text-using-new-totext-method
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/create-subscription-contract-lines-manually
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/enhance-reports-pdf-post-processing-capabilities
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/generate-multiple-incoming-e-documents-multiple-attachments
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/hide-lines-zero-quantity-czech-document-reports
+
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/business-central-virtual-tables-fully-supported-dataverse
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/detect-invalid-cloud-migration-configurations-proactive-warnings
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/e-invoicing-nemhandel-denmark
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/improved-data-upgrade-troubleshooting-dynamic-gp-migration
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/make-use-static-runtime-metadata-excel-layouts
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/power-pages-support-via-business-central-virtual-tables-dataverse
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/use-al-language-extension-linux-preview
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/vat-posting-general-ledger-setup
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/audit-business-central-operations-purview
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/debug-system-application
+
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/filter-receipt-shipment-lines-quickly-find-documents-want-invoice
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/run-reimplementation-projects-using-cloud-migration-tool
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/use-subcontracting-capabilities-production-processes
+
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/track-items-concern-related-gas-emissions
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/use-e-documents-power-automate
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/view-sql-call-information-performance-profiles
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/add-description-2-field-various-pages-gain-more-insight
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/add-pictures-item-variants-differentiate-product-options
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/create-purchase-orders-drop-shipments
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/create-purchase-quotes-contacts
+
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/deferral-reporting-enhancements
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/define-sell-to-bill-to-customer-details-per-company-location
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/enable-taxonomy-elements-esrs-other-standards
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/export-reminders-finance-charges-as-peppol-files
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/give-more-instructions-agent-when-review-its-tasks
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/measure-all-gases-as-co2-equivalents-sustainability
+
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/use-peppol-a-nz-format-e-documents-australia-new-zealand
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/use-vat-return-report-vat-local-functional-currencies-czech-republic
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/use-zugferd-format-e-documents-germany
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/view-build-metadata-extension-management-page
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/work-multiline-strings-al
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/access-open-sourced-power-bi-apps
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/add-data-fields-report-layouts-using-word-add-in
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/adjust-width-copilot-help-page-scripting-panes
+
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/reopen-finished-production-orders
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/require-intrastat-classifications-documents
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/reschedule-production-orders-within-safety-lead-time
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/specify-default-sustainability-values-various-entities
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/track-rebill-quantity-changes-subscriptions
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/troubleshoot-clients-apps-add-ins-telemetry
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/use-new-continue-keyword-al-loops
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/use-new-properties-report-layout
+
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/capture-sustainability-data-general-journals
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/check-total-purchase-amounts-documents
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/define-allowed-languages-per-environment
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/extend-cardpageid-list-listpart-pages
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/extend-e-documents-features-using-new-interface
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/preview-pdf-attachments-directly-web-client
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/print-barcodes-production-orders
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/process-e-documents-two-steps
+
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/correct-errors-service-invoices
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/link-business-central-environments-power-platform-environments
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave2/smb/dynamics365-business-central/e-file-irs-1099-forms-without-integration
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave2/smb/dynamics365-business-central/get-list-manageable-environments-entra-apps
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave2/smb/dynamics365-business-central/use-e-documents-framework-spanish-version
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/add-support-multisubnetfailover
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/analyze-subscription-billing-data-power-bi-reports
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/automate-embedded-attachments-peppol
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/avoid-document-number-errors-when-post-project-journals
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/block-items-or-variants-production-output
+
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/customize-field-editability-ui
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/include-or-exclude-tables-cloud-migration
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/make-intercompany-transactions-across-business-central-environments
+
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/calculate-taxes-plastic-sugar
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/connect-ai-agents-admin-center-through-mcp-server
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/migrate-cloud-sql-database
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/set-default-language-documents-company-level
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/set-up-service-participants-company-information
+
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/create-multiple-fixed-asset-cards
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/understand-how-each-copilot-agent-capability-billed
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/use-drill-back-dynamic-dimension-names-power-bi-apps
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/assign-custom-collections-items-exported-shopify
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/calculate-excise-taxes
+
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/add-fields-related-tables-analysis-mode
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/embed-power-bi-content-web-client-new-page-type
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/use-b2b-router-as-service-provider-e-documents
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/use-continia-as-service-provider-e-documents
+
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave1/smb/dynamics365-business-central/mock-outbound-httpclient-web-service-calls-during-testing
+
+## V222 — HTTP test availability
+
+- Updated Mock outbound HttpClient web service calls during testing, marking cloud No, clarifying on-premises scope and linking Microsoft developer guidance. Workbook and JSON match on 1,169 records.
+
 ## 2026-12-13 — Manual source review
 
 - 26 canonical content reviews completed toward the target of 2,500. Pending: 10,849 content reviews, 0 first readings and 0 access retries.
