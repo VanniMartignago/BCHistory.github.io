@@ -64892,10 +64892,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/work-with-business-central-data-in-copilot",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "scanDate": "2026-12-13",
+    "lastAttemptDate": "2026-12-13",
+    "status": "processed",
+    "scope": "Reviewed production-ready preview and read-only access details against the existing BC 29.0 Copilot chat entry. Linked as official documentation in V221.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/chat-with-copilot",
     "httpStatus": 200
   },

@@ -1,5 +1,10 @@
 # Business Central research checkpoint
 
+## V221 — Microsoft Copilot chat
+
+- Updated the BC 29.0 Copilot chat record with official documentation, public preview status, and read-only data access details. No general availability date is confirmed.
+- [Workbook](Business_Central_Updates_V221.xlsx) and JSON match on 1,169 records. One canonical review completed. Pending: 10,875 content reviews, zero first readings and zero access retries.
+
 ## 2026-12-12 — Scheduled source review
 
 - Completed three canonical content reviews. The three redirect aliases were excluded. No catalog changes.
@@ -7,7 +12,7 @@
 
 ## V220 — Microsoft release evidence
 
-- Added one record with feature-specific Microsoft release notes. [Workbook](Business_Central_Updates_V220.xlsx) and JSON match across 1,169 records.
+- Added one record with feature-specific Microsoft release notes. [Workbook](archive/Business_Central_Updates_V220.xlsx) and JSON match across 1,169 records.
 - Completed four additional canonical reviews. This brings the manual batch to 14 of 2,000 since V215.
 - Pending: 0 first readings and 10,879 evidence reviews, plus 0 access retries. Four redirects were excluded from the count. The three localization reviews found coverage in the existing BC 22.3 regional expansion record.
 
