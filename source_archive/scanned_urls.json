@@ -19214,10 +19214,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-permission-changes-trace",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Retrieved page and extracted relevant links. Feature-level evidence review remains open. Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Reviewed permission-set administration telemetry and the online-only scope of AL events; compared with existing BC 17.2 entry.",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/07d77adc58e44bd0cc1c7470778d92d804ef70873163459dffdca0cc99cd9047.json"
   },
@@ -20604,10 +20604,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/denmark/how-to-digital-vouchers-dk",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Existing catalog reference; URL-level scan evidence unavailable Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed Danish digital voucher enforcement setup and posting controls; compared with existing BC 23.2 entry.",
     "httpStatus": 200,
     "accessFailures": 1
   },
@@ -20656,10 +20656,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/germany/how-to-set-up-and-export-sales-vat-advance-notifications",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Existing catalog reference; URL-level scan evidence unavailable Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed German ELSTER VAT advance notification setup and export; compared with existing ELSTER localization entry.",
     "httpStatus": 200,
     "accessFailures": 1
   },
@@ -20672,10 +20672,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/mexico/packing-slips-transfer-orders",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Existing catalog reference; URL-level scan evidence unavailable Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed Mexico Carta de Porte workflow including current 3.1 format; compared with existing BC 19.2 entry and later-format context.",
     "httpStatus": 200,
     "accessFailures": 1
   },
@@ -20803,10 +20803,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/payables-how-post-payments-refunds",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Existing catalog reference; URL-level scan evidence unavailable Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed payment journal Batch Total (LCY), including filter behavior and signed amounts; compared with existing BC 29.1 entry.",
     "httpStatus": 200,
     "accessFailures": 1
   },
@@ -20861,10 +20861,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-merge-duplicate-records",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Existing catalog reference; URL-level scan evidence unavailable Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed customer, vendor and contact record merge and conflict resolution guidance; compared with existing BC 14.0 entry.",
     "httpStatus": 200,
     "accessFailures": 1
   },
@@ -20888,10 +20888,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-suggest-sales-lines-with-copilot",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Existing catalog reference; URL-level scan evidence unavailable Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed sales line Copilot suggestions, matching and user review guidance; compared with existing BC 24.0 entry.",
     "httpStatus": 200,
     "accessFailures": 1
   },
@@ -68591,10 +68591,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/database/database-selectlatestversion-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed Microsoft AL reference Database.SelectLatestVersion() Method. It documents availability from runtime 1.0, predating BC 13, with no later feature change indicated. Compared with catalog feature titles and sources.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/performance-counters",
     "httpStatus": 200,
     "accessFailures": 1
@@ -68919,10 +68919,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/fieldref/fieldref-calcfield-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content reviewed against catalog: FieldRef.CalcField calculates a FlowField; runtime 1.0, no BC 13+ change identified.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-al-database-methods-and-performance-on-server",
     "httpStatus": 200,
     "accessFailures": 1
@@ -68939,10 +68939,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-calcsums-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed Microsoft AL reference Record.CalcSums(Any [, Any,...]) Method. It documents availability from runtime 1.0, predating BC 13, with no later feature change indicated. Compared with catalog feature titles and sources.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-al-database-methods-and-performance-on-server",
     "httpStatus": 200,
     "accessFailures": 1
@@ -68959,10 +68959,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-delete-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed Microsoft AL reference Record.Delete([Boolean]) Method. It documents availability from runtime 1.0, predating BC 13, with no later feature change indicated. Compared with catalog feature titles and sources.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-al-database-methods-and-performance-on-server",
     "httpStatus": 200,
     "accessFailures": 1
@@ -68989,20 +68989,20 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-findfirst-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content reviewed against catalog: Record.FindFirst retrieves first filtered record; runtime 1.0, no BC 13+ change identified.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-al-database-methods-and-performance-on-server",
     "httpStatus": 200,
     "accessFailures": 1
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-findlast-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content reviewed against catalog: Record.FindLast retrieves last filtered record; runtime 1.0, no BC 13+ change identified.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-al-database-methods-and-performance-on-server",
     "httpStatus": 200,
     "accessFailures": 1
@@ -69020,10 +69020,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-get-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content reviewed against catalog: Record.Get retrieves a record by primary key; runtime 1.0, no BC 13+ change identified.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-al-database-methods-and-performance-on-server",
     "httpStatus": 200,
     "accessFailures": 1
@@ -69050,40 +69050,40 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-modify-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed Microsoft AL reference Record.Modify([Boolean]) Method. It documents availability from runtime 1.0, predating BC 13, with no later feature change indicated. Compared with catalog feature titles and sources.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-al-database-methods-and-performance-on-server",
     "httpStatus": 200,
     "accessFailures": 1
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-modifyall-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content reviewed against catalog: ModifyAll updates a field for filtered records and controls OnModify trigger; runtime 1.0, no BC 13+ change identified.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-al-database-methods-and-performance-on-server",
     "httpStatus": 200,
     "accessFailures": 1
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-next-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed Microsoft AL reference Record.Next([Integer]) Method. It documents availability from runtime 1.0, predating BC 13, with no later feature change indicated. Compared with catalog feature titles and sources.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-al-database-methods-and-performance-on-server",
     "httpStatus": 200,
     "accessFailures": 1
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-setautocalcfields-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed Microsoft AL reference Record.SetAutoCalcFields([Any,...]) Method. It documents availability from runtime 1.0, predating BC 13, with no later feature change indicated. Compared with catalog feature titles and sources.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-al-database-methods-and-performance-on-server",
     "httpStatus": 200,
     "accessFailures": 1
@@ -69110,10 +69110,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-markedonly-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed Microsoft AL reference Record.MarkedOnly([Boolean]) Method. It documents availability from runtime 1.0, predating BC 13, with no later feature change indicated. Compared with catalog feature titles and sources.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-data-access",
     "httpStatus": 200,
     "accessFailures": 1
@@ -69349,10 +69349,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-importstreamwithurlaccess-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed Microsoft AL reference System.ImportStreamWithUrlAccess(InStream, Text [, Integer]) Method. It documents availability from runtime 1.0, predating BC 13, with no later feature change indicated. Compared with catalog feature titles and sources.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/setup-app-key-vault-onprem",
     "httpStatus": 200,
     "accessFailures": 1
@@ -70251,10 +70251,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/session/session-stopsession-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content reviewed against catalog: StopSession terminates another service-instance session; runtime 1.0, no BC 13+ change identified.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-stop-session-trace",
     "httpStatus": 200,
     "accessFailures": 1
@@ -70331,20 +70331,20 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/httpclient/httpclient-timeout-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content reviewed against catalog: HttpClient.Timeout configures timeout within server limits; runtime 1.0, no dated BC 13+ change identified.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-webservices-outgoing-trace",
     "httpStatus": 200,
     "accessFailures": 1
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/httpresponsemessage/httpresponsemessage-httpstatuscode-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content reviewed against catalog: HttpStatusCode returns an HTTP response code; runtime 1.0, no BC 13+ change identified.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-webservices-outgoing-trace",
     "httpStatus": 200,
     "accessFailures": 1
@@ -78673,10 +78673,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-clearlasterror-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed Microsoft AL reference System.ClearLastError() Method. It documents availability from runtime 1.0, predating BC 13, with no later feature change indicated. Compared with catalog feature titles and sources.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-al-error-handling",
     "httpStatus": 200,
     "accessFailures": 1
@@ -78693,20 +78693,20 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-getlasterrorcallstack-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content reviewed against catalog: GetLastErrorCallStack retrieves the previous error call stack; runtime 1.0, no BC 13+ change identified.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-al-error-handling",
     "httpStatus": 200,
     "accessFailures": 1
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-getlasterrorcode-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed Microsoft AL reference System.GetLastErrorCode() Method. It documents availability from runtime 1.0, predating BC 13, with no later feature change indicated. Compared with catalog feature titles and sources.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-al-error-handling",
     "httpStatus": 200,
     "accessFailures": 1
@@ -78723,10 +78723,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-getlasterrortext--method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content reviewed against catalog: GetLastErrorText retrieves translated prior error text; runtime 1.0, no BC 13+ change identified.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-al-error-handling",
     "httpStatus": 200,
     "accessFailures": 1
@@ -79544,10 +79544,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/dialog/dialog-update-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content reviewed against catalog: Dialog.Update modifies progress dialog fields; documented at runtime 1.0, no BC 13+ change identified.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/ai-build-experience",
     "httpStatus": 200,
     "accessFailures": 1
@@ -93157,20 +93157,20 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/moduleinfo/moduleinfo-appversion-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed Microsoft AL reference ModuleInfo.AppVersion() Method. It documents availability from runtime 1.0, predating BC 13, with no later feature change indicated. Compared with catalog feature titles and sources.",
     "linkedFrom": "https://thatnavguy.com/blog/2023/d365-business-central-appversion-and-dataversion",
     "httpStatus": 200,
     "accessFailures": 1
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/moduleinfo/moduleinfo-dataversion-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed Microsoft AL reference ModuleInfo.DataVersion() Method. It documents availability from runtime 1.0, predating BC 13, with no later feature change indicated. Compared with catalog feature titles and sources.",
     "linkedFrom": "https://thatnavguy.com/blog/2023/d365-business-central-appversion-and-dataversion",
     "httpStatus": 200,
     "accessFailures": 1
@@ -93287,20 +93287,20 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/text/text-padleft-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed Microsoft AL reference Text.PadLeft(Integer [, Char]) Method. It documents availability from runtime 1.0, predating BC 13, with no later feature change indicated. Compared with catalog feature titles and sources.",
     "linkedFrom": "https://thatnavguy.com/blog/2023/d365-business-central-stringconversionmanagement-codeunit",
     "httpStatus": 200,
     "accessFailures": 1
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/text/text-padright-method",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Reviewed Microsoft AL reference Text.PadRight(Integer [, Char]) Method. It documents availability from runtime 1.0, predating BC 13, with no later feature change indicated. Compared with catalog feature titles and sources.",
     "linkedFrom": "https://thatnavguy.com/blog/2023/d365-business-central-stringconversionmanagement-codeunit",
     "httpStatus": 200,
     "accessFailures": 1
@@ -215372,10 +215372,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/armanino-takes-precisionpoints-north-american-staff-distribution-new-partnership",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=190 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=190 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content reviewed: BI distribution partnership, no BC feature.",
     "httpStatus": 200
   },
   {
@@ -215917,10 +215917,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/microsoft-partners-no-more-sails-dynamics-branding",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=182 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=182 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content reviewed: 2015 Dynamics branding update, no BC feature.",
     "httpStatus": 200
   },
   {
@@ -216229,10 +216229,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/financial-reporting-update-microsoft-dynamics-erp-and-crm-find-new-home-productivity-and",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=177 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=177 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content reviewed: Microsoft financial reporting structure before BC, no BC feature.",
     "httpStatus": 200
   },
   {
@@ -216855,10 +216855,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/microsoft-sees-commercial-cloud-strength-challenging-q2-2016-results",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=169 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=169 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content reviewed: 2016 Microsoft financial results, no BC feature.",
     "httpStatus": 200
   },
   {
@@ -216993,10 +216993,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/hitachi-solutions-america-hires-sales-marketing-ops-leader-microsoft",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=170 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=170 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content reviewed: 2015 executive hiring announcement, no BC feature.",
     "httpStatus": 200
   },
   {
@@ -217337,10 +217337,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/jet-reports-targit-partner-benelux-largest-microsoft-dynamics-bi-practice-region",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=162 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=162 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content reviewed: Business intelligence partnership announcement, no BC feature.",
     "httpStatus": 200
   },
   {
@@ -256311,11 +256311,11 @@
   },
   {
     "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2022/09/cumulative-update-40-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
-    "scanDate": null,
-    "status": "retry",
+    "scanDate": "2026-12-13",
+    "status": "processed",
     "lastAttemptDate": "2026-11-27",
     "httpStatus": 200,
-    "scope": "Screened regulatory sections of Spring 2019 CU 40 (application 14.41). Additional feature evidence and remaining release-note scope are pending. Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending."
+    "scope": "Reviewed Microsoft update and compared eligible changes to catalog. BC 14.41 cumulative update lists platform, application and localization issue fixes, with no independent feature addition identified."
   },
   {
     "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2022/10/cumulative-update-41-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
@@ -256375,11 +256375,11 @@
   },
   {
     "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2023/06/cumulative-update-49-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
-    "scanDate": null,
-    "status": "retry",
+    "scanDate": "2026-12-13",
+    "status": "processed",
     "lastAttemptDate": "2026-11-27",
     "httpStatus": 200,
-    "scope": "Screened regulatory sections of Spring 2019 CU 49 (application 14.50). Additional feature evidence and remaining release-note scope are pending. Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending."
+    "scope": "Reviewed Microsoft update and compared eligible changes to catalog. BC 14.50 cumulative update lists application and localization issue fixes, with no independent feature addition identified."
   },
   {
     "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2023/07/cumulative-update-50-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
@@ -256771,10 +256771,10 @@
   },
   {
     "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/03/update-21-18-for-microsoft-dynamics-365-business-central-on-premises-2022-release-wave-2-application",
-    "scanDate": null,
+    "scanDate": "2026-12-13",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "BC 21.18 cross-branch release-note check returned HTTP 200. Compared selected update titles and issue IDs with the Spring 2019 branch; broader review pending. Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "status": "processed",
+    "scope": "Reviewed Microsoft update and compared eligible changes to catalog. BC 21.18 update lists four Czech issue fixes and no independent feature addition or improvement.",
     "httpStatus": 200
   },
   {

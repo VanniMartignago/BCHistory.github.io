@@ -2,10 +2,11 @@
 
 ## 2026-12-13 — Requested batch of 500
 
-- Baseline b6f87c3994265d4644e73b00b11086c8ecaf76ac. Completed 252 of 500. Continue from source_archive/pending_urls.py review. Evidence and URLs in .work/reviews-500-dec13.txt.
+- Baseline b6f87c3994265d4644e73b00b11086c8ecaf76ac. Completed 293 of 500. Continue from source_archive/pending_urls.py review. Evidence and URLs in .work/reviews-500-dec13.txt.
 
 - Outstanding candidate: BC 14.46 cumulative update 45 adds Registration No. to customers and vendors, while a related contacts feature exists in BC 22.1. Compare lifecycle and determine whether a separate entry is required. BC 14.48 cumulative update 47 has the related contacts change. Both source pages remain queued.
 - Outstanding candidate: Microsoft 1099 historical changes include 2018, 2020 and 2022 updates whose eligible functionality and release versions need catalog comparison. Two existing 25.2 IRS 1099 e-filing records have similar titles and need review before any consolidation.
+- Outstanding candidate: Shopify Connector guide describes expiring offline tokens and refresh token rotation. Check official release version and catalog coverage; keep source pending.
 - Completed URLs for resumption:
   - https://www.kauffmann.nl/2012/04/04/binary-data-with-nav-web-service/
   - https://www.kauffmann.nl/2014/09/24/nav-2015-automatic-deployment-of-net-assemblies/
@@ -210,6 +211,58 @@
 ## V225 — Manufacturing and developer guidance
 
 - Updated manufacturing costing, Test Explorer environment restrictions and item variant attribute synchronization. Workbook and JSON match on 1,169 records.
+
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/mexico/packing-slips-transfer-orders
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/payables-how-post-payments-refunds
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-merge-duplicate-records
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/sales-suggest-sales-lines-with-copilot
+
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/denmark/how-to-digital-vouchers-dk
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/germany/how-to-set-up-and-export-sales-vat-advance-notifications
+
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-permission-changes-trace
+
+  - https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2022/09/cumulative-update-40-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu
+  - https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2023/06/cumulative-update-49-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu
+  - https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/03/update-21-18-for-microsoft-dynamics-365-business-central-on-premises-2022-release-wave-2-application
+
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/database/database-selectlatestversion-method
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-calcsums-method
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-delete-method
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-modify-method
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-next-method
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-setautocalcfields-method
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-markedonly-method
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-importstreamwithurlaccess-method
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-clearlasterror-method
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-getlasterrorcode-method
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/moduleinfo/moduleinfo-appversion-method
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/moduleinfo/moduleinfo-dataversion-method
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/text/text-padleft-method
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/text/text-padright-method
+
+### Reviewed AL method references (11)
+
+- https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/fieldref/fieldref-calcfield-method
+- https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-findfirst-method
+- https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-findlast-method
+- https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-get-method
+- https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-modifyall-method
+- https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/session/session-stopsession-method
+- https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/httpclient/httpclient-timeout-method
+- https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/httpresponsemessage/httpresponsemessage-httpstatuscode-method
+- https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-getlasterrorcallstack-method
+- https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-getlasterrortext--method
+- https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/dialog/dialog-update-method
+
+### Reviewed historical business articles (6)
+
+- https://msdynamicsworld.com/story/armanino-takes-precisionpoints-north-american-staff-distribution-new-partnership
+- https://msdynamicsworld.com/story/microsoft-partners-no-more-sails-dynamics-branding
+- https://msdynamicsworld.com/story/financial-reporting-update-microsoft-dynamics-erp-and-crm-find-new-home-productivity-and
+- https://msdynamicsworld.com/story/microsoft-sees-commercial-cloud-strength-challenging-q2-2016-results
+- https://msdynamicsworld.com/story/hitachi-solutions-america-hires-sales-marketing-ops-leader-microsoft
+- https://msdynamicsworld.com/story/jet-reports-targit-partner-benelux-largest-microsoft-dynamics-bi-practice-region
 
 ## V223 — Feature detail corrections
 
