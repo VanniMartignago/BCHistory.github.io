@@ -51,3 +51,16 @@ $register | Where-Object { $_.url -ceq $canonicalUrl } | ConvertTo-Json
 
 The initial JSON preserves the processed URLs from the previous list and imports dates and access outcomes from the V100 [historical register](historical_register.jsonl). Use the JSON for routine lookups and consult the historical register only on explicit user request.
 Historical evidence references to `Checkpoint_aggiornamento_2026-11-19.md` can be resolved against the [archived checkpoint in Git history](https://github.com/VanniMartignago/BCHistory.github.io/blob/c92f9c069301e370456f526e3a61b15f6b3295e7/Checkpoint_aggiornamento_2026-11-19.md).
+
+## Complete a requested number of reviews
+
+1. Before the first review, record the requested count and the output of `git rev-parse HEAD` in [Checkpoint.md](../Checkpoint.md). Start from a saved register. Use a unique file such as `.work/reviews-<batch>.txt` for the request. Start it empty once. Keep the same target, baseline and file when continuing. Keep unrelated work and scheduled runs separate.
+2. Pull the next eligible group from the queues above. Read each page, compare its evidence with the catalog, and save the final finding in `scope` with `status=processed` and `scanDate`. Only then append its canonical URL to the file, one per line. Include verified no-change outcomes. Never populate the file from the fetch list or from queue shrinkage. Leave unresolved reviews pending. A redirect can lead to a separately reviewed destination, but the alias earns no credit.
+3. After saving each group and before reporting completion, run the read-only check from the repository root, setting `START_COMMIT` and `REVIEW_FILE` to the saved hash and file path and using the requested target.
+
+   ```sh
+   python source_archive/check_batch.py --target 2500 --baseline "$START_COMMIT" --reviews "$REVIEW_FILE"
+   ```
+
+   The check counts distinct listed URLs newly processed since the baseline with a date and a changed review scope. It cannot judge the evidence itself. Handle exit 1 inside the review loop. It means **continue immediately** with the remaining count. Exit 0 means the target was reached. Exit 2 means correct the inputs and rerun. Check uncredited entries against the register. Never lower the target to match a partial result.
+4. Save cumulative progress and the next pending URL in the checkpoint. Preserve the list of credited URLs in the session changelog for recovery on another machine. Resume from that list if the local file is missing. Report queue totals separately using `pending_urls.py --counts`. If a group runs out, take the next group. If all queues run out, check approved sources for new material. Follow the [stopping rule](../AGENTS.md#source-usage-and-stopping-rule) if further work is impossible.

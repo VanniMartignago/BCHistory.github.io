@@ -45,7 +45,11 @@ The regular maintenance cadence is every Saturday. Review previously approved so
 
 ### Source usage and stopping rule
 
-Continue requested feature research while reachable work remains. After each batch, save findings and proceed to the next pending URLs. When a page is inaccessible, record the gap, look for an approved alternative, and continue with other sources. Pause if the user asks, or when less than 25% of the session's starting token budget remains, if the runtime exposes enough information to measure it. If token budget or usage is unavailable, do not estimate a token cutoff.
+For a manual or scheduled request to examine N URLs, treat N as the cumulative completion target for that request. Follow the [batch procedure](source_archive/README.md#complete-a-requested-number-of-reviews). Record the target, starting commit, completed count, remaining count and next pending URL in Checkpoint.md. Resume the same count on continuation, even across versions or dates. Start a fresh count only for a new batch.
+
+1. Count a distinct canonical URL once, after reading its content, comparing any eligible features with the catalog and recording a final outcome in the register. A verified no-change outcome counts. Exclude fetches alone, partial reviews, redirect aliases, duplicates and failed attempts. Queue unresolved candidates separately and keep working on other URLs.
+2. Process groups up to the remaining target. At each checkpoint and before a final response, run the batch check. While the count is below N, immediately take the next eligible group in the same execution. A checkpoint, commit, push, progress message, empty group or lack of new features never ends the batch. Do not wait for another prompt. Exhaust the queues before discovering more material from approved sources.
+3. Continue while reachable work remains. For an inaccessible page, record the gap, seek an approved alternative and continue elsewhere. Pause early only at the user's request, when a measurable token budget falls below 25% of its starting value, or when a concrete blocker prevents all further eligible work. Never estimate an unavailable counter. Record and report the incomplete count, shortfall, reason and resumption point. For open-ended research, continue under the same pause rules. Follow any explicit scheduling, commit and pull request constraints for the run.
 
 ## Feature data and naming conventions
 
