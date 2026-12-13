@@ -1,5 +1,10 @@
 # Business Central research checkpoint
 
+## 2026-12-13 — Manual source review
+
+- 26 canonical content reviews completed toward the target of 2,500. Pending: 10,849 content reviews, 0 first readings and 0 access retries.
+- Reviewed partner localization rollout notes against the BC 22 regional expansion entry. No catalog changes.
+
 ## V221 — Microsoft Copilot chat
 
 - Updated the BC 29.0 Copilot chat record with official documentation, public preview status, and read-only data access details. No general availability date is confirmed.
