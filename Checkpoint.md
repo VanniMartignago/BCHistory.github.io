@@ -2,7 +2,7 @@
 
 ## 2026-12-14 — Scheduled batch of 2,500
 
-- Baseline `8ae3e5f483231ff38f64c48dffea8e57b1544690`; completed 33/2,500; remaining 2,467. Review list: `.work/reviews-2500-2026-12-14.txt`. Next: pending review queue.
+- Baseline `8ae3e5f483231ff38f64c48dffea8e57b1544690`; completed 34/2,500; remaining 2,466. Review list: `.work/reviews-2500-2026-12-14.txt`. Next: pending review queue.
 - Completed URLs:
   - https://msdynamicsworld.com/story/metafile-launches-microsoft-dynamics-partner-program
   - https://msdynamicsworld.com/story/2012-salary-survey-microsoft-dynamics-professionals-looks-pay-demographics-sentiment
@@ -38,7 +38,10 @@
   - https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/business-central-teams
   - https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/delete-extension-data
   - https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/data-clean-up-tasks-page
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/improve-approval-processes-via-power-automate
 
+- Unresolved: BC 24 Power Automate approvals description mentions single-record lookup, which is not in its linked release note; check whether this is a distinct capability.
+- Unresolved: BC 16.19 BCLicense format support may overlap with the existing BC 22 FLF retirement record; BC 14.33 includes ELSTER, Italian e-invoicing, Digipoort and CFDI changes needing comparison. Both support pages remain queued.
 - Unresolved: BC 17.0 and 17.4 Teams app records may overlap; the historical preview and GA records were retained pending a decision about consolidation.
 - Unresolved: BC 19 demand forecasts by variant versus existing BC 20 redesigned forecast entry; decide if separate features or release-specific enhancement before changing. URL remains queued: https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/item-variant-code-demand-forecasts
 

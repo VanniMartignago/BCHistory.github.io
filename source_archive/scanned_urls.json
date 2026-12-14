@@ -258630,12 +258630,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/improve-approval-processes-via-power-automate",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://learn.microsoft.com/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/improve-approval-processes-via-power-automate",
-    "scope": "Canonical Microsoft Learn destination for Improve approval processes via Power Automate. Saved article body awaits content review."
+    "scope": "Canonical Microsoft Learn destination for Improve approval processes via Power Automate. Saved article body awaits content review. Compared with existing BC 24 Power Automate approval record: Approval User Setup and added templates are already covered. Separate description claim on finding a single record needs independent verification."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/business-applications-release-notes/April19/dynamics365-business-central/application-enhancements",
