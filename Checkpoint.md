@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-14 — Manual 522-URL batch
+
+Target 522 completed reviews, starting queue 10,522, final queue 10,000. Baseline `ef7f9199d43c133f673fd067b3dbad5bd7c8469b`; ledger `.work/reviews-522-dec14.txt`. Separate from scheduled and December 13 work.
+
 ## 2026-12-14 — Cloud availability audit V229
 
 - Applied the BC 15+ cloud convention to the 89 previously empty values: 84 default Yes and five No for on-premises Help Server, Server Administration tool, and Sync-NAVApp / Sync-NAVTenant administration. Preserved all existing Yes/No values and all pre-15 records. Yes is the user-requested default, not proof of separate source verification. Details and Microsoft references are in the V229 changelog. Future/planned records remain planned.
