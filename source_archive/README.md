@@ -4,7 +4,15 @@ Use [scanned_urls.json](scanned_urls.json) as the current register. Each entry r
 
 ## Resume a research session
 
-Start with the pending queues. Open URLs awaiting a first attempt, complete outstanding evidence reviews using saved content where possible, and give first failures their second attempt. Skip processed, dead, and excluded URLs. Once the queues are empty, revisit the approved primary and complementary source indexes as needed to discover new material. Check every discovered canonical URL against the register before opening it.
+1. Resume any pending queue first: open unvisited pages, finish evidence reviews using saved content where possible, and process eligible retries. On **every page scanned**, not just an index, [register newly discovered links](#discover-urls-and-record-them) before opening them. Process those links through the same queue; do not start a fresh index pass while eligible work remains.
+2. When the queue is drained, resume discovery from the entry points supplied in [Business Central sources](../Business_Central_Sources.md), both official Microsoft and complementary sources. These are recurring discovery sources: a prior `processed` outcome covers the links visible then, not links added later. Revisit their general indexes for new links without resetting their status or counting a repeat visit as a newly reviewed URL. A failed or retired entry point remains on the source list; record the access gap and seek an approved alternative rather than repeatedly reopening a dead URL.
+3. If an index yields new relevant URLs, enqueue them, save the next index as the discovery resumption point in the checkpoint, and return to the queue. Once drained, continue with that next index rather than restarting at the first one. After a full pass with no new work, do not loop over unchanged indexes in the same run; use the [stopping rule](../AGENTS.md#source-usage-and-stopping-rule) and revisit them on the next maintenance pass.
+
+Treat approved URLs as entry points: follow relevant category and tag indexes, archives, pagination, KBs, feature pages and cited official references, including indexes outside the main navigation. Work in release order where known. An archive is complete only after its relevant indexes, articles and linked evidence have been reviewed and remaining gaps resolved. For an inaccessible page, record the gap, seek an approved alternative and continue elsewhere.
+
+### Microsoft release notes
+
+Check Microsoft Learn `whatsnew-update-{major}-{minor}` pages in order from 15.0 through 29.1. Check minor versions 0 through 5 for majors 15 through 28, then 29.0 and 29.1. Verify each URL because some pages may be unavailable or use another naming pattern. Use approved alternative Microsoft sources where needed. For versions 13 and 14, consult approved historical documentation and update archives. Extend the search as Microsoft publishes releases.
 
 ## Discover URLs and record them
 
@@ -14,11 +22,15 @@ Record relevant new URLs from approved sources as soon as they are discovered, i
 
 ## Open URLs and verify the evidence
 
+For one registered canonical URL, run `python source_archive/review_context.py "$URL"` from the repository root. This offline, read-only helper returns register status and scope, a short excerpt and path when a local extract is available, and up to five catalog candidates across all releases. It explains matches against title, description and source links; `matched` includes candidates not displayed. Use `--query "Registration No."` to focus on one change, rerun with alternative wording, or increase `--limit`. If no extract is available, follow the normal access procedure. Register notes are not source text.
+
+A shortlist is not a verdict. Read the entire source or complete saved evidence, including every relevant section of a roundup, before crediting the URL. Compare each eligible change separately. Expand weak or empty matches against the full catalog, and consult the original if the saved text is incomplete or ambiguous. The helper neither marks pages reviewed nor decides what to catalog.
+
 Use the register to resume pending work. Compare retrieved content with the catalog and confirm the change and version before updating a feature.
 
 | Status | Action |
 | --- | --- |
-| `processed` | Reuse the completed review for its recorded scope. Skip it in ordinary scans. |
+| `processed` | Reuse the completed review; do not requeue an unchanged feature page. Revisit approved source indexes for discovery as described above. |
 | `retry` | Open a discovered URL or continue the remaining review of a page already opened. |
 | `error` | Keep it in the queue after the first failed attempt. Retry once during a later scan. |
 | `dead` | Two access attempts failed. Keep the record and skip the URL in future scans. |
@@ -55,12 +67,12 @@ Historical evidence references to `Checkpoint_aggiornamento_2026-11-19.md` can b
 ## Complete a requested number of reviews
 
 1. Before the first review, record the requested count and the output of `git rev-parse HEAD` in [Checkpoint.md](../Checkpoint.md). Start from a saved register. Use a unique file such as `.work/reviews-<batch>.txt` for the request. Start it empty once. Keep the same target, baseline and file when continuing. Keep unrelated work and scheduled runs separate.
-2. Pull the next eligible group from the queues above. Read each page, compare its evidence with the catalog, and save the final finding in `scope` with `status=processed` and `scanDate`. Only then append its canonical URL to the file, one per line. Include verified no-change outcomes. Never populate the file from the fetch list or from queue shrinkage. Leave unresolved reviews pending. A redirect can lead to a separately reviewed destination, but the alias earns no credit.
-3. After saving each group and before reporting completion, run the read-only check from the repository root, setting `START_COMMIT` and `REVIEW_FILE` to the saved hash and file path and using the requested target.
+2. Pull the next eligible group from the queues above, no larger than the remaining target. Read each page, compare its evidence with the catalog, and save the final finding in `scope` with `status=processed` and `scanDate`. Only then append its canonical URL to the file, one per line. Include verified no-change outcomes. Never populate the file from the fetch list or from queue shrinkage. Leave unresolved reviews pending. A redirect can lead to a separately reviewed destination, but the alias earns no credit.
+3. After saving each group and before reporting completion, run the read-only check from the repository root. Set `TARGET` to the original requested count (not the remaining count), `START_COMMIT` to the starting commit and `REVIEW_FILE` to the ledger path recorded in the checkpoint.
 
    ```sh
-   python source_archive/check_batch.py --target 2500 --baseline "$START_COMMIT" --reviews "$REVIEW_FILE"
+   python source_archive/check_batch.py --target "$TARGET" --baseline "$START_COMMIT" --reviews "$REVIEW_FILE"
    ```
 
    The check counts distinct listed URLs newly processed since the baseline with a date and a changed review scope. It cannot judge the evidence itself. Handle exit 1 inside the review loop. It means **continue immediately** with the remaining count. Exit 0 means the target was reached. Exit 2 means correct the inputs and rerun. Check uncredited entries against the register. Never lower the target to match a partial result.
-4. Save cumulative progress and the next pending URL in the checkpoint. Preserve the list of credited URLs in the session changelog for recovery on another machine. Resume from that list if the local file is missing. Report queue totals separately using `pending_urls.py --counts`. If a group runs out, take the next group. If all queues run out, check approved sources for new material. Follow the [stopping rule](../AGENTS.md#source-usage-and-stopping-rule) if further work is impossible.
+4. Keep the checkpoint to the active target, baseline, verified completed and remaining counts, next pending URL, unresolved evidence and ledger paths. Do not paste completed URLs or historical session reports there. Keep a plain-text copy of the credited URL list alongside the session changelog in `log_pr/`, link it from the changelog and refresh it when saving progress. Restore the local batch file from that copy if missing. Report queue totals separately using `pending_urls.py --counts`. If a group runs out, take the next group. If all queues run out, check approved sources for new material. Follow the [stopping rule](../AGENTS.md#source-usage-and-stopping-rule) if further work is impossible.
