@@ -6,4 +6,4 @@ Baseline V224. No features added. Updated three existing features from Microsoft
 - Run AL tests from Visual Studio Code — documented supported environments and testing restrictions.
 - Define item attributes for item variants — added the action that synchronizes attributes to variants.
 
-Workbook and JSON match on all 17 fields and 1,169 records. V224 was archived. The requested 500-URL batch is at 252 completed canonical reviews and 248 remaining. The checkpoint lists the reviewed URLs.
+Workbook and JSON match on all 17 fields and 1,169 records. V224 was archived. At the V225 workbook update, the requested 500-URL batch was at 252 completed canonical reviews and 248 remaining. The [batch ledger](reviews-500-dec13.txt) includes subsequent reviews; see the [current checkpoint](../Checkpoint.md) for the resumption point.
