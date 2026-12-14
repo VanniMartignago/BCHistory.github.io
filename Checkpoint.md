@@ -1,5 +1,43 @@
 # Business Central research checkpoint
 
+## 2026-12-14 — Scheduled batch of 2,500
+
+- Baseline `8ae3e5f483231ff38f64c48dffea8e57b1544690`; completed 30/2,500; remaining 2,470. Review list: `.work/reviews-2500-2026-12-14.txt`. Next: pending review queue.
+- Completed URLs:
+  - https://msdynamicsworld.com/story/metafile-launches-microsoft-dynamics-partner-program
+  - https://msdynamicsworld.com/story/2012-salary-survey-microsoft-dynamics-professionals-looks-pay-demographics-sentiment
+  - https://msdynamicsworld.com/story/microsoft-announces-dynamics-customer-excellence-awards-ahead-convergence-2013
+  - https://msdynamicsworld.com/story/kcentric-azox-merge-form-k-ecommerce
+  - https://msdynamicsworld.com/story/microsoft-beats-q2-estimates-rising-profits
+  - https://msdynamicsworld.com/story/former-mbs-exec-quentin-clark-joins-sap-new-cto
+
+  - https://msdynamicsworld.com/story/microsoft-reports-commercial-segment-growth-third-quarter-results
+  - https://msdynamicsworld.com/story/join-our-new-survey-fall-2013-microsoft-dynamics-community-trends-and-outlook
+  - https://msdynamicsworld.com/story/7-sharepoint-online-upgrades-large-customers
+  - https://msdynamicsworld.com/story/microsoft-reports-fourth-quarter-loss-continued-mbs-and-dynamics-revenue-growth
+  - https://msdynamicsworld.com/story/microsofts-third-quarter-earnings-beat-expectations-continued-dynamics-revenue-growth
+  - https://msdynamicsworld.com/story/microsoft-unlocks-dynamics-erp-knowledge-base
+  - https://msdynamicsworld.com/story/two-new-microsoft-data-center-regions-norway-will-support-azure-office-365-dynamics-365
+  - https://msdynamicsworld.com/story/global-software-acquires-globe-makers-atlas-reporting-solution
+  - https://msdynamicsworld.com/story/former-microsoft-dynamics-gm-fred-studer-jumps-netsuite-cmo
+  - https://msdynamicsworld.com/story/german-event-microsoft-dynamics-awarded-jack-morton-worldwide
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-optioncaption-property
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-entityname-property
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-entitysetname-property
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-clustered-property
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/executioncontext/executioncontext-option
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-ellipsis-property
+  - https://msdynamicsworld.com/story/sps-commerce-makes-100-million-acquisition-edi-vendor-data-masons
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-calcformula-property
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-maintainsiftindex-property
+  - https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-maintainsqlindex-property
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/bank-payment-reconciliations
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/enable-or-disable-item-reference-inventory-setup
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/extend-general-ledger-posting-aggregations-invoice-post-buffer-refactoring
+  - https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/improved-user-experience-keep-posting-setup-dimension-issues-going-wrong
+
+- Unresolved: BC 19 demand forecasts by variant versus existing BC 20 redesigned forecast entry; decide if separate features or release-specific enhancement before changing. URL remains queued: https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/item-variant-code-demand-forecasts
+
 ## 2026-12-13 — Requested batch of 500
 
 - Baseline b6f87c3994265d4644e73b00b11086c8ecaf76ac. Completed 293 of 500. Continue from source_archive/pending_urls.py review. Evidence and URLs in .work/reviews-500-dec13.txt.

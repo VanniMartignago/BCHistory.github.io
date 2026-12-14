@@ -67634,10 +67634,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-optioncaption-property",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read and compared against catalog: OptionCaption field caption property, runtime 1.0; no identified BC 13+ change.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/configure-server-instance-archived",
     "httpStatus": 200,
     "accessFailures": 1
@@ -69120,10 +69120,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-calcformula-property",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read and compared against catalog: CalcFormula defines FlowField computations; runtime 1.0, no later change identified.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-data-access",
     "httpStatus": 200,
     "accessFailures": 1
@@ -70311,20 +70311,20 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-maintainsiftindex-property",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read and compared against catalog: MaintainSiftIndex controls SQL indexed views for SumIndexFields; runtime 1.0, no later change identified.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-table-index-trace",
     "httpStatus": 200,
     "accessFailures": 1
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-maintainsqlindex-property",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read and compared against catalog: MaintainSQLIndex controls SQL index creation for keys; runtime 1.0, no later change identified.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-table-index-trace",
     "httpStatus": 200,
     "accessFailures": 1
@@ -79033,10 +79033,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-entityname-property",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read and compared against catalog: API entity singular name property, runtime 1.0; no dated BC 13+ change identified.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-api-pagetype",
     "httpStatus": 200,
     "accessFailures": 1
@@ -79053,10 +79053,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-entitysetname-property",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read and compared against catalog: API entity plural name property, runtime 1.0; no dated BC 13+ change identified.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-api-pagetype",
     "httpStatus": 200,
     "accessFailures": 1
@@ -79574,10 +79574,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-clustered-property",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read and compared against catalog: Clustered index property, runtime 1.0; no identified BC 13+ change.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/analyzers/appsourcecop-as0009",
     "httpStatus": 200,
     "accessFailures": 1
@@ -93147,10 +93147,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/executioncontext/executioncontext-option",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read and compared against catalog: ExecutionContext option values, runtime 1.0; no identified BC 13+ change.",
     "linkedFrom": "https://thatnavguy.com/blog/2023/d365-business-central-appversion-and-dataversion",
     "httpStatus": 200,
     "accessFailures": 1
@@ -94143,10 +94143,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-ellipsis-property",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read and compared against catalog: Ellipsis property for page custom actions, runtime 1.0; no identified BC 13+ change.",
     "linkedFrom": "https://thatnavguy.com/blog/2023/d365-business-central-5-random-trivia-about-business-central",
     "httpStatus": 200,
     "accessFailures": 1
@@ -184918,10 +184918,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/sps-commerce-makes-100-million-acquisition-edi-vendor-data-masons",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=83 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=83 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content read and compared against catalog: Third-party EDI vendor acquisition; no Microsoft BC capability described.",
     "httpStatus": 200
   },
   {
@@ -188246,10 +188246,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/two-new-microsoft-data-center-regions-norway-will-support-azure-office-365-dynamics-365",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=119 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=119 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content read and compared against catalog: Norwegian Azure data center announcement; no specific BC feature.",
     "httpStatus": 200
   },
   {
@@ -190607,10 +190607,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/global-software-acquires-globe-makers-atlas-reporting-solution",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=148 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=148 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content read and compared against catalog: Acquisition of third-party BI vendor; no BC feature.",
     "httpStatus": 200
   },
   {
@@ -194841,10 +194841,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/former-microsoft-dynamics-gm-fred-studer-jumps-netsuite-cmo",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=192 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=192 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content read and compared against catalog: Executive appointment at NetSuite; no BC feature.",
     "httpStatus": 200
   },
   {
@@ -196033,10 +196033,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/german-event-microsoft-dynamics-awarded-jack-morton-worldwide",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=204 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=204 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content read and compared against catalog: Event marketing agency contract; no BC feature.",
     "httpStatus": 200
   },
   {
@@ -196716,10 +196716,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/microsoft-reports-commercial-segment-growth-third-quarter-results",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=207 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=207 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content read and compared against catalog: 2014 financial results, no BC feature.",
     "httpStatus": 200
   },
   {
@@ -197380,10 +197380,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/join-our-new-survey-fall-2013-microsoft-dynamics-community-trends-and-outlook",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=216 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=216 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content read and compared against catalog: 2013 community survey, no BC feature.",
     "httpStatus": 200
   },
   {
@@ -197876,10 +197876,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/7-sharepoint-online-upgrades-large-customers",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=219 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=219 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content read and compared against catalog: SharePoint Online upgrades, not BC functionality.",
     "httpStatus": 200
   },
   {
@@ -200886,10 +200886,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/microsoft-reports-fourth-quarter-loss-continued-mbs-and-dynamics-revenue-growth",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=247 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=247 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content read and compared against catalog: 2012 earnings, no BC feature.",
     "httpStatus": 200
   },
   {
@@ -201038,10 +201038,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/microsofts-third-quarter-earnings-beat-expectations-continued-dynamics-revenue-growth",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=252 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=252 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content read and compared against catalog: 2012 earnings, no BC feature.",
     "httpStatus": 200
   },
   {
@@ -202550,10 +202550,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/microsoft-unlocks-dynamics-erp-knowledge-base",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=263 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=263 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content read and compared against catalog: Public Dynamics ERP knowledge-base access; no BC 13+ feature described.",
     "httpStatus": 200
   },
   {
@@ -203860,10 +203860,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/metafile-launches-microsoft-dynamics-partner-program",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=276 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=276 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content read and compared against catalog: 2010 third-party partner program; no Business Central feature.",
     "httpStatus": 200
   },
   {
@@ -207872,10 +207872,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/2012-salary-survey-microsoft-dynamics-professionals-looks-pay-demographics-sentiment",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=257 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=257 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content read and compared against catalog: 2012 employment survey; no Business Central feature.",
     "httpStatus": 200
   },
   {
@@ -210263,10 +210263,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/microsoft-announces-dynamics-customer-excellence-awards-ahead-convergence-2013",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=234 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=234 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content read and compared against catalog: 2013 Dynamics customer awards; no Business Central feature.",
     "httpStatus": 200
   },
   {
@@ -211763,10 +211763,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/kcentric-azox-merge-form-k-ecommerce",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=217 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=217 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content read and compared against catalog: Third-party e-commerce company merger; no Microsoft Business Central feature.",
     "httpStatus": 200
   },
   {
@@ -212130,10 +212130,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/microsoft-beats-q2-estimates-rising-profits",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=213 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=213 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content read and compared against catalog: 2014 Microsoft earnings; no Business Central feature.",
     "httpStatus": 200
   },
   {
@@ -215080,10 +215080,10 @@
   },
   {
     "url": "https://msdynamicsworld.com/story/former-mbs-exec-quentin-clark-joins-sap-new-cto",
-    "scanDate": null,
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=194 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=194 Content extracted and screened on 2026-11-27 in the second 5,000-link batch; full feature comparison remains pending. Content read and compared against catalog: 2014 SAP executive appointment; no Business Central feature.",
     "httpStatus": 200
   },
   {
@@ -257784,12 +257784,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/bank-payment-reconciliations",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/bank-payment-reconciliations",
-    "scope": "Canonical Microsoft Learn destination for Bank and payment reconciliations. Saved article body awaits content review."
+    "scope": "Canonical Microsoft Learn destination for Bank and payment reconciliations. Saved article body awaits content review. Content read and compared against catalog: Reviewed against BC 19 bank reconciliation record; updated many-to-one matching, overwrite options, reports and dates in V226."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/chart-accounts-overview-page--aligning-columns-chart-accounts-page",
@@ -257829,21 +257829,21 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/enable-or-disable-item-reference-inventory-setup",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/enable-or-disable-item-reference-inventory-setup",
-    "scope": "Canonical Microsoft Learn destination for Enable or disable Item References from Inventory Setup. Saved article body awaits content review."
+    "scope": "Canonical Microsoft Learn destination for Enable or disable Item References from Inventory Setup. Saved article body awaits content review. Content read and compared against catalog: Reviewed against catalog; added BC 19 Item References setup toggle and conversion in V226."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/extend-general-ledger-posting-aggregations-invoice-post-buffer-refactoring",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/extend-general-ledger-posting-aggregations-invoice-post-buffer-refactoring",
-    "scope": "Canonical Microsoft Learn destination for Extend general ledger posting aggregations (Invoice Post. Buffer refactoring). Saved article body awaits content review."
+    "scope": "Canonical Microsoft Learn destination for Extend general ledger posting aggregations (Invoice Post. Buffer refactoring). Saved article body awaits content review. Content read and compared against catalog: Reviewed against 23.1 Invoice Posting interface record; October 2021 developer preview already documented, no additional change."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/force-sync-customer-specific-extensions-online-environments",
@@ -257856,12 +257856,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/improved-user-experience-keep-posting-setup-dimension-issues-going-wrong",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/improved-user-experience-keep-posting-setup-dimension-issues-going-wrong",
-    "scope": "Canonical Microsoft Learn destination for Improved user experience to keep posting setup and dimension issues from going wrong. Saved article body awaits content review."
+    "scope": "Canonical Microsoft Learn destination for Improved user experience to keep posting setup and dimension issues from going wrong. Saved article body awaits content review. Content read and compared against catalog: Reviewed against BC 19 posting setup errors record; clarified supported links and excluded journals in V226."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/item-variant-code-demand-forecasts",
