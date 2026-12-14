@@ -257640,21 +257640,21 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/business-central-teams",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/business-central-teams",
-    "scope": "Canonical Microsoft Learn destination for Business Central in Microsoft Teams. Saved article body awaits content review."
+    "scope": "Canonical Microsoft Learn destination for Business Central in Microsoft Teams. Saved article body awaits content review. Content read and compared against catalog: Compared with BC 17.0 and 17.4 Teams app records; Microsoft explicitly limits the app to BC online. Corrected on-premises fields and primary references in V227. Possible duplicate remains for user review."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/delete-extension-data",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/delete-extension-data",
-    "scope": "Canonical Microsoft Learn destination for Delete extension data. Saved article body awaits content review."
+    "scope": "Canonical Microsoft Learn destination for Delete extension data. Saved article body awaits content review. Content read and compared against catalog: Compared with the existing 16.5 Delete extension data record; capability already documented."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/bin-codes-jobs-",
@@ -257667,12 +257667,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/data-clean-up-tasks-page",
-    "status": "retry",
-    "scanDate": null,
+    "status": "processed",
+    "scanDate": "2026-12-14",
     "lastAttemptDate": "2026-12-03",
     "httpStatus": 200,
     "linkedFrom": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/data-clean-up-tasks-page",
-    "scope": "Canonical Microsoft Learn destination for Data cleanup tasks page. Saved article body awaits content review."
+    "scope": "Canonical Microsoft Learn destination for Data cleanup tasks page. Saved article body awaits content review. Content read and compared against catalog: Compared with existing 18.3 Data administration and cleanup tasks page; already documented."
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/dimension-issues-detection-repair-tool",
