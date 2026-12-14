@@ -22223,7 +22223,7 @@
     "releaseStatus": "General availability",
     "previewDate": "September 1, 2021",
     "gaDate": "October 1, 2021",
-    "cloud": null,
+    "cloud": "Yes",
     "onPrem": "Yes",
     "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/enable-or-disable-item-reference-inventory-setup",
     "officialDocumentation": null,

@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-14 — SaaS availability convention
+
+- From BC 15, assume cloud availability unless the feature description or official Microsoft documentation explicitly excludes it; distinguish assumptions from verified evidence. Applied to the newly added BC 19 Item References record in V228. Other existing blank cloud fields require review against their descriptions and official evidence, especially on-premises-specific features, before applying the default.
+
 ## 2026-12-14 — Scheduled batch of 2,500
 
 - Baseline `8ae3e5f483231ff38f64c48dffea8e57b1544690`; completed 34/2,500; remaining 2,466. Review list: `.work/reviews-2500-2026-12-14.txt`. Next: pending review queue.
