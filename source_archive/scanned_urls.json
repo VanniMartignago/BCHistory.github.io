@@ -67584,10 +67584,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/session/session-startsession-integer-integer-string-table-method",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. StartSession runs background AL without UI; runtime 1.0. The BC 19 restriction on upgrade/install contexts already has a catalog entry.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/configure-server-instance-archived",
     "httpStatus": 200,
     "accessFailures": 1
@@ -68601,10 +68601,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-calcfields-method",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Record.CalcFields computes FlowFields and BLOBs; runtime 1.0, no separately dated BC 13+ change identified.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/performance-counters",
     "httpStatus": 200,
     "accessFailures": 1
@@ -68979,10 +68979,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-find-method",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Record.Find follows key and filter, documented from runtime 1.0; review found no separately dated BC 13+ change.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-al-database-methods-and-performance-on-server",
     "httpStatus": 200,
     "accessFailures": 1
@@ -69460,10 +69460,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/dialog/dialog-error-string-joker-method",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Dialog.Error(Text) raises an error and stops AL, documented from runtime 1.0; ErrorInfo refers to a separate overload. No independently dated BC 13+ change found.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-error-method-trace",
     "httpStatus": 200,
     "accessFailures": 1
@@ -90245,20 +90245,20 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-testfield-joker-code-method",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Reviewed complete Microsoft AL reference Record.TestField(field, code): validates the field against the specified code, documented from runtime 1.0; no separately dated BC 13+ enhancement found.",
     "linkedFrom": "https://thatnavguy.com/blog/2023/d365-business-central-check-if-date-formula-is-blank",
     "httpStatus": 200,
     "accessFailures": 1
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-format-joker-integer-string-method",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Reviewed complete Microsoft AL reference System.Format(value, length, format): formatting behavior is documented from runtime 1.0; no separately dated BC 13+ enhancement found.",
     "linkedFrom": "https://thatnavguy.com/blog/2023/d365-business-central-check-if-date-formula-is-blank",
     "httpStatus": 200,
     "accessFailures": 1
@@ -103819,10 +103819,10 @@
   },
   {
     "url": "https://yzhums.com/41537/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/91/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/91/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full article is an AL string-indexing tutorial; no BC feature introduction or change identified.",
     "linkedFrom": "https://yzhums.com/41722/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/2878c2fdd5ab046fe4ae3bc3c8197c9085b2b30603f229c570d3fc240a4ef81b.json"
@@ -103849,20 +103849,20 @@
   },
   {
     "url": "https://yzhums.com/47128/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/79/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/79/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full article announces a partner hackathon; no BC product capability introduced or changed.",
     "linkedFrom": "https://yzhums.com/41722/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/f58b8fe8e8d210aac1f590ee8fc80ad6b9c8821a384df99a9b31d491cf058cab.json"
   },
   {
     "url": "https://yzhums.com/28206/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/123/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/123/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full article announces Microsoft Ignite event; no BC product capability introduced or changed.",
     "linkedFrom": "https://yzhums.com/74858/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/93427662950846d7dfeea262689f205dbc91045783fe3e8bb2beb2c75577ed14.json"
@@ -140900,10 +140900,11 @@
   {
     "url": "https://www.kauffmann.nl/2015/04/07/read-server-settings-from-cal-code/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-25",
-    "status": "retry",
+    "lastAttemptDate": "2026-12-15",
+    "status": "error",
     "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.kauffmann.nl/2016/10/26/read-server-tenant-settings-from-cal-code/",
-    "httpStatus": 200
+    "httpStatus": 403,
+    "accessFailures": 1
   },
   {
     "url": "https://www.kauffmann.nl/2014/10/29/dynamics-nav-user-cannot-be-deleted/",
@@ -141726,10 +141727,11 @@
   {
     "url": "https://www.kauffmann.nl/2015/11/26/web-services-examples-part-1-the-basic-pattern/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
+    "lastAttemptDate": "2026-12-15",
+    "status": "error",
     "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.kauffmann.nl/2016/10/24/web-services-example-7-call-nav-odata-web-services-part-1/",
-    "httpStatus": 200
+    "httpStatus": 403,
+    "accessFailures": 1
   },
   {
     "url": "https://www.kauffmann.nl/2015/11/26/nav-techdays-2015-the-web-service-examples/",
@@ -183327,18 +183329,20 @@
   {
     "url": "https://msdynamicsworld.com/story/microsoft-dynamics-partner-roundup-compensation-management-rebranding-client-services-hire",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
-    "status": "retry",
+    "lastAttemptDate": "2026-12-15",
+    "status": "error",
     "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=67 Public excerpt screened on 2026-12-03. Full review remains queued.",
-    "httpStatus": 200
+    "httpStatus": 403,
+    "accessFailures": 1
   },
   {
     "url": "https://msdynamicsworld.com/story/microsoft-dynamics-partner-roundup-aec-app-update-new-subsidiary-customer-data-isv-e-commerce",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
-    "status": "retry",
+    "lastAttemptDate": "2026-12-15",
+    "status": "error",
     "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=67 Public excerpt screened on 2026-12-03. Full review remains queued.",
-    "httpStatus": 200
+    "httpStatus": 403,
+    "accessFailures": 1
   },
   {
     "url": "https://msdynamicsworld.com/story/microsoft-dynamics-365-business-central-blogs-universal-code-initiative-library-apps-service",
@@ -252255,10 +252259,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/option/option-data-type",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/62699/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/62699/ Content extracted and screened on 2026-11-27; full feature review remains queued. Reviewed Option data type and zero-based values: runtime 1.0, no separately dated BC 13+ change identified.",
     "httpStatus": 200
   },
   {
@@ -254480,10 +254484,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/text/text-split-list%5Btext%5D-method",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/70325/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "status": "processed",
+    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/70325/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Reviewed Text.Split(List of Text): splits text using separators; runtime 1.0, no separately dated BC 13+ change identified.",
     "httpStatus": 200
   },
   {
