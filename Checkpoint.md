@@ -1,5 +1,15 @@
 # Business Central research checkpoint
 
+## 2026-12-15 — Manual 200-URL batch
+
+- Target 200, baseline `d785afd3ce5d63f3dc55dd1ad77236c137467649`, completed 42, remaining 158. Ledger `.work/reviews-200-manual-dec15.txt`; archival copy `log_pr/reviews-200-manual-dec15.txt`. Candidates remain queued: AutoSplitKey negative keys in BC26, RunObject query support BC23 and Role Center descriptions BC26, and AutoFormatExpression .NET formatting BC26 need comparison and release verification. Starting queue: 10,507 to review, 4 retries. Next: review queue.
+
+## 2026-12-15 — Scheduled 2,500 URL batch
+
+- Target: 2,500; baseline `a9f3864`; completed: 11; remaining: 2,489. Ledger: `.work/reviews-2500-2026-12-15.txt`; archived copy `log_pr/reviews-2500-dec15.txt`. Next: review queue.
+- Four external pages returned HTTP 403 on access and are queued for one retry; membership-only article excerpts were not counted. Yun Zhu article https://yzhums.com/75370/ describes database export history moving to Operations and endpoint deprecation in August 2026; Microsoft documentation confirms the behavior but release association and separate-entry vs existing export feature need verification. Article remains queued. Yun Zhu https://yzhums.com/38375/ describes a historical limitation of Analysis Mode on hierarchical lists; verify Microsoft evidence before updating the existing record.
+- Queue at start: 10,522 awaiting content review, none unopened or awaiting retry. The older checkpoint mentions a 10,000 queue after a separate batch; this main register still reports 10,522 and is the current baseline.
+
 ## 2026-12-14 — Manual 522-URL batch
 
 Target 522 completed reviews, starting queue 10,522, final queue 10,000. Baseline `ef7f9199d43c133f673fd067b3dbad5bd7c8469b`; ledger `.work/reviews-522-dec14.txt`. Separate from scheduled and December 13 work.
