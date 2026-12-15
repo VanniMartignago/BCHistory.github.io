@@ -53197,10 +53197,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-style-property",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued. Full page compared against catalog: Style and documented formatting values are runtime 1.0; no separately dated later change.",
     "linkedFrom": "https://duiliotacconi.com/2023/12/02/data-analysis-mode-under-the-hood/",
     "httpStatus": 200,
     "accessFailures": 1
@@ -63845,20 +63845,20 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-apigroup-property",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued. Full page compared against catalog: Property reference index; linked query property queued separately.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-use-financials-data-source-powerbi",
     "httpStatus": 200,
     "accessFailures": 1
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-apipublisher-property",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued. Full page compared against catalog: Property reference index; linked query property queued separately.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-use-financials-data-source-powerbi",
     "httpStatus": 200,
     "accessFailures": 1
@@ -67644,20 +67644,20 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-optionmembers-field-property",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Full content compared against catalog: OptionMembers field property describes option values; runtime 1.0; no later change dated.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/configure-server-instance-archived",
     "httpStatus": 200,
     "accessFailures": 1
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-pdffontembedding-property",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Full content compared against catalog: PDFFontEmbedding controls PDF font embedding; runtime 1.0; no later change dated.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/configure-server-instance-archived",
     "httpStatus": 200,
     "accessFailures": 1
@@ -70241,10 +70241,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-runpagemode-property",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Full content compared against catalog: RunPageMode property sets View/Edit/Create; runtime 1.0; no later change dated.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-page-view-trace",
     "httpStatus": 200,
     "accessFailures": 1
@@ -78993,30 +78993,30 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-apigroup-page-property",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Full page compared against catalog: API page group property, runtime 1.0; query property already reviewed.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-api-pagetype",
     "httpStatus": 200,
     "accessFailures": 1
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-apipublisher-page-property",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Full page compared against catalog: API page publisher property, runtime 1.0; query property already reviewed.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-api-pagetype",
     "httpStatus": 200,
     "accessFailures": 1
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-apiversion-page-property",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Full page compared against catalog: API page version property, runtime 1.0; linked query property queued.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-api-pagetype",
     "httpStatus": 200,
     "accessFailures": 1
@@ -103879,10 +103879,10 @@
   },
   {
     "url": "https://yzhums.com/45216/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/82/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/82/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full content compared against catalog: Article discusses resolving an API error by setting up a warehouse employee; no new feature established.",
     "linkedFrom": "https://yzhums.com/74858/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/f558e6fee1f7cb652916e5d0ae19e00a0b4d2bbfc679dd786c51d545e4376a5d.json"
@@ -103949,10 +103949,10 @@
   },
   {
     "url": "https://yzhums.com/75235/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/9/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/9/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full content compared against catalog: Article lists Microsoft MVP categories, no BC feature introduced.",
     "linkedFrom": "https://yzhums.com/category/dynamics365/download-center/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/a40c8739acc4e142d75531c84eba0bb1c8a8f8e223c986814c991129345dc79c.json"
@@ -105096,20 +105096,20 @@
   },
   {
     "url": "https://yzhums.com/32882/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/111/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/111/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full content compared against catalog: Blog readership milestone announcement, no BC feature.",
     "linkedFrom": "https://yzhums.com/77046/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/a8004eea7809d6e7b3c7fd5f8320ef3fae7f2bec43935d38fd3cb82003653cf3.json"
   },
   {
     "url": "https://yzhums.com/71694/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/17/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/17/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full content compared against catalog: Microsoft AI Tour Tokyo event recap, no BC feature.",
     "linkedFrom": "https://yzhums.com/category/dynamics365/others/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/78bba605540d3f046c962c0c2df860ac54c19f82a3db1fe6eab08d9ace64c6d7.json"
@@ -105497,10 +105497,10 @@
   },
   {
     "url": "https://yzhums.com/37847/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/99/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/99/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full content compared against catalog: Microsoft Build Cloud Skills Challenge announcement, no BC feature.",
     "linkedFrom": "https://yzhums.com/36231/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/dcb00fce9c2db2d2a0749733622111920066663eec4d83f7e0165f2679113eec.json"
@@ -105827,10 +105827,10 @@
   },
   {
     "url": "https://yzhums.com/75073/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/9/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/9/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full page compared against catalog: Signature Pad custom integration with external JS; not a new Microsoft BC capability.",
     "linkedFrom": "https://yzhums.com/74973/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/bdb4ebb3105d169f14d5efeab7ef1b8ee01f4c113114b0dc3e3a635810330494.json"
@@ -105857,10 +105857,10 @@
   },
   {
     "url": "https://yzhums.com/75296/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/8/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/8/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full page compared against catalog: VS Code extension by a third party, not a new Microsoft BC capability.",
     "linkedFrom": "https://yzhums.com/74541/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/98450a38822037c991c26e9e32c74dadd0996af89d0dd3b35a96d753177850c1.json"
@@ -105999,10 +105999,10 @@
   },
   {
     "url": "https://yzhums.com/56406/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/58/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/58/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full page compared against catalog: AI Skills Challenge announcement, no BC feature.",
     "linkedFrom": "https://yzhums.com/category/dynamics365/others/page/2/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/5c1b8730b64b88cd3591d83a600e22fd79c087fd8346094ccbf682c0d3d5f0b9.json"
@@ -106039,20 +106039,20 @@
   },
   {
     "url": "https://yzhums.com/40440/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/94/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/94/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full page compared against catalog: AI Skills Challenge announcement, no BC feature.",
     "linkedFrom": "https://yzhums.com/category/dynamics365/others/page/3/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/2ae659447ae000492469f6ca00792ca4c172bdbff30aeae2d33e7b3ac88d12ad.json"
   },
   {
     "url": "https://yzhums.com/43825/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/85/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/85/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full page compared against catalog: Business Applications Launch Event announcement, no BC feature.",
     "linkedFrom": "https://yzhums.com/category/dynamics365/others/page/3/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/bba871e9ee2c48d200a07142acc7d5864494b46a4812ede421093828cfd6cfcb.json"
@@ -106079,20 +106079,20 @@
   },
   {
     "url": "https://yzhums.com/48326/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/77/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/77/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full page compared against catalog: Business Applications Launch Event announcement, no BC feature.",
     "linkedFrom": "https://yzhums.com/category/dynamics365/others/page/3/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/ff1b778e89afc0bb5dc2adeb8de38339f3c2e8990fd3fed00e372103f0aa0de0.json"
   },
   {
     "url": "https://yzhums.com/52412/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/67/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/67/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full page compared against catalog: Microsoft Learn Challenge announcement, no BC feature.",
     "linkedFrom": "https://yzhums.com/category/dynamics365/others/page/3/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/adb8821b1d65fb85e0b89ca29a423627e8bbcb3fd92e44569d97a668aad590c3.json"
@@ -106461,10 +106461,10 @@
   },
   {
     "url": "https://yzhums.com/49077/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/74/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/74/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full article compared with catalog and Microsoft BC24 release plan; added View and filter users with additional user details to V230.",
     "linkedFrom": "https://yzhums.com/37847/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/fcccb25776444137b5c4d4de8a0299c6cf614c26aa7988ff2308ae0234db00b3.json"
@@ -106501,10 +106501,10 @@
   },
   {
     "url": "https://yzhums.com/39496/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/96/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/96/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full article describes Microsoft account sign-in activity portal; no BC feature introduced.",
     "linkedFrom": "https://yzhums.com/38428/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/767a489b44129acc570ddb2c6db17ec6b5271a739fea066c10c01705cb59f7b8.json"
@@ -106881,10 +106881,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-fieldclass-property",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Full content compared against catalog: FieldClass property identifies Normal, FlowField and FlowFilter fields; runtime 1.0, no dated later change.",
     "linkedFrom": "https://yzhums.com/40867/",
     "httpStatus": 200,
     "accessFailures": 1
@@ -108036,10 +108036,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-direction-property",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Full page compared against catalog: XMLport Direction selects import/export/both; all options runtime 1.0, no later change dated.",
     "linkedFrom": "https://yzhums.com/38802/",
     "httpStatus": 200,
     "accessFailures": 1
@@ -126380,10 +126380,10 @@
   },
   {
     "url": "https://demiliani.com/sdops/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://demiliani.com/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://demiliani.com/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Full content compared against catalog: Third-party Azure DevOps tool presentation, not a Microsoft BC feature.",
     "httpStatus": 200
   },
   {
@@ -127247,10 +127247,10 @@
   },
   {
     "url": "https://www.kauffmann.nl/2021/08/04/service-to-service-authentication-in-business-central-18-3-how-to-use-in-al/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Content extracted and screened on 2026-11-27; full feature review remains queued. Full page compared against catalog: Full OAuth2 service authentication walkthrough; existing BC18.3 service-to-service authentication record covers capability; linked official module queued.",
     "httpStatus": 200
   },
   {
@@ -131852,26 +131852,26 @@
   },
   {
     "url": "https://demiliani.com/my-books/mastering-dynamics-365-business-central-2nd-edition/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://demiliani.com/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://demiliani.com/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Full content compared against catalog: Book overview, no independently dated product feature.",
     "httpStatus": 200
   },
   {
     "url": "https://demiliani.com/my-books/mastering-dynamics-365-business-central/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://demiliani.com/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://demiliani.com/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Full content compared against catalog: Book overview, no independently dated product feature.",
     "httpStatus": 200
   },
   {
     "url": "https://demiliani.com/my-books/microsoft-dynamics-365-business-central-development-quick-start-guide/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://demiliani.com/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://demiliani.com/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Full content compared against catalog: Book overview discusses AL, sandbox and Docker generally, no separately dated change identified.",
     "httpStatus": 200
   },
   {
@@ -159971,10 +159971,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-testisolation-property",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://stefanmaron.com/posts/build-better-error-catching-part-1/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://stefanmaron.com/posts/build-better-error-catching-part-1/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full page compared against catalog: TestIsolation controls disabled/codeunit/function test isolation; runtime 1.0; linked properties queued.",
     "httpStatus": 200
   },
   {
@@ -161905,10 +161905,10 @@
   },
   {
     "url": "https://waldo.be/2021/12/24/happy-holidays/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://waldo.be/page/7/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://waldo.be/page/7/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Full content compared against catalog: Holiday greeting only; no BC feature.",
     "httpStatus": 200
   },
   {
@@ -244234,10 +244234,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-scope-action-property",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/32939/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/32939/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full content compared against catalog: Scope property controls actions for pages and repeaters; runtime 1.0, no later change identified.",
     "httpStatus": 200
   },
   {
@@ -246492,10 +246492,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-querytype-property",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/57475/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/57475/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full content compared against catalog: QueryType property documents Normal and API queries; no later change is dated on this page.",
     "httpStatus": 200
   },
   {
@@ -253721,10 +253721,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-texttype-property",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/65426/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/65426/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full content compared against catalog: TextType property selects Text or BigText, runtime 1.0; no dated post-BC13 change identified.",
     "httpStatus": 200
   },
   {
@@ -254436,10 +254436,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/version/version-totext-method",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/40193/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "status": "processed",
+    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/40193/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Full page compared against catalog: Version.ToText, runtime 15.0, already covered by BC26 Convert simple type values to text using new ToText method.",
     "httpStatus": 200
   },
   {
@@ -254460,10 +254460,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-sourcetableview-property",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/69722/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "status": "processed",
+    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/69722/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Full page compared against catalog: Property reference index; linked page and XMLport properties queued separately.",
     "httpStatus": 200
   },
   {
@@ -260569,5 +260569,82 @@
     "httpStatus": 200,
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/define-item-attributes-item-variants",
     "scope": "Reviewed Microsoft release note. BC 28.0 release note compared with existing entry. V225 adds the update variant attributes synchronization action."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-apipublisher-query-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from approved Microsoft reference https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-apipublisher-property Full page compared against catalog: API query publisher segment property; runtime 1.0, no BC 13+ dated change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-apipublisher-property",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-apigroup-query-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from approved Microsoft reference https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-apigroup-property Full page compared against catalog: API query group segment property; runtime 1.0, no BC 13+ dated change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-apigroup-property",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-sourcetableview-pages-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from approved Microsoft reference https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-sourcetableview-property Full page compared against catalog: Page source table key, sort and filter property; runtime 1.0, no BC 13+ dated change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-sourcetableview-property",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-sourcetableview-xmlports-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from approved Microsoft reference https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-sourcetableview-property Full page compared against catalog: XMLport source table key, sort and filter property; runtime 1.0, no BC 13+ dated change; linked XMLport property index queued.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-sourcetableview-property",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from approved Microsoft reference https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-sourcetableview-xmlports-property",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-sourcetableview-xmlports-property"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-apiversion-query-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from approved source https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-apiversion-page-property Full page and linked references reviewed against catalog: API query version property is available from runtime 1.0; no dated post-BC13 feature.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-apiversion-page-property",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://github.com/microsoft/ALAppExtensions/tree/master/Modules/System/OAuth2",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from approved source https://www.kauffmann.nl/2021/08/04/service-to-service-authentication-in-business-central-18-3-how-to-use-in-al/",
+    "linkedFrom": "https://www.kauffmann.nl/2021/08/04/service-to-service-authentication-in-business-central-18-3-how-to-use-in-al/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-requiredtestisolation-property",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from approved Microsoft reference https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-testisolation-property",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-testisolation-property"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-testpermissions-property",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from approved Microsoft reference https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-testisolation-property",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-testisolation-property"
   }
 ]

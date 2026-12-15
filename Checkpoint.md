@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-15 — Manual 200-URL batch
+
+- Target 200, baseline `d785afd3ce5d63f3dc55dd1ad77236c137467649`, completed 42, remaining 158. Ledger `.work/reviews-200-manual-dec15.txt`; archival copy `log_pr/reviews-200-manual-dec15.txt`. Candidates remain queued: AutoSplitKey negative keys in BC26, RunObject query support BC23 and Role Center descriptions BC26, and AutoFormatExpression .NET formatting BC26 need comparison and release verification. Starting queue: 10,507 to review, 4 retries. Next: review queue.
+
 ## 2026-12-15 — Scheduled 2,500 URL batch
 
 - Target: 2,500; baseline `a9f3864`; completed: 11; remaining: 2,489. Ledger: `.work/reviews-2500-2026-12-15.txt`; archived copy `log_pr/reviews-2500-dec15.txt`. Next: review queue.
