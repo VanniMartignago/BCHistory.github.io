@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## Audit PBC checklist integration V233
+
+- Integrated the explicitly requested historical PBC audit checklist record from `bchistory/audit-pbc-checklist`. Microsoft describes guidance using existing reports and pages, not an identifiable newly introduced product capability. Major/minor version and release dates remain unknown; availability and change type are not inferred. Further evidence is needed before attributing a release.
+
 ## 2026-12-15 — Manual 50-URL batch
 
 - Target 50; baseline `357c143`; completed 50; remaining 0. Ledger `.work/reviews-50-manual-dec15.txt`; archival copy `log_pr/reviews-50-manual-dec15.txt`. Target reached. Resume other work from pending review queue. Width property for page fields and labels is documented from runtime 4.4 and remains queued for release and duplicate verification. XMLport index added 41 distinct linked property pages to queue. Potential BC26 candidates AutoSplitKey negative keys and AutoFormatExpression .NET numeric formats require deeper release and duplicate verification.
