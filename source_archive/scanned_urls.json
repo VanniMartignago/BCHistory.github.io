@@ -261049,11 +261049,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-usetemporary-report-property",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Discovered from Microsoft XMLport reference",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-textencoding-property"
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport reference Full page and linked references compared against catalog: UseTemporary on report data items enables an in-memory table, available from runtime 1.0; no dated post-BC13 feature.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-textencoding-property",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-width-property",
@@ -261073,10 +261074,11 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textencoding/textencoding-option",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Discovered from Microsoft XMLport reference",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-using-namespaces-with-xmlports"
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport reference Full page and linked references compared against catalog: TextEncoding option selects MSDOS, UTF8, UTF16 or Windows encodings; runtime 1.0; no dated post-BC13 feature.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-using-namespaces-with-xmlports",
+    "httpStatus": 200
   }
 ]

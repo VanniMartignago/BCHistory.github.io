@@ -46,3 +46,5 @@ https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/develop
 https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-method-property
 https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-using-namespaces-with-xmlports
 https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/xmlport/xmlportinstance-textencoding-method
+https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-usetemporary-report-property
+https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textencoding/textencoding-option
