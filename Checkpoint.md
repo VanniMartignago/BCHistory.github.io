@@ -2,7 +2,7 @@
 
 ## 2026-12-15 — Manual 50-URL batch
 
-- Target 50; baseline `357c143`; completed 5; remaining 45. Ledger `.work/reviews-50-manual-dec15.txt`; archival copy `log_pr/reviews-50-manual-dec15.txt`. Continue from pending review queue. Potential BC26 candidates AutoSplitKey negative keys and AutoFormatExpression .NET numeric formats require deeper release and duplicate verification.
+- Target 50; baseline `357c143`; completed 48; remaining 2. Ledger `.work/reviews-50-manual-dec15.txt`; archival copy `log_pr/reviews-50-manual-dec15.txt`. Continue from pending review queue. XMLport index added 41 distinct linked property pages to queue. Potential BC26 candidates AutoSplitKey negative keys and AutoFormatExpression .NET numeric formats require deeper release and duplicate verification.
 
 ## 2026-12-15 — Manual 200-URL batch
 

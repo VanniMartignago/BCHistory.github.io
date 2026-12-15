@@ -107582,10 +107582,10 @@
   },
   {
     "url": "https://yzhums.com/49671/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/73/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/73/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full page compared against catalog: Full article verified against Microsoft release plan and catalog; documented new ship-to salesperson assignment in V232.",
     "linkedFrom": "https://yzhums.com/40436/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/21c388c47096927e3dcb4b8a47f57da7947ff1771b1d73e876e95466cdb05d21.json"
@@ -251459,10 +251459,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-testtablerelation-property",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/60006/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/60006/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full page compared against catalog: TestTableRelation is deprecated since runtime 1.0; no dated post-BC13 feature.",
     "httpStatus": 200
   },
   {
@@ -253681,10 +253681,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-method-property",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/61561/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/61561/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full page compared against catalog: Query method/data aggregation property values are runtime 1.0; no later dated feature.",
     "httpStatus": 200
   },
   {
@@ -260608,11 +260608,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Discovered from approved Microsoft reference https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-sourcetableview-xmlports-property",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-sourcetableview-xmlports-property"
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from approved Microsoft reference https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-sourcetableview-xmlports-property Full index reviewed, linked properties queued and compared against existing register.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-sourcetableview-xmlports-property",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-apiversion-query-property",
@@ -260646,5 +260647,436 @@
     "status": "retry",
     "scope": "Discovered from approved Microsoft reference https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-testisolation-property",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-testisolation-property"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-captionml-property",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-defaultfieldsvalidation-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full Microsoft XMLport reference reviewed and compared with catalog: default field validation; runtime 1.0, no later dated BC change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-defaultnamespace-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full Microsoft XMLport reference reviewed and compared with catalog: default namespace; runtime 1.0, no later dated BC change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-description-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full Microsoft XMLport reference reviewed and compared with catalog: internal description; runtime 1.0, no later dated BC change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-encoding-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full Microsoft XMLport reference reviewed and compared with catalog: XML encoding options; runtime 1.0, no later dated BC change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-fielddelimiter-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full Microsoft XMLport reference reviewed and compared with catalog: field delimiters; runtime 1.0, no later dated BC change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-fieldseparator-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full Microsoft XMLport reference reviewed and compared with catalog: field separators; runtime 1.0, no later dated BC change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-format-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full Microsoft XMLport reference reviewed and compared with catalog: XML/variable/fixed text format; runtime 1.0, no later dated BC change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-formatevaluate-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full Microsoft XMLport reference reviewed and compared with catalog: AL/XML evaluation; runtime 1.0, no later dated BC change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-inlineschema-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full Microsoft XMLport reference reviewed and compared with catalog: inline XML schema; runtime 1.0, no later dated BC change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-namespaces-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full Microsoft XMLport reference reviewed and compared with catalog: XML namespaces; runtime 1.0, no later dated BC change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-preservewhitespace-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full Microsoft XMLport reference reviewed and compared with catalog: whitespace preservation; runtime 1.0, no later dated BC change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-recordseparator-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full Microsoft XMLport reference reviewed and compared with catalog: record separator; runtime 1.0, no later dated BC change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-tableseparator-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full Microsoft XMLport reference reviewed and compared with catalog: table separator; runtime 1.0, no later dated BC change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-textencoding-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full page compared against catalog: TextEncoding sets XMLport encoding, runtime 1.0; no dated post-BC13 change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-transactiontype-property",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-usedefaultnamespace-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full Microsoft XMLport reference reviewed and compared with catalog: default namespace usage; runtime 1.0, no later dated BC change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-uselax-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full Microsoft XMLport reference reviewed and compared with catalog: lax validation; runtime 1.0, no later dated BC change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlversionno-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full Microsoft XMLport reference reviewed and compared with catalog: XML version; runtime 1.0, no later dated BC change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-autoreplace-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full XMLport property reference compared with catalog: automatically replaces matching records; runtime 1.0, no separately dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-autosave-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full XMLport property reference compared with catalog: automatically saves imported records; runtime 1.0, no separately dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-autoupdate-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full XMLport property reference compared with catalog: automatically updates imported values; runtime 1.0, no separately dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-calcfields-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full XMLport property reference compared with catalog: calculates FlowFields; runtime 1.0, no separately dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-linkfields-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full XMLport property reference compared with catalog: links table fields; runtime 1.0, no separately dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-linktable-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full XMLport property reference compared with catalog: sets linked table; runtime 1.0, no separately dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-linktableforceinsert-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full XMLport property reference compared with catalog: forces linked header insert; runtime 1.0, no separately dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-maxoccurs-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full XMLport property reference compared with catalog: sets maximum occurrence; runtime 1.0, no separately dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-minoccurs-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full XMLport property reference compared with catalog: sets minimum occurrence; runtime 1.0, no separately dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-namespaceprefix-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full XMLport property reference compared with catalog: sets namespace prefix; runtime 1.0, no separately dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-requestfilterfields-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full XMLport property reference compared with catalog: sets request-page filter fields; runtime 1.0, no separately dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-requestfilterheading-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full XMLport property reference compared with catalog: sets filter heading; runtime 1.0, no separately dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-requestfilterheadingml-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full XMLport property reference compared with catalog: sets translated filter heading; runtime 1.0, no separately dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-unbound-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full XMLport property reference compared with catalog: controls unbound XML elements; runtime 1.0, no separately dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-usetemporary-xmlport-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full XMLport property reference compared with catalog: uses a temporary XMLport table; runtime 1.0, no separately dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-width-xmlport-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full XMLport property reference compared with catalog: sets FixedText width; runtime 1.0, no separately dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlname-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full XMLport property reference compared with catalog: sets XML variable name; runtime 1.0, no separately dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-autocalcfield-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full XMLport property reference compared with catalog: automatically calculates a FlowField; runtime 1.0, no separately dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-fieldvalidate-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full XMLport property reference compared with catalog: validates imported fields; runtime 1.0, no separately dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-occurrence-property",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full XMLport property reference compared with catalog: controls optional/required occurrence; runtime 1.0, no separately dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-query-properties",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-report-properties",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-using-namespaces-with-xmlports",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport property reference Full page compared against catalog: Explains XMLport namespaces and established properties; no dated post-BC13 change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-file-handling-and-text-encoding",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from Microsoft XMLport property reference",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/xmlport/xmlportinstance-textencoding-method",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport property reference Full page compared against catalog: XMLport TextEncoding method gets/sets encoding, runtime 1.0; no later dated feature.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/xmlport/xmlportinstance-breakunbound-method",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from Microsoft XMLport reference",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-textencoding-property"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-usetemporary-report-property",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from Microsoft XMLport reference",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-textencoding-property"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-width-property",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from Microsoft XMLport reference",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-textencoding-property"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/xmlport/xmlport-data-type",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from Microsoft XMLport reference",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-using-namespaces-with-xmlports"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textencoding/textencoding-option",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from Microsoft XMLport reference",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-using-namespaces-with-xmlports"
   }
 ]

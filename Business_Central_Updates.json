@@ -22266,5 +22266,24 @@
     "primarySource": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-autosplitkey-property",
     "officialDocumentation": null,
     "blogSource": null
+  },
+  {
+    "majorVersion": "24",
+    "minorVersion": "24.0",
+    "releaseWave": "2024 release wave 1",
+    "productArea": "Application",
+    "countryRegion": null,
+    "functionalArea": "Sales",
+    "feature": "Assign salesperson to customer ship-to addresses",
+    "description": "Assign a Salesperson Code to a customer ship-to address. When an alternate shipping address is selected on a sales document, the salesperson code is updated from that ship-to address instead of the bill-to customer.",
+    "changeType": "Addition",
+    "releaseStatus": "General availability",
+    "previewDate": "March 4, 2024",
+    "gaDate": "April 5, 2024",
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/assign-salesperson-customer-ship-to-addresses",
+    "officialDocumentation": null,
+    "blogSource": "https://yzhums.com/49671/"
   }
 ]
