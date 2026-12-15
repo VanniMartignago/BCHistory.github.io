@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-15 — Manual 50-URL batch
+
+- Target 50; baseline `357c143`; completed 50; remaining 0. Ledger `.work/reviews-50-manual-dec15.txt`; archival copy `log_pr/reviews-50-manual-dec15.txt`. Target reached. Resume other work from pending review queue. Width property for page fields and labels is documented from runtime 4.4 and remains queued for release and duplicate verification. XMLport index added 41 distinct linked property pages to queue. Potential BC26 candidates AutoSplitKey negative keys and AutoFormatExpression .NET numeric formats require deeper release and duplicate verification.
+
 ## 2026-12-15 — Manual 200-URL batch
 
 - Target 200, baseline `d785afd3ce5d63f3dc55dd1ad77236c137467649`, completed 42, remaining 158. Ledger `.work/reviews-200-manual-dec15.txt`; archival copy `log_pr/reviews-200-manual-dec15.txt`. Candidates remain queued: AutoSplitKey negative keys in BC26, RunObject query support BC23 and Role Center descriptions BC26, and AutoFormatExpression .NET formatting BC26 need comparison and release verification. Starting queue: 10,507 to review, 4 retries. Next: review queue.
