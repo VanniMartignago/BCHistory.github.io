@@ -22247,5 +22247,24 @@
     "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/view-filter-users-using-additional-user-details",
     "officialDocumentation": null,
     "blogSource": "https://yzhums.com/49077/"
+  },
+  {
+    "majorVersion": "26",
+    "minorVersion": "26.0",
+    "releaseWave": "2025 release wave 1",
+    "productArea": "Development",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "Generate negative keys with AutoSplitKey before the first row",
+    "description": "When AutoSplitKey is enabled and a user inserts a row before the first record, Business Central can generate a negative numeric key so the row sorts first. AutoSplitKey does not currently generate zero. The primary key must be active and its last field must use a supported type.",
+    "changeType": "Enhancement",
+    "releaseStatus": "General availability",
+    "previewDate": null,
+    "gaDate": null,
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-autosplitkey-property",
+    "officialDocumentation": null,
+    "blogSource": null
   }
 ]

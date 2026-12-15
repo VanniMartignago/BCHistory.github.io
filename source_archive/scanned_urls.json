@@ -105647,10 +105647,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-autosplitkey-property",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scanDate": "2026-12-15",
+    "lastAttemptDate": "2026-12-15",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Full source compared with catalog; documented negative AutoSplitKey values from BC 26 in V231.",
     "linkedFrom": "https://yzhums.com/41714/",
     "httpStatus": 200,
     "accessFailures": 1
@@ -107372,10 +107372,10 @@
   },
   {
     "url": "https://yzhums.com/33391/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/110/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/110/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full article compared against catalog: Power Platform PL-100 training announcement; no BC feature.",
     "linkedFrom": "https://yzhums.com/37372/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/6612c07a1cdc0025610fda67fc432bc0fb7e6fdea1f2eee07bf55308f022ddf1.json"
@@ -140625,10 +140625,10 @@
   },
   {
     "url": "https://waldo.be/2019/06/26/crs-al-language-extension-controlnames-are-no-longer-surrounded-by-double-quotes/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://waldo.be/category/ms-dynamics-nav/page/14/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://waldo.be/category/ms-dynamics-nav/page/14/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full article compared against catalog: Third-party extension fix; excluded from feature catalog.",
     "httpStatus": 200
   },
   {
@@ -140649,10 +140649,10 @@
   },
   {
     "url": "https://waldo.be/2019/05/10/directions-us-2019-i-appear-to-have-work-to-do/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://waldo.be/category/ms-dynamics-nav/page/14/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://waldo.be/category/ms-dynamics-nav/page/14/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full article compared against catalog: Directions conference talks and third-party tools; no BC capability introduced.",
     "httpStatus": 200
   },
   {
@@ -140681,10 +140681,10 @@
   },
   {
     "url": "https://waldo.be/2019/03/27/crs-al-language-extension-version-1-1-0/",
-    "scanDate": null,
+    "scanDate": "2026-12-15",
     "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://waldo.be/category/ms-dynamics-nav/page/14/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://waldo.be/category/ms-dynamics-nav/page/14/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full article compared against catalog: Changes to a third-party CRS AL extension, not a Microsoft BC feature.",
     "httpStatus": 200
   },
   {
