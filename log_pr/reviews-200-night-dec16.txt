@@ -38,3 +38,11 @@ https://yzhums.com/914/
 https://yzhums.com/818/
 https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/multiple-languages
 https://yzhums.com/406/
+https://yzhums.com/933/
+https://yzhums.com/955/
+https://yzhums.com/971/
+https://yzhums.com/986/
+https://yzhums.com/889/
+https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/attributes/devenv-testpermissions-attribute
+https://yzhums.com/612/
+https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/testpermissions/testpermissions-option

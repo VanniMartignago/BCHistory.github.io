@@ -2,7 +2,7 @@
 
 ## 2026-12-16 — Scheduled 200-URL batch
 
-- Baseline `fcbb3d265a780307a1b2a22a6888a8af7dd6bd65`; completed 40 of 200; remaining 160. Ledger `.work/reviews-200-night-dec16.txt`, tracked copy `log_pr/reviews-200-night-dec16.txt`. Start: 11 unopened, 10,462 awaiting review, 4 retries. Current queue: 25 unopened, 10,439 awaiting review, 0 retries. V234 and V235 added ReadCommitted for queries and language apps independently of environment region. Next: eligible pending queue. RequiredTestIsolation runtime 16, Width on pages runtime 4.4, and the Permissions Mock reference remain pending release verification.
+- Baseline `fcbb3d265a780307a1b2a22a6888a8af7dd6bd65`; completed 48 of 200; remaining 152. Ledger `.work/reviews-200-night-dec16.txt`, tracked copy `log_pr/reviews-200-night-dec16.txt`. Start: 11 unopened, 10,462 awaiting review, 4 retries. Current queue: 25 unopened, 10,433 awaiting review, 0 retries. V234 and V235 added ReadCommitted for queries and language apps independently of environment region. Next: eligible pending queue. RequiredTestIsolation runtime 16, Width on pages runtime 4.4, and the Permissions Mock reference remain pending release verification.
 
 ## Audit PBC checklist integration V233
 

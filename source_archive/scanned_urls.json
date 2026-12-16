@@ -131772,10 +131772,10 @@
   },
   {
     "url": "https://yzhums.com/612/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/181/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/181/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Full content and catalog reviewed: Third-party AL customization tutorial rather than standard Business Central feature.",
     "httpStatus": 200
   },
   {
@@ -208151,10 +208151,10 @@
   },
   {
     "url": "https://yzhums.com/889/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/180/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/180/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Full content and catalog reviewed: Japanese tip explains existing font styles on customer and vendor ledger entries; no release change described.",
     "httpStatus": 200
   },
   {
@@ -208327,34 +208327,34 @@
   },
   {
     "url": "https://yzhums.com/986/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/179/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/179/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Full content and catalog reviewed: Guide to existing Keyboard Shortcuts page, no introduction release documented.",
     "httpStatus": 200
   },
   {
     "url": "https://yzhums.com/971/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/179/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/179/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Full content and catalog reviewed: Guide to Ctrl+F1 context help and language-pack helpBaseUrl, no introduction release documented.",
     "httpStatus": 200
   },
   {
     "url": "https://yzhums.com/955/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/179/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/179/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Full content and catalog reviewed: Guide to configuring multiple launch profiles in VS Code, no introduction release documented.",
     "httpStatus": 200
   },
   {
     "url": "https://yzhums.com/933/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/179/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/179/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Full content and catalog reviewed: Third-party NAV Image Library for looking up action icons; no new Microsoft BC capability.",
     "httpStatus": 200
   },
   {
@@ -261289,11 +261289,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/attributes/devenv-testpermissions-attribute",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Discovered from Microsoft TestPermissions reference",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-testpermissions-property"
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered from Microsoft TestPermissions reference Full content and catalog reviewed: TestPermissions attribute exists since runtime 1.0; no dated Business Central 13+ change identified in the complete reference.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-testpermissions-property",
+    "httpStatus": 200
   },
   {
     "url": "https://github.com/microsoft/BCApps/tree/main/src/Tools/Test%20Framework/Test%20Libraries/Permissions%20Mock",
@@ -261324,5 +261325,22 @@
     "status": "processed",
     "scope": "Discovered from approved yzhums.com/406; pending verification. Full content and catalog reviewed: Full official release note reviewed; language apps independent of environment region introduced in BC 16, added V235.",
     "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/testpermissions/testpermissions-option",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered in approved source; pending source and content verification. Full content and catalog reviewed: Full option-type reference and catalog checked: runtime 1.0; no distinct versioned Business Central change identified.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/attributes/devenv-testpermissions-attribute",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://community.dynamics.com/business/b/freddysblog/posts/bccontainerhelper",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered in approved source; pending source and content verification.",
+    "linkedFrom": "https://yzhums.com/105/"
   }
 ]
