@@ -46,3 +46,11 @@ https://yzhums.com/889/
 https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/attributes/devenv-testpermissions-attribute
 https://yzhums.com/612/
 https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/testpermissions/testpermissions-option
+https://yzhums.com/751/
+https://yzhums.com/437/
+https://yzhums.com/701/
+https://yzhums.com/724/
+https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/query/queryinstance-setrange-method
+https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/query/queryinstance-setfilter-method
+https://yzhums.com/568/
+https://yzhums.com/994/

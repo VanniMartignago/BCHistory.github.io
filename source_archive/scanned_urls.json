@@ -131764,10 +131764,10 @@
   },
   {
     "url": "https://yzhums.com/437/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/181/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/181/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Full content and catalog reviewed: Explains existing PTE vs AppSource extensions and object ID ranges; states extension development dates to NAV 2016, no BC13+ release change.",
     "httpStatus": 200
   },
   {
@@ -131796,10 +131796,10 @@
   },
   {
     "url": "https://yzhums.com/994/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/179/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/179/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Full content and catalog reviewed: Explains existing admin center session management and builds a custom session list; BC16 Cancel sessions already cataloged, no new standard capability established.",
     "httpStatus": 200
   },
   {
@@ -207130,10 +207130,10 @@
   },
   {
     "url": "https://yzhums.com/568/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/177/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/177/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Full content and catalog reviewed: Explains existing Excel copy/paste, Open/Edit in Excel and exporting reports; compared BC15 Enhancements to Excel integration, no new release change stated.",
     "httpStatus": 200
   },
   {
@@ -208167,26 +208167,26 @@
   },
   {
     "url": "https://yzhums.com/751/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/180/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/180/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Full content and catalog reviewed: Git source control tutorial in VS Code using GitHub/Azure DevOps, no BC feature introduction or change.",
     "httpStatus": 200
   },
   {
     "url": "https://yzhums.com/724/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/180/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/180/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Full content and catalog reviewed: Explains recommended and legacy AL filename conventions; no introduced or changed BC feature documented.",
     "httpStatus": 200
   },
   {
     "url": "https://yzhums.com/701/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/180/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/180/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Full content and catalog reviewed: Explains downloading BC build artifacts via BcContainerHelper; BC16.4 build artifacts already documented in catalog.",
     "httpStatus": 200
   },
   {
@@ -261257,19 +261257,21 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/query/queryinstance-setfilter-method",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Discovered from Microsoft ColumnFilter reference",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-columnfilter-property"
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered from Microsoft ColumnFilter reference Full content and catalog reviewed: Full query method reference and catalog compared; runtime 1.0 and no distinct BC13+ change identified.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-columnfilter-property",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/query/queryinstance-setrange-method",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Discovered from Microsoft ColumnFilter reference",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-columnfilter-property"
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered from Microsoft ColumnFilter reference Full content and catalog reviewed: Full query method reference and catalog compared; runtime 1.0 and no distinct BC13+ change identified.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-columnfilter-property",
+    "httpStatus": 200
   },
   {
     "url": "https://yzhums.com/tag/tips/",
@@ -261342,5 +261344,29 @@
     "status": "retry",
     "scope": "Discovered in approved source; pending source and content verification.",
     "linkedFrom": "https://yzhums.com/105/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/query/query-data-type",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from approved Microsoft query method reference.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/query/queryinstance-setrange-method"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/any/any-data-type",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from approved Microsoft query method reference.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/query/queryinstance-setrange-method"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-clear-joker-method",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from approved Microsoft query method reference.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/query/queryinstance-setrange-method"
   }
 ]
