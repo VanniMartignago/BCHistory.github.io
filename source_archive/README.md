@@ -33,6 +33,8 @@ For one registered canonical URL, run `python source_archive/review_context.py "
 
 This offline, read-only helper reports register status, a short excerpt and path for available evidence, and possible matches across versions. It does not update the register, read or compare entire pages, establish feature version, or decide whether a review is complete. `matched` can exceed the displayed shortlist. If an extract is missing, partial, has unknown completeness or is ambiguous, review the original source or other approved complete evidence. Register notes are not source text.
 
+Keep the full register, catalog and downloaded page contents in local files; do not print them into the model context. Select a bounded group (20 URLs by default) and use `--urls-file` to prepare compact comparison packets. For a downloaded page, save its relevant plain text locally, omitting navigation, scripts and repeated boilerplate without omitting relevant article sections. Run `python source_archive/page_sections.py .work/page.txt` for a paginated index, then `python source_archive/page_sections.py .work/page.txt --section 1` for one bounded section at a time. Review every potentially relevant section, including tables and context; use the original source when extraction may be incomplete. A snippet, keyword match or successful download is not a completed review. Do not mark the page processed if its evidence or comparison is incomplete.
+
 ### Reusable extracts
 
 Evidence can be stored in an explicitly chosen shared persistent directory accessible from future checkouts. After registering a canonical URL and retrieving its text through the approved access process, save it using `python source_archive/save_evidence.py --url "$URL" --text-file "$TEXT_FILE" --extract-root "$SHARED_EXTRACTS" --completeness partial --retrieved-at YYYY-MM-DD`. Set `--completeness` to `complete` only when the reviewer has actually checked the entire relevant source; use `partial` or `unknown` otherwise. The tool records the exact URL, retrieval date, completeness assertion and text digest; it never changes the scan register or review count, and it refuses to replace an existing extract unless `--replace` is explicitly supplied. Check source-access permissions before sharing or persisting content.
@@ -64,9 +66,11 @@ From the repository root, run the following commands. The lists are generated di
 | `python source_archive/pending_urls.py review` | URLs with a documented access attempt whose content or feature evidence still needs review. |
 | `python source_archive/pending_urls.py --counts` | Totals for all three groups. |
 
-Omit the group to print all three pending queues. Archived URLs are omitted. To save one list, redirect its output to a text file. Update the register after each batch so the next run reflects the current state.
+Listings show at most 20 URLs per queue by default; use `--limit N` for another bounded group. Use `--all` only when explicitly necessary, redirecting its output to a local file instead of the model context. Archived URLs are omitted. Update the register after each batch so the next run reflects the current state.
 
 Use `--record-access failure --url <canonical-url> --date YYYY-MM-DD` after an access failure, with `--http-status` when known. Use `--record-access success` with the same arguments after accessing a pending page. Record the review scope and mark the entry `processed` after evaluating the feature evidence.
+
+After the full content and catalog comparison are complete, record the actual finding without printing the register: `python source_archive/pending_urls.py --record-review --url "$URL" --date YYYY-MM-DD --scope "Specific reviewed finding"`. This preserves the record and existing scope, sets `processed` and `scanDate`, and does not itself verify the evidence. Append the URL to the batch ledger only after the command succeeds. Never use this command for an unopened, partially reviewed, failed, or unresolved source.
 
 From the project root, load the register locally and emit only the requested entry. Reuse the loaded register for other lookups in the same shell and reload it after updates.
 

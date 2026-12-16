@@ -44,21 +44,47 @@ def main():
     parser.add_argument("queue", nargs="?", choices=("errors", "unopened", "review"))
     parser.add_argument("--counts", action="store_true", help="Show totals without listing URLs.")
     parser.add_argument("--record-access", choices=("failure", "success"))
+    parser.add_argument("--record-review", action="store_true", help="Record a completed content review, not just an access.")
+    parser.add_argument("--scope", help="Specific finding from the completed review.")
+    listing = parser.add_mutually_exclusive_group()
+    listing.add_argument("--limit", type=int, default=20, help="Maximum URLs per queue (default: 20).")
+    listing.add_argument("--all", action="store_true", help="Explicitly list the full queue.")
+    parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument("--url", help="Exact canonical URL already in the register.")
     parser.add_argument("--date", type=date.fromisoformat, help="Actual access date (YYYY-MM-DD).")
     parser.add_argument("--http-status", type=int)
     args = parser.parse_args()
 
-    register_path = Path(__file__).with_name("scanned_urls.json")
+    if args.limit < 1:
+        parser.error("--limit must be positive")
+    if args.record_access and args.record_review:
+        parser.error("choose access or completed review")
+    register_path = args.root / "source_archive" / "scanned_urls.json"
     register = json.loads(register_path.read_text(encoding="utf-8"))
-    if args.record_access:
+    if args.record_access or args.record_review:
         if not args.url or not args.date or args.queue or args.counts:
-            parser.error("--record-access requires --url and --date and cannot list queues")
+            parser.error("recording requires --url and --date and cannot list queues")
         matches = [entry for entry in register if entry["url"] == args.url]
         if len(matches) != 1:
             parser.error("expected one exact canonical URL in the register")
         try:
-            record_access(matches[0], args.record_access, args.date, args.http_status)
+            if args.record_review:
+                if not args.scope or not args.scope.strip():
+                    parser.error("--record-review requires a specific --scope")
+                if matches[0]["status"] != "retry":
+                    parser.error("only a pending URL can be marked processed")
+                if not matches[0].get("lastAttemptDate"):
+                    parser.error("record a successful access before completing a review")
+                previous = matches[0].get("scope") or ""
+                scope = (previous + " " + args.scope.strip()).strip()
+                matches[0].update(status="processed", scanDate=args.date.isoformat(),
+                                  lastAttemptDate=args.date.isoformat(), scope=scope)
+                if args.http_status is not None:
+                    matches[0]["httpStatus"] = args.http_status
+            else:
+                if args.scope:
+                    parser.error("--scope requires --record-review")
+                record_access(matches[0], args.record_access, args.date, args.http_status)
         except ValueError as error:
             parser.error(str(error))
         with NamedTemporaryFile(mode="w", encoding="utf-8", dir=register_path.parent, delete=False) as file:
@@ -69,8 +95,8 @@ def main():
         updated_path.replace(register_path)
         print(matches[0]["status"])
         return
-    if args.url or args.date or args.http_status is not None:
-        parser.error("--url, --date and --http-status require --record-access")
+    if args.url or args.date or args.http_status is not None or args.scope:
+        parser.error("--url, --date, --scope and --http-status require a recording action")
     pending = queues(register)
 
     if args.counts:
@@ -80,14 +106,14 @@ def main():
         return
 
     if args.queue:
-        for url in pending[args.queue]:
+        for url in pending[args.queue] if args.all else pending[args.queue][:args.limit]:
             print(url)
         return
 
     for name in ("unopened", "review", "errors"):
         urls = pending[name]
         print(f"## {name} ({len(urls)})")
-        for url in urls:
+        for url in urls if args.all else urls[:args.limit]:
             print(url)
 
 
