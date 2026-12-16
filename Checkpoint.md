@@ -1,5 +1,13 @@
 # Business Central research checkpoint
 
+## 2026-12-16 — Compact review test (10 URLs)
+
+- V236 adds BC 23 preview: add existing table fields to profile pages without code. Official release plan reviewed; its URL is archived separately and is not one of the ten test URLs. Excel and JSON match on 1,177 records. The test still has 2 completed and 8 pending. The 309 article suggests launch.json changed in BC 17.0; the existing 17.1 entry cites Microsoft 17.1 release notes, so user guidance was requested.
+
+- One-time user-requested reconciliation: archived 217 queued URLs already cited in the catalog; 192 exact and 25 canonical Microsoft equivalents. See `log_pr/catalog-url-archive-2026-12-16.json` for previous state and linked features. This does not claim full page reviews and does not count towards the 10-URL test.
+
+- Baseline `ec4983543e0492bdb0ccbd3e25cc2612dd06ae22`; 10 pages read, 2 content reviews completed, 8 still unresolved. Tracked ledger `log_pr/reviews-10-compact-test.txt`; local working files `.work/token-test-10/`. Resume the eight URLs in the register whose scope includes `Test: article read`. Topics needing dated evidence or comparison include AL launch configuration, end of Internet Explorer support, CodeCop, camera, page designer, administration and profile customizations. New approved-source links discovered were queued. No token usage counter was available.
+
 ## 2026-12-16 — Scheduled 200-URL batch
 
 - Baseline `fcbb3d265a780307a1b2a22a6888a8af7dd6bd65`; completed 56 of 200; remaining 144. Ledger `.work/reviews-200-night-dec16.txt`, tracked copy `log_pr/reviews-200-night-dec16.txt`. Start: 11 unopened, 10,462 awaiting review, 4 retries. Current queue: 26 unopened, 10,427 awaiting review, 0 retries. V234 and V235 added ReadCommitted for queries and language apps independently of environment region. Next: eligible pending queue. RequiredTestIsolation runtime 16, Width on pages runtime 4.4, and the Permissions Mock reference remain pending release verification.

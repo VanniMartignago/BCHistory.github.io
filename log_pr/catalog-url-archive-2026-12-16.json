@@ -1,0 +1,3136 @@
+[
+  {
+    "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/assisted-setup-helps-move-task-adjusting-item-costs-background",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Schedule item cost adjustment and posting with assisted setup",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/assisted-setup-helps-move-task-adjusting-item-costs-background"
+      }
+    ]
+  },
+  {
+    "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/inventory-documents--new-capability-adjust-inventory",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Adjust stock using inventory receipts and shipments",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/inventory-documents--new-capability-adjust-inventory"
+      }
+    ]
+  },
+  {
+    "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/look-up-business-central-contacts-within-teams",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Find Business Central contacts directly in Microsoft Teams",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/look-up-business-central-contacts-within-teams"
+      }
+    ]
+  },
+  {
+    "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/monitor-inventory-transaction-availability-lot-window",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Review inventory availability by lot",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/monitor-inventory-transaction-availability-lot-window"
+      }
+    ]
+  },
+  {
+    "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/partners-add-keys-indexes-base-tables-table-extension-tables",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Add keys to existing tables through AL table extensions",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/partners-add-keys-indexes-base-tables-table-extension-tables"
+      }
+    ]
+  },
+  {
+    "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/report-extensibility",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Extend reports with the AL report extension object",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/report-extensibility"
+      }
+    ]
+  },
+  {
+    "url": "https://docs.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/group-gl-vat-entries-posting-preview-easily-extend-posting-preview",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Group G/L and VAT entries in posting preview",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/group-gl-vat-entries-posting-preview-easily-extend-posting-preview"
+      }
+    ]
+  },
+  {
+    "url": "https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-features-w1",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Remove the standard Business Central API v1.0",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-features-w1#api-v10-for-business-central-removal"
+      },
+      {
+        "feature": "Remove legacy Excel reports from Business Manager and Accountant Role Centers",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-features-w1#excel-reports-on-the-business-manager-and-accountant-role-centers"
+      }
+    ]
+  },
+  {
+    "url": "https://download.microsoft.com/download/e/a/4/ea431db2-4e20-4aab-aeb5-d8f7646e46d0/2020RW1%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Show parts hidden on pages",
+        "field": "primarySource",
+        "url": "https://download.microsoft.com/download/e/a/4/ea431db2-4e20-4aab-aeb5-d8f7646e46d0/2020RW1%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf"
+      },
+      {
+        "feature": "Go to related records from list pages",
+        "field": "primarySource",
+        "url": "https://download.microsoft.com/download/e/a/4/ea431db2-4e20-4aab-aeb5-d8f7646e46d0/2020RW1%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf"
+      },
+      {
+        "feature": "Improve pages with multiple parts",
+        "field": "primarySource",
+        "url": "https://download.microsoft.com/download/e/a/4/ea431db2-4e20-4aab-aeb5-d8f7646e46d0/2020RW1%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf"
+      },
+      {
+        "feature": "Bookmark reports",
+        "field": "primarySource",
+        "url": "https://download.microsoft.com/download/e/a/4/ea431db2-4e20-4aab-aeb5-d8f7646e46d0/2020RW1%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf"
+      },
+      {
+        "feature": "Categorize data",
+        "field": "primarySource",
+        "url": "https://download.microsoft.com/download/e/a/4/ea431db2-4e20-4aab-aeb5-d8f7646e46d0/2020RW1%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf"
+      },
+      {
+        "feature": "Enter data more easily",
+        "field": "primarySource",
+        "url": "https://download.microsoft.com/download/e/a/4/ea431db2-4e20-4aab-aeb5-d8f7646e46d0/2020RW1%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf"
+      },
+      {
+        "feature": "Filter data and create views",
+        "field": "primarySource",
+        "url": "https://download.microsoft.com/download/e/a/4/ea431db2-4e20-4aab-aeb5-d8f7646e46d0/2020RW1%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf"
+      },
+      {
+        "feature": "Send the right documents to contacts",
+        "field": "primarySource",
+        "url": "https://download.microsoft.com/download/e/a/4/ea431db2-4e20-4aab-aeb5-d8f7646e46d0/2020RW1%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf"
+      },
+      {
+        "feature": "Receive more goods than ordered",
+        "field": "primarySource",
+        "url": "https://download.microsoft.com/download/e/a/4/ea431db2-4e20-4aab-aeb5-d8f7646e46d0/2020RW1%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf"
+      },
+      {
+        "feature": "Undo shipment or receipt lines for non-items",
+        "field": "primarySource",
+        "url": "https://download.microsoft.com/download/e/a/4/ea431db2-4e20-4aab-aeb5-d8f7646e46d0/2020RW1%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf"
+      },
+      {
+        "feature": "Manage permissions with deeper insight",
+        "field": "primarySource",
+        "url": "https://download.microsoft.com/download/e/a/4/ea431db2-4e20-4aab-aeb5-d8f7646e46d0/2020RW1%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf"
+      },
+      {
+        "feature": "View data sizes per table",
+        "field": "primarySource",
+        "url": "https://download.microsoft.com/download/e/a/4/ea431db2-4e20-4aab-aeb5-d8f7646e46d0/2020RW1%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf"
+      }
+    ]
+  },
+  {
+    "url": "https://download.microsoft.com/download/f/a/1/fa1c383b-cdc8-4053-baa1-86887b96a355/2021RW2%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Excel actions moved to Share menu",
+        "field": "primarySource",
+        "url": "https://download.microsoft.com/download/f/a/1/fa1c383b-cdc8-4053-baa1-86887b96a355/2021RW2%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf"
+      },
+      {
+        "feature": "Copy environment to sandbox",
+        "field": "primarySource",
+        "url": "https://download.microsoft.com/download/f/a/1/fa1c383b-cdc8-4053-baa1-86887b96a355/2021RW2%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf"
+      },
+      {
+        "feature": "Bulk couple Business Central and Dataverse records",
+        "field": "primarySource",
+        "url": "https://download.microsoft.com/download/f/a/1/fa1c383b-cdc8-4053-baa1-86887b96a355/2021RW2%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf"
+      },
+      {
+        "feature": "Snapshot debugger performance metrics",
+        "field": "primarySource",
+        "url": "https://download.microsoft.com/download/f/a/1/fa1c383b-cdc8-4053-baa1-86887b96a355/2021RW2%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/April19/dynamics365-business-central/focus",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Focus mode",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/April19/dynamics365-business-central/focus"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/April19/dynamics365-business-central/page-inspector",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Page inspection",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/April19/dynamics365-business-central/page-inspector"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/April19/dynamics365-business-central/quick-entry",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Quick Entry",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/April19/dynamics365-business-central/quick-entry"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/April19/dynamics365-business-central/scroll-improvements",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Improved list scrolling",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/April19/dynamics365-business-central/scroll-improvements"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/April19/dynamics365-business-central/tell-me-more",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Improved search",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/April19/dynamics365-business-central/tell-me-more"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Accessibility features for desktop users",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/"
+      },
+      {
+        "feature": "Refreshed experience on major desktop screens",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/"
+      },
+      {
+        "feature": "Business Central everywhere",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/"
+      },
+      {
+        "feature": "Combined mobile/companion app for Business Central",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/"
+      },
+      {
+        "feature": "Tenant administration for VARs",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/"
+      },
+      {
+        "feature": "Improved Visual Studio Code AL experience",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/"
+      },
+      {
+        "feature": "Localization apps and translation apps",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/"
+      },
+      {
+        "feature": "Intelligent edge for Dynamics GP, Dynamics SL, and Dynamics NAV",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/"
+      },
+      {
+        "feature": "Non-Inventory item type",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/"
+      },
+      {
+        "feature": "Improved report layouts",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/"
+      },
+      {
+        "feature": "Create Company assisted setup improvements",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/editablepermissionsets",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Permission sets are editable",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/editablepermissionsets"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/enhanced-power-bi-embed-experience",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Enhanced Power BI embed experience",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/enhanced-power-bi-embed-experience"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/high-productivity-user-experience",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Productivity features for desktop users",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/high-productivity-user-experience"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/late-payment-prediction",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Late payment predictions",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/late-payment-prediction"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/planned-features",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Monitor SQL Server deadlocks with file-based event targets",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/planned-features"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/simpler-workflows-across-business-areas",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Create payment journal lines from selected ledger entries",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/simpler-workflows-across-business-areas"
+      },
+      {
+        "feature": "Switch between simplified and standard journal views",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/simpler-workflows-across-business-areas"
+      },
+      {
+        "feature": "Warn about unreleased sales and purchase orders needed by the warehouse",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/simpler-workflows-across-business-areas"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/support-for-azure-sql-database-managed-instance",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Support for Azure SQL Database Managed Instance",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/business-applications-release-notes/october18/dynamics365-business-central/support-for-azure-sql-database-managed-instance"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics/s-e/365business/msdbcentralonprem20wave2_delta",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "OAuth 2.0 for Outlook add-in deployment",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics/s-e/365business/msdbcentralonprem20wave2_delta"
+      },
+      {
+        "feature": "Database and file capacity management",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics/s-e/365business/msdbcentralonprem20wave2_delta"
+      },
+      {
+        "feature": "Service-to-service authentication for Automation APIs",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics/s-e/365business/msdbcentralonprem20wave2_delta"
+      },
+      {
+        "feature": "Feature Management data update scheduling",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics/s-e/365business/msdbcentralonprem20wave2_delta"
+      },
+      {
+        "feature": "Faster low-level code calculation",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics/s-e/365business/msdbcentralonprem20wave2_delta"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2019wave2/dynamics365-business-central/add-name-2-field-customer-vendor-cards",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Add the Name 2 field to customer and vendor cards",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2019wave2/dynamics365-business-central/add-name-2-field-customer-vendor-cards"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2019wave2/dynamics365-business-central/include-job-information-archived-sales-purchase-documents",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Include job information in archived sales and purchase documents",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2019wave2/dynamics365-business-central/include-job-information-archived-sales-purchase-documents"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2019wave2/dynamics365-business-central/micr-fonts-business-central-online",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "MICR fonts available in Business Central online",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2019wave2/dynamics365-business-central/micr-fonts-business-central-online"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2019wave2/dynamics365-business-central/new-events-unblock-printer-extensions-business-central-online",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "New events to unblock printer extensions in Business Central online",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2019wave2/dynamics365-business-central/new-events-unblock-printer-extensions-business-central-online"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2019wave2/dynamics365-business-central/sign-in-attempt-telemetry-azure-application-insights-partners",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Sign-in attempt telemetry in Application Insights for partners",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2019wave2/dynamics365-business-central/sign-in-attempt-telemetry-azure-application-insights-partners"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2019wave2/dynamics365-business-central/skip-empty-lines-account-schedule-report",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Skip empty lines in the Account Schedule report",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2019wave2/dynamics365-business-central/skip-empty-lines-account-schedule-report"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2019wave2/dynamics365-business-central/use-vat-clauses-different-document-types",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Use VAT clauses on different document types",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2019wave2/dynamics365-business-central/use-vat-clauses-different-document-types"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2019wave2/dynamics365-business-central/view-item-availability-unit-measure",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "View item availability by unit of measure",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2019wave2/dynamics365-business-central/view-item-availability-unit-measure"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2019wave2/dynamics365-business-central/view-number-general-journal-lines",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "View the number of general journal lines",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2019wave2/dynamics365-business-central/view-number-general-journal-lines"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2019wave2/dynamics365-business-central/view-reference-external-document-no.-sales-documents",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "View customers' contact and document info on sales documents",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2019wave2/dynamics365-business-central/view-reference-external-document-no.-sales-documents"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/client-pageview-telemetry-application-insights-partners",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Client pageview telemetry in Application Insights for partners",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/client-pageview-telemetry-application-insights-partners"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/extension-lifecycle-telemetry-application-insights-partners",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Extension lifecycle telemetry in Application Insights for partners",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/extension-lifecycle-telemetry-application-insights-partners"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/improved-user-experience-to-keep-things-from-going-wrong",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Improved user experience to keep things from going wrong",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/improved-user-experience-to-keep-things-from-going-wrong"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/new-url-parameter-hides-web-client-header",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "New URL parameter hides web client header",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/new-url-parameter-hides-web-client-header"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/update-error-telemetry-application-insights-partners",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Update error telemetry in Application Insights for partners",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2020wave1/dynamics365-business-central/update-error-telemetry-application-insights-partners"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/payment-reconciliation-journal-improvements",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Apply payments to employee ledger entries in the payment reconciliation journal",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/payment-reconciliation-journal-improvements"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/restore-environments-point-time--general-availability",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Use advanced settings when restoring an environment to a point in time",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/restore-environments-point-time--general-availability"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/restrict-traffic-system-integrations-service-tags",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Restrict traffic on system integrations with service tags",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/restrict-traffic-system-integrations-service-tags"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-to-set-up-data-exchange-definitions",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Control the processing order of data exchange mappings",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-to-set-up-data-exchange-definitions"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-to-track-document-lines",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Document line tracking",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-to-track-document-lines"
+      },
+      {
+        "feature": "Document line tracking",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/across-how-to-track-document-lines"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/across-inspect-page",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Page inspection",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/across-inspect-page"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/across-log-changes",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Notify users of high-risk changes in selected setup fields",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/across-log-changes"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/across-store-document-attachments-externally",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "External storage support for document attachments",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/across-store-document-attachments-externally"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/across-work-with-excel?branch=open-excel-list-part",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Export any list part to Excel",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/across-work-with-excel?branch=open-excel-list-part#open-in-excel"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/ad-hoc-analysis-inventory",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Get item insights with advanced KPIs and Summary",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/ad-hoc-analysis-inventory#get-insights-into-item-data-with-advanced-kpis-and-summary"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/admin-common-data-service",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Use modern authentication to connect to Microsoft Dataverse and Dynamics 365 Sales",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/admin-common-data-service"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/admin-company-information",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Identify the company by a badge",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/admin-company-information#display-a-company-badge"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/admin-fabric",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Data mirroring to Microsoft Fabric",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/admin-fabric"
+      },
+      {
+        "feature": "Data mirroring to Microsoft Fabric",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/admin-fabric"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/admin-how-setup-email",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Current user support for the SMTP email connector",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/admin-how-setup-email#using-smtp"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/admin-job-queues-schedule-tasks",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Schedule background jobs and reports with a date formula",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/admin-job-queues-schedule-tasks"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/admin-set-up-data-sync",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Cross-environment Master Data Management",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/admin-set-up-data-sync"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/autofill-fields-with-copilot",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Use autofill with Copilot to suggest field values",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/autofill-fields-with-copilot"
+      },
+      {
+        "feature": "Search the web with Copilot Autofill",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/autofill-fields-with-copilot#about-web-search"
+      },
+      {
+        "feature": "Autofill fields from copied text with Auto paste",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/autofill-fields-with-copilot#autofill---auto-paste-use-ai-to-paste-into-forms-from-copied-text"
+      },
+      {
+        "feature": "Autofill fields from copied text with Auto paste",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/autofill-fields-with-copilot#autofill---auto-paste-use-ai-to-paste-into-forms-from-copied-text"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/bi-how-work-account-schedule",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Financial reporting replaces account schedules",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/bi-how-work-account-schedule"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/chat-with-copilot-legacy",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Chat with Copilot",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/chat-with-copilot-legacy"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/copilot-agents-region-language-availability",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Expand Copilot language availability",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/copilot-agents-region-language-availability"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/design-details-warehouse-management",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Receive more items than ordered with inventory put-away documents",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/design-details-warehouse-management"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/automation-apis-using-s2s-authentication",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Service-to-service authentication",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/automation-apis-using-s2s-authentication"
+      },
+      {
+        "feature": "Integrated session using Service-to-Service (S2S) authentication can now schedule tasks",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/automation-apis-using-s2s-authentication"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-dynamics-gp",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Migrate recurring purchase and sales lines from Dynamics GP",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-dynamics-gp#generating-recurring-purchase-lines"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-sl-overview",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Migrate to the cloud from Dynamics SL (general availability)",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-sl-overview"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migration-table-mapping",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Move custom fields to extensions during cloud migration",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migration-table-mapping"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/monitor-database-deadlocks",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Monitor SQL Server deadlocks with file-based event targets",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/monitor-database-deadlocks"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/onboarding-signupcontext",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Shopify prospects get a great first-run experience",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/onboarding-signupcontext"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/onboarding-telemetry",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Measure onboarding time of customers, apps and features",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/onboarding-telemetry"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/outlook-addins-setup-naa-modification",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Nested App Authentication for the Outlook add-in",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/outlook-addins-setup-naa-modification"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-company-lifecycle-trace",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Company lifecycle telemetry in Application Insights for partners",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-company-lifecycle-trace"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-configuration-package-trace",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Signal from application packages lifecycle added to Application Insights Telemetry for partners",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-configuration-package-trace"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-extension-lifecycle-trace",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Extension lifecycle telemetry in Application Insights for partners",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-extension-lifecycle-trace"
+      },
+      {
+        "feature": "Extension lifecycle telemetry in Application Insights for ISVs",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-extension-lifecycle-trace"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-field-monitoring-trace",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Signal from the sensitive field audit feature added to Application Insights telemetry for partners",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-field-monitoring-trace"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-job-queue-lifecycle-trace",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Signal from job queue execution added to Application Insights telemetry for partners",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-job-queue-lifecycle-trace"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/tenant-admin-center-backup-restore",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Restoring an Environment in the Admin Center",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/tenant-admin-center-backup-restore"
+      },
+      {
+        "feature": "Restore deleted environments",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/tenant-admin-center-backup-restore"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/tenant-admin-center-capacity",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Business Central Database capacity changes (as of July 1, 2021)",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/tenant-admin-center-capacity#storage"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/tenant-admin-center-manage-apps",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Installing Marketplace apps updates in the Business Central administration center",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/tenant-admin-center-manage-apps"
+      },
+      {
+        "feature": "Automatically update Marketplace apps with minor updates",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/tenant-admin-center-manage-apps"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/tenant-admin-center-update-management",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Manage environment updates more flexibly",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/tenant-admin-center-update-management"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/ai/mcp-overview",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Create agentic experiences with enhanced MCP server (now from Visual Studio Code and other MCP-compliant clients)",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/ai/mcp-overview"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/api-sustainability/sustainability-api",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Enable sustainability features for integrations with APIs (general availability)",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/api-sustainability/sustainability-api"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/compliance/apptest-countries-and-translations",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "New countries/regions added to the list of supported countries/regions",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/compliance/apptest-countries-and-translations"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/configure-help",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Remove the legacy on-premises Help Server component",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/configure-help"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/licensing",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Users with the device license can now set up jobs to run as scheduled tasks in the job queue of Business Central",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/licensing#device-user-features-and-limitations"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/system-requirement-business-central",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Support for Azure SQL Database Managed Instance",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/system-requirement-business-central"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-15",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Cancel issued reminders and finance charge memos",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-15"
+      },
+      {
+        "feature": "Copy line descriptions to G/L entries when posting",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-15"
+      },
+      {
+        "feature": "Copy documents when some lines are blocked",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-15"
+      },
+      {
+        "feature": "Add links to navigation menu",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-15"
+      },
+      {
+        "feature": "Resize columns with fewer clicks",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-15"
+      },
+      {
+        "feature": "Filter option fields by multiple values",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-15"
+      },
+      {
+        "feature": "Save and personalize list views",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-15"
+      },
+      {
+        "feature": "Enhancements to Excel integration",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-15"
+      },
+      {
+        "feature": "Filter information in reports",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-15"
+      },
+      {
+        "feature": "Multitasking across multiple pages",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-15"
+      },
+      {
+        "feature": "Customize a user profile without code",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-15"
+      },
+      {
+        "feature": "AL-only application platform",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-15"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-18",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Automatic item tracking cards",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-18"
+      },
+      {
+        "feature": "Bank reconciliation improvements",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-18"
+      },
+      {
+        "feature": "Define lot sizes for production stages",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-18"
+      },
+      {
+        "feature": "Navigate from non-editable fields to related records",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-18"
+      },
+      {
+        "feature": "Double-click records in lists",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-18"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-21",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Run app setup from Extension Management",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-21"
+      },
+      {
+        "feature": "Shopify connector improvements",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-21"
+      },
+      {
+        "feature": "Excel reporting improvements",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-21"
+      },
+      {
+        "feature": "Improved Microsoft 365 collaboration",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-21"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-actionable-errors",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Use actions to go to or fix errors inline",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-actionable-errors"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-al-extension-configuration",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Download symbols from NuGet feed",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-al-extension-configuration"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-app-resources",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Share packaged resources between apps",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-app-resources#sharing-resources-with-other-apps"
+      },
+      {
+        "feature": "Share packaged resources between apps",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-app-resources"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-code-spaces-al",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Use the AL Language extension for Linux in preview",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-code-spaces-al"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-connect-apps-tips",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Process OData batch requests as a transaction",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-connect-apps-tips#odata-transactional-batch-requests"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-data-transfer",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Transfer data in bulk in AL upgrade code",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-data-transfer"
+      },
+      {
+        "feature": "Transfer data in bulk in AL upgrade code",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-data-transfer"
+      },
+      {
+        "feature": "Copying the SystemID and data audit fields using CopyRows",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-data-transfer#copy-rows"
+      },
+      {
+        "feature": "Copy SystemId and data audit fields with DataTransfer.CopyRows",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-data-transfer"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-httpclient",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Get more secure outgoing HTTP calls by default",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-httpclient#anti-ssrf-validation-for-al-httpclient"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-invoice-posting-example",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Extend G/L entry aggregations when posting invoices",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-invoice-posting-example"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-json-files",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Reuse launch configurations across workspace projects",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-json-files#global-and-workspace-launch-configuration"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-json-launch-file",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Use environmentType and environmentName launch.json properties instead of obsoleted sandboxName",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-json-launch-file"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-namespaces-structure",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Run AL objects and open record references using fully qualified names",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-namespaces-structure#running-objects-by-fully-qualified-name"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-snapshot-debugging",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Symbols can be downloaded with a snapshot initialize launch.json configuration, using above environment properties",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-snapshot-debugging#download-symbols-on-the-snapshot-debugger-endpoint"
+      },
+      {
+        "feature": "Snapshot Debugging",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-snapshot-debugging"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/security/security-online",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Allow customers to consent to Microsoft Support data access",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/security/security-online"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-features-w1",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Remove the standard Business Central API v1.0",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-features-w1#api-v10-for-business-central-removal"
+      },
+      {
+        "feature": "Remove legacy Excel reports from Business Manager and Accountant Role Centers",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-features-w1#excel-reports-on-the-business-manager-and-accountant-role-centers"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/upgrading-cumulative-update",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Germany — ELSTER VAT Localization extension",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/upgrading-cumulative-update"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/expense-management/expense-agent-configuration-page",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Assign projects to expenses in Expense Agent",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/expense-management/expense-agent-configuration-page"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/finance-how-setup-report-intrastat",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Netherlands — Add Partner VAT ID and country of origin to Intrastat reporting",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/finance-how-setup-report-intrastat"
+      },
+      {
+        "feature": "W1 — Configure the Intrastat checklist",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/finance-how-setup-report-intrastat"
+      },
+      {
+        "feature": "EU countries/regions — Add 2022 Intrastat reporting data",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/finance-how-setup-report-intrastat"
+      },
+      {
+        "feature": "Germany — Use XML instead of ASCII for Intrastat files",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/finance-how-setup-report-intrastat"
+      },
+      {
+        "feature": "Automate country of origin listed for item tracking code in Intrastat reporting (general availability)",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/finance-how-setup-report-intrastat#automate-the-process-of-inheriting-the-country-of-origin-for-items"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/finance-how-specify-posting-periods",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Use date formulas to control allowed posting periods",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/finance-how-specify-posting-periods#dynamically-calculate-posting-periods"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/finance-setup-nondeductible-vat",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Spain — Use non-deductible and partly deductible VAT in SII reporting",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/finance-setup-nondeductible-vat"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/finance-setup-vat",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "VAT posting in General Ledger setup",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/finance-setup-vat"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/inventory-how-to-reserve-items",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Suggest the next step for sales and production orders",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/inventory-how-to-reserve-items#reserve-items-in-bulk"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/australia/australia-local-functionality",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Australia - Taxable payments annual report",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/australia/australia-local-functionality"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/belgium/how-to-import-coda-statements",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Belgium — Recognize IBANs in CODA statement imports",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/belgium/how-to-import-coda-statements"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/denmark/how-to-nemhandel-register",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Denmark — Notify companies to register with NemHandel",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/denmark/how-to-nemhandel-register"
+      },
+      {
+        "feature": "Denmark — Block deletion of companies registered with NemHandel",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/denmark/how-to-nemhandel-register"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/germany/germany-einvoicing",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Use e-invoice formats for service invoices in Germany",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/germany/germany-einvoicing"
+      },
+      {
+        "feature": "Germany — Support the German Peppol BIS 3 e-invoice format",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/germany/germany-einvoicing"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/germany/how-to-export-data-for-a-digital-audit",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Germany — Export GDPdU and GoBD audit files in UTF-8",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/germany/how-to-export-data-for-a-digital-audit"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/norway/norwegian-vat-reporting",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Norway — Submit the new electronic VAT return",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/norway/norwegian-vat-reporting"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/norway/ui-extensions-setup-and-generate-saf-t-files-no",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Norway — Export Standard Audit Files for Tax (SAF-T)",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/norway/ui-extensions-setup-and-generate-saf-t-files-no"
+      },
+      {
+        "feature": "Norway — Check data for SAF-T exports",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/norway/ui-extensions-setup-and-generate-saf-t-files-no"
+      },
+      {
+        "feature": "Norway — Include currency information in SAF-T general ledger exports",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/norway/ui-extensions-setup-and-generate-saf-t-files-no"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/spain/calculating-due-dates",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Spain — Add invoice counts and amounts to the Vendor - Overdue Payments report",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/spain/calculating-due-dates#overdue-payments"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/switzerland/ui-extensions-qr-bill-management",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Switzerland — Enter an amount for Swiss QR bills without a total",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/switzerland/ui-extensions-qr-bill-management"
+      },
+      {
+        "feature": "Switzerland — QR-Bill management",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/switzerland/ui-extensions-qr-bill-management"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/unitedkingdom/making-tax-digital-submit-vat-return",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "United Kingdom — Submit VAT returns through Making Tax Digital",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/unitedkingdom/making-tax-digital-submit-vat-return"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/unitedkingdom/united-kingdom-local-functionality",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "United Kingdom - Resubmit a VAT return",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/unitedkingdom/united-kingdom-local-functionality"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/unitedstates/tax-1099-changes",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "United States — Apply the December 2021 Form 1099 format changes",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/unitedstates/tax-1099-changes"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/unitedstates/united-states-local-functionality",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "United States - EFT improvements",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/unitedstates/united-states-local-functionality"
+      },
+      {
+        "feature": "United States - Tax improvements",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/unitedstates/united-states-local-functionality"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/map-edocuments-with-copilot",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "E-document matching assistance with Copilot",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/map-edocuments-with-copilot"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent-setup",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Try Payables Agent with 50 invoices at no charge",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent-setup#try-payables-agent-with-free-trial-mode"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/production-about-planning-functionality",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Choose planning behavior for items without SKUs at a location",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/production-about-planning-functionality##missing-sku-planning-policy"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-apply-payments-auto-reconcile-bank-accounts",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Apply payments to employee ledger entries in the payment reconciliation journal",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-apply-payments-auto-reconcile-bank-accounts"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-work-standard-lines",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Auto-insert recurring sales and purchase lines",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-work-standard-lines"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Expand Sales Order Agent capabilities and availability",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent"
+      },
+      {
+        "feature": "Skip inline attachments when processing Sales Order Agent emails",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/save-business-contacts-to-outlook",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Stay in flow of work with updated Outlook integration",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/save-business-contacts-to-outlook"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/shopify/get-started",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Shopify Connector",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/shopify/get-started"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/shopify/synchronize-customers",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Use renamed customer templates and fulfillments",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/shopify/synchronize-customers"
+      },
+      {
+        "feature": "Use Shopify B2B features on more plans",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/shopify/synchronize-customers#b2b-companies"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/shopify/synchronize-orders",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Create sales invoices from orders automatically, and use new ways to view orders",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/shopify/synchronize-orders"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/subcontract-order",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Use subcontracting capabilities in production processes",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/subcontract-order"
+      },
+      {
+        "feature": "Carry subcontracting instructions into purchase orders",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/subcontract-order#review-comments-for-subcontracting-orders"
+      },
+      {
+        "feature": "Use inventory put-aways and picks for subcontracting",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/subcontract-order#receive-subcontracting-output-with-an-inventory-put-away"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/ui-enter-data",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Quick Entry",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/ui-enter-data"
+      },
+      {
+        "feature": "Focus mode",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/ui-enter-data"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/ui-how-users-permissions",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Permission sets are editable",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/ui-how-users-permissions"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/ui-personalization-user",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Personalize actions on your Role Center",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/ui-personalization-user"
+      },
+      {
+        "feature": "Mark fields as read-only when customizing UI",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/ui-personalization-user"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/ui-work-general-journals",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Copy Links when posting general journals",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/ui-work-general-journals"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/block-item-variants",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Block item variants for sales and purchasing",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/block-item-variants"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/choose-between-more-sampling-intervals-snapshot-in-client-profiling",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Choose more sampling intervals for AL profiling",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/choose-between-more-sampling-intervals-snapshot-in-client-profiling"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/configure-right-level-handling-different-warehouse-operations",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Configure handling for different warehouse operations",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/configure-right-level-handling-different-warehouse-operations"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/data-loads-faster-server",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Store table extension fields in a single companion table",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/data-loads-faster-server"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/delete-data-uninstalled-extensions-as-admin",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Delete orphaned data from uninstalled extensions",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/delete-data-uninstalled-extensions-as-admin"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/find-all-references-now-works-triggers-system-methods-trigger-events",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Find AL references to triggers, system methods and trigger events",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/find-all-references-now-works-triggers-system-methods-trigger-events"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/generate-customer-statement-only-open-entries",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Generate customer statements with open entries only",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/generate-customer-statement-only-open-entries"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/get-inlay-hints-source-editor-al-method-parameters-return-types",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Show AL method parameter and return type inlay hints",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/get-inlay-hints-source-editor-al-method-parameters-return-types"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/get-intellisense-adding-variables-visual-studio-code-al-debugger-console",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Get IntelliSense for variables in the AL debugger console",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/get-intellisense-adding-variables-visual-studio-code-al-debugger-console"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/improved-processes-inventory-counts-adjustments",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Improve inventory count and adjustment workflows",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/improved-processes-inventory-counts-adjustments"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/navigate-easier-between-order-receipt-invoice-documents",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Navigate between orders, receipts, and invoices from quantity fields",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/navigate-easier-between-order-receipt-invoice-documents"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/print-scan-barcodes",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Print and scan barcodes in Business Central",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/print-scan-barcodes"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/receive-more-items-than-ordered-using-inventory-put-away-documents",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Receive more items than ordered with inventory put-away documents",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/receive-more-items-than-ordered-using-inventory-put-away-documents"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/set-default-folder-location-new-al-projects",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Set the default folder for new AL projects",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/set-default-folder-location-new-al-projects"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/share-data-analysis-co-worker",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Share a data analysis view with a coworker",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/share-data-analysis-co-worker"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/add-table-field-mappings-existing-integration-tables",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Add table and field mappings to existing Dataverse integration tables",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/add-table-field-mappings-existing-integration-tables"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/allow-customers-consent-support-accessing-their-data",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Allow customers to consent to Microsoft Support data access",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/allow-customers-consent-support-accessing-their-data"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/analyze-telemetry-events-across-browser-server-session-or-user",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Analyze telemetry events across browser, server, session, or user",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/analyze-telemetry-events-across-browser-server-session-or-user"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/archive-projects",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Archive and restore projects",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/archive-projects"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/automate-reminders-process-collections",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Automate reminders and collections",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/automate-reminders-process-collections"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/block-item-item-variant-or-service-item-being-used-service-management-transactions",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Block items, variants, and service items in service transactions",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/block-item-item-variant-or-service-item-being-used-service-management-transactions"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/create-projects-that-be-invoiced-multiple-customers",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Invoice project tasks to multiple customers",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/create-projects-that-be-invoiced-multiple-customers"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/define-default-location-project-or-project-phase",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Set a default location for a project or project task",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/define-default-location-project-or-project-phase"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/define-extension-objects-same-app-as-their-base-object",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Define extension objects in the same app as their base objects",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/define-extension-objects-same-app-as-their-base-object"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/define-service-invoice-posting-policy-various-users",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Set service invoice posting policies by user",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/define-service-invoice-posting-policy-various-users"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/define-tooltips-table-fields",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Define field tooltips at the table level",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/define-tooltips-table-fields"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/ensure-accurate-inventory-valuation-controlling-cost-adjustment",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Control and monitor inventory cost adjustment",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/ensure-accurate-inventory-valuation-controlling-cost-adjustment"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/get-insights-faster-copilot-generated-analysis-tabs",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Generate analysis tabs with Copilot",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/get-insights-faster-copilot-generated-analysis-tabs"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/get-more-productive-while-approving-time-sheets",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Approve multiple time sheet lines",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/get-more-productive-while-approving-time-sheets"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/get-more-productive-while-entering-time-sheets",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Enter time sheets more productively",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/get-more-productive-while-entering-time-sheets"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/invoice-customer-multiple-projects",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Improved project invoicing",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/invoice-customer-multiple-projects"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/learn-more-about-fields-copilot",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Ask Copilot to explain a field",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/learn-more-about-fields-copilot"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/manage-document-attachments-service-items-documents",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Attach documents to service records",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/manage-document-attachments-service-items-documents"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/manage-work-orders-field-service-invoice-them-business-central",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Manage Field Service work orders and invoice them in Business Central",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/manage-work-orders-field-service-invoice-them-business-central"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-in-client-page-scripting-tool-acceptance-testing",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Record and replay page scripts for acceptance testing",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-in-client-page-scripting-tool-acceptance-testing"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-new-excel-layouts-35-selected-reports",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Use Excel layouts for selected reports",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-new-excel-layouts-35-selected-reports"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-new-rolecenter-collection-management",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Use the collection management Role Center",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-new-rolecenter-collection-management"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-standard-terminology-project-management",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Use standard project management terminology",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-standard-terminology-project-management"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave2/smb/dynamics365-business-central/encrypt-data-at-rest-customer-managed-encryption-key",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Encrypt data at rest with a customer-managed encryption key",
+        "field": "primarySource",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave2/smb/dynamics365-business-central/encrypt-data-at-rest-customer-managed-encryption-key"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-au/topic/cumulative-update-37-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-build-14-38-48967-platform-build-14-0-48964-683d9a4b-65c0-4681-a1b5-837cba4fa886",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Belgium — Use extended text on VAT clauses",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-au/topic/cumulative-update-37-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-build-14-38-48967-platform-build-14-0-48964-683d9a4b-65c0-4681-a1b5-837cba4fa886"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2019/06/cumulative-update-07-for-microsoft-dynamics-365-business-central-on-premises-application-build-31809",
+    "previousStatus": "retry",
+    "previousScanDate": "2026-11-21",
+    "references": [
+      {
+        "feature": "Italy — Export self-billing sales invoices as XML",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2019/06/cumulative-update-07-for-microsoft-dynamics-365-business-central-on-premises-application-build-31809"
+      },
+      {
+        "feature": "Use a date formula for the VAT report reminder",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2019/06/cumulative-update-07-for-microsoft-dynamics-365-business-central-on-premises-application-build-31809"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2019/08/cumulative-update-10-for-microsoft-dynamics-365-business-central-on-premises-application-build-34590",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Norway — Structure KID references in SEPA credit transfers",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2019/08/cumulative-update-10-for-microsoft-dynamics-365-business-central-on-premises-application-build-34590"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2019/11/cumulative-update-02-for-microsoft-dynamics-365-business-central-on-premises-build-26556",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Norway — Support EHF 3.0 electronic invoices",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2019/11/cumulative-update-02-for-microsoft-dynamics-365-business-central-on-premises-build-26556"
+      },
+      {
+        "feature": "United Kingdom — Submit VAT returns through Making Tax Digital",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2019/11/cumulative-update-02-for-microsoft-dynamics-365-business-central-on-premises-build-26556"
+      },
+      {
+        "feature": "Belgium — Use the 2019 Intrastat reporting format",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2019/11/cumulative-update-02-for-microsoft-dynamics-365-business-central-on-premises-build-26556"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2019/11/cumulative-update-06-for-microsoft-dynamics-365-business-central-on-premises-application-build-29777",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Italy — Support attachments in FatturaPA invoice XML",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2019/11/cumulative-update-06-for-microsoft-dynamics-365-business-central-on-premises-application-build-29777"
+      },
+      {
+        "feature": "Russia — Support the 20% VAT rate in the VAT Ledger",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2019/11/cumulative-update-06-for-microsoft-dynamics-365-business-central-on-premises-application-build-29777"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2019/11/cumulative-update-13-for-microsoft-dynamics-365-business-central-on-premises-application-build-37622",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Mexico — Generate third-party VAT declarations with DIOT",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2019/11/cumulative-update-13-for-microsoft-dynamics-365-business-central-on-premises-application-build-37622"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/01/cumulative-update-15-for-microsoft-dynamics-365-business-central-october-18-on-premises-application",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Germany — Export GDPdU and GoBD audit files in UTF-8",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/01/cumulative-update-15-for-microsoft-dynamics-365-business-central-october-18-on-premises-application"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/04/cumulative-update-03-for-microsoft-dynamics-365-business-central-on-premises-application-build-27233",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Belgium — Recognize IBANs in CODA statement imports",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/04/cumulative-update-03-for-microsoft-dynamics-365-business-central-on-premises-application-build-27233"
+      },
+      {
+        "feature": "Netherlands — Use the 2019 VAT taxonomy for Digipoort",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/04/cumulative-update-03-for-microsoft-dynamics-365-business-central-on-premises-application-build-27233"
+      },
+      {
+        "feature": "DACH — Print or export the VIES declaration with dedicated reports",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/04/cumulative-update-03-for-microsoft-dynamics-365-business-central-on-premises-application-build-27233"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/04/cumulative-update-08-for-microsoft-dynamics-365-business-central-on-premises-application-build-32990",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Support an additional reporting currency on VAT returns",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/04/cumulative-update-08-for-microsoft-dynamics-365-business-central-on-premises-application-build-32990"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-02-for-microsoft-dynamics-365-business-central-spring-2019-update-on-premises-appl",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Set default Intrastat transaction types for service documents",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-02-for-microsoft-dynamics-365-business-central-spring-2019-update-on-premises-appl"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-04-for-microsoft-dynamics-365-business-central-spring-2019-update-on-premises-appl",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Norway — Export Standard Audit Files for Tax (SAF-T)",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-04-for-microsoft-dynamics-365-business-central-spring-2019-update-on-premises-appl"
+      },
+      {
+        "feature": "North America — Include substitution references in Mexico CFDI invoice XML",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-04-for-microsoft-dynamics-365-business-central-spring-2019-update-on-premises-appl"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-07-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Italy — Filter the VAT report by VAT business posting group",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-07-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      },
+      {
+        "feature": "Norway — Print KID payment references on sales documents",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-07-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      },
+      {
+        "feature": "Norway — Print the KID number on sales documents",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-07-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-09-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Allow different currencies for non-euro SEPA payments",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-09-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      },
+      {
+        "feature": "North America — Add CFDI relations to credit memos",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-09-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      },
+      {
+        "feature": "Netherlands — Use the NT14 schema for electronic tax declarations",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-09-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      },
+      {
+        "feature": "North America — Include zero-rate VAT details in CFDI invoice XML",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-09-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-13-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Italy — Support Fattura document types in electronic invoicing",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-13-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      },
+      {
+        "feature": "Norway — Check data for SAF-T exports",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-13-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      },
+      {
+        "feature": "Italy — Distribute non-taxable amounts in withholding tax",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-13-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-14-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Control the processing order of data exchange mappings",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-14-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-16-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Netherlands — Preview ICP declaration XML before submission",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-16-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      },
+      {
+        "feature": "Norway — Improve SAF-T processing performance",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/cumulative-update-16-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2021/01/cumulative-update-19-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Record an EORI number in Company Information",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2021/01/cumulative-update-19-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      },
+      {
+        "feature": "Include partner tax identification numbers in Intrastat reports",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2021/01/cumulative-update-19-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      },
+      {
+        "feature": "Italy — Set Fattura document types in VAT Posting Setup",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2021/01/cumulative-update-19-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2022/04/cumulative-update-35-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Denmark — Include the country code in Intrastat VAT registration numbers",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2022/04/cumulative-update-35-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      },
+      {
+        "feature": "Norway — Add free text to VAT return lines",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2022/04/cumulative-update-35-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      },
+      {
+        "feature": "Spain — Choose the operation date used in SII invoice XML",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2022/04/cumulative-update-35-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/09/cumulative-update-24-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Norway — Include currency information in SAF-T general ledger exports",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/09/cumulative-update-24-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      },
+      {
+        "feature": "United Kingdom — Configure fraud prevention headers for Making Tax Digital",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/09/cumulative-update-24-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/help/4470115",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Named-user licensing scenarios in cumulative update 01",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/help/4470115"
+      }
+    ]
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/bank-reconciliation-with-copilot",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Bank reconciliation with Copilot",
+        "field": "officialDocumentation",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/bank-reconciliation-with-copilot"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2021/01/cumulative-update-20-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Netherlands — Use the NT15 schema for electronic tax declarations",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2021/01/cumulative-update-20-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/09/cumulative-update-21-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Germany — Support additional ciphers in preliminary VAT returns",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/09/cumulative-update-21-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/09/cumulative-update-22-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Spain — Report goods and services together in SII foreign-customer documents",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/09/cumulative-update-22-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      },
+      {
+        "feature": "Import label and presentation linkbases from newer XBRL taxonomies",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/09/cumulative-update-22-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/09/update-15-15-for-microsoft-dynamics-365-business-central-2019-release-wave-2-application-build-15-15",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Improve Sync-NavApp upgrades for environments with many companies",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/09/update-15-15-for-microsoft-dynamics-365-business-central-2019-release-wave-2-application-build-15-15"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/09/update-16-10-for-microsoft-dynamics-365-business-central-2020-release-wave-1-application-build-16-10",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Improve Sync-NavTenant upgrades for environments with many companies",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/09/update-16-10-for-microsoft-dynamics-365-business-central-2020-release-wave-1-application-build-16-10"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/09/update-16-12-for-microsoft-dynamics-365-business-central-2020-release-wave-1-application-build-16-12",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Sync extensions with the CommitPerTable option in Sync-NavApp",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/09/update-16-12-for-microsoft-dynamics-365-business-central-2020-release-wave-1-application-build-16-12"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/09/update-17-6-for-microsoft-dynamics-365-business-central-2020-release-wave-2-application-build-17-6-2",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Import and export configuration packages with special characters in field names",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/09/update-17-6-for-microsoft-dynamics-365-business-central-2020-release-wave-2-application-build-17-6-2"
+      },
+      {
+        "feature": "Reclaim memory allocated by memory streams",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/09/update-17-6-for-microsoft-dynamics-365-business-central-2020-release-wave-2-application-build-17-6-2"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2021/06/cumulative-update-25-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Italy — Reuse the external document number across fiscal years",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2021/06/cumulative-update-25-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2021/07/cumulative-update-26-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Great Britain — Send Making Tax Digital fraud prevention headers automatically",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2021/07/cumulative-update-26-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2021/08/cumulative-update-27-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "North America — Preserve retention on copied corrective sales documents",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2021/08/cumulative-update-27-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2022/10/cumulative-update-41-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Belgium — Show vendor names in the EB Payment Journal",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2022/10/cumulative-update-41-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2023/02/cumulative-update-45-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Belgium — Use version 9 of the Intervat declaration",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2023/02/cumulative-update-45-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2023/04/cumulative-update-47-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "France — Improve Tax Audit job queue processing",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2023/04/cumulative-update-47-for-microsoft-dynamics-365-business-central-april-19-on-premises-application-bu"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/update-15-7-for-microsoft-dynamics-365-business-central-2019-release-wave-2-application-build-15-7-4",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Italy — Show Activity Code fields",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/update-15-7-for-microsoft-dynamics-365-business-central-2019-release-wave-2-application-build-15-7-4"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/update-15-3-for-microsoft-dynamics-365-business-central-2019-release-wave-2-application-build-15-3-4",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Norway — Improve EHF Billing 3.0 for finance charge memos and reminders",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/09/update-15-3-for-microsoft-dynamics-365-business-central-2019-release-wave-2-application-build-15-3-4"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/11/update-16-7-for-microsoft-dynamics-365-business-central-2020-release-wave-1-application-build-16-7-1",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Improve telemetry for directory creation failures",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2020/11/update-16-7-for-microsoft-dynamics-365-business-central-2020-release-wave-1-application-build-16-7-1"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2022/10/update-20-7-for-microsoft-dynamics-365-business-central-on-premises-2022-release-wave-1-application",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Inspect global variables faster in the debugger",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2022/10/update-20-7-for-microsoft-dynamics-365-business-central-on-premises-2022-release-wave-1-application"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2022/11/update-21-2-for-microsoft-dynamics-365-business-central-on-premises-2022-release-wave-2-application",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Improve SQL connection authentication performance in Business Central online",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2022/11/update-21-2-for-microsoft-dynamics-365-business-central-on-premises-2022-release-wave-2-application"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2023/08/update-22-5-for-microsoft-dynamics-365-business-central-2023-release-wave-1-application-build-22-5-6",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Improve Copilot performance",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2023/08/update-22-5-for-microsoft-dynamics-365-business-central-2023-release-wave-1-application-build-22-5-6"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2023/07/update-22-4-for-microsoft-dynamics-365-business-central-2023-release-wave-1-application-build-22-4-5",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Set dimension codes when inserting dimension values through web services",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2023/07/update-22-4-for-microsoft-dynamics-365-business-central-2023-release-wave-1-application-build-22-4-5"
+      },
+      {
+        "feature": "Improve memory allocation during server startup",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2023/07/update-22-4-for-microsoft-dynamics-365-business-central-2023-release-wave-1-application-build-22-4-5"
+      },
+      {
+        "feature": "Improve thread allocation for web service endpoints",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2023/07/update-22-4-for-microsoft-dynamics-365-business-central-2023-release-wave-1-application-build-22-4-5"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2022/10/update-21-1-for-microsoft-dynamics-365-business-central-on-premises-2022-release-wave-2-application",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Use Sticky Scroll in the AL editor",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2022/10/update-21-1-for-microsoft-dynamics-365-business-central-on-premises-2022-release-wave-2-application"
+      },
+      {
+        "feature": "Go to definition from the AL Rec keyword",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2022/10/update-21-1-for-microsoft-dynamics-365-business-central-on-premises-2022-release-wave-2-application"
+      }
+    ]
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2023/01/update-21-4-for-microsoft-dynamics-365-business-central-on-premises-2022-release-wave-2-application",
+    "previousStatus": "retry",
+    "previousScanDate": null,
+    "references": [
+      {
+        "feature": "Include ClientType in telemetry event RT0019",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2023/01/update-21-4-for-microsoft-dynamics-365-business-central-on-premises-2022-release-wave-2-application"
+      },
+      {
+        "feature": "Include SQL row and statement metrics in telemetry event RT0018",
+        "field": "primarySource",
+        "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2023/01/update-21-4-for-microsoft-dynamics-365-business-central-on-premises-2022-release-wave-2-application"
+      }
+    ]
+  }
+]
