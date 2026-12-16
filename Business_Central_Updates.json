@@ -2736,6 +2736,25 @@
     "blogSource": "https://yzhums.com/1090/"
   },
   {
+    "majorVersion": "16",
+    "minorVersion": "16.0",
+    "releaseWave": "2020 release wave 1",
+    "productArea": "Application",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "Install multiple languages independently of environment region",
+    "description": "Install supported language apps from AppSource independently for each tenant environment, allowing users to work in a supported language regardless of the environment country or region. For on-premises, the language apps are included in the installation media.",
+    "changeType": "Enhancement",
+    "releaseStatus": "General availability",
+    "previewDate": "February 2020",
+    "gaDate": "April 2020",
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/multiple-languages",
+    "officialDocumentation": null,
+    "blogSource": "https://yzhums.com/406/"
+  },
+  {
     "majorVersion": "17",
     "minorVersion": "17.0",
     "releaseWave": "2020 release wave 2",
@@ -22303,6 +22322,25 @@
     "onPrem": null,
     "primarySource": null,
     "officialDocumentation": "https://learn.microsoft.com/en-us/dynamics365/business-central/finance-prepare-audit-pbc-checklist#business-roles-in-the-data-collection-process",
+    "blogSource": null
+  },
+  {
+    "majorVersion": "29",
+    "minorVersion": "29.0",
+    "releaseWave": "2026 release wave 2",
+    "productArea": "Development",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "Use ReadCommitted isolation for query data reads",
+    "description": "Set the ReadState property of an AL query to ReadCommitted to read committed data without guaranteeing that rows remain unchanged throughout the transaction. This setting applies to queries and is distinct from ReadIsolation on individual records.",
+    "changeType": "Enhancement",
+    "releaseStatus": null,
+    "previewDate": null,
+    "gaDate": null,
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-readstate-property",
+    "officialDocumentation": null,
     "blogSource": null
   }
 ]
