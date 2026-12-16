@@ -140899,11 +140899,11 @@
   },
   {
     "url": "https://www.kauffmann.nl/2015/04/07/read-server-settings-from-cal-code/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-15",
-    "status": "error",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.kauffmann.nl/2016/10/26/read-server-tenant-settings-from-cal-code/",
-    "httpStatus": 403,
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.kauffmann.nl/2016/10/26/read-server-tenant-settings-from-cal-code/ Second access succeeded; full article compared against catalog: Full 2015 article describes unsupported C/AL NAV 2013 R2/2015 server settings; no BC 13+ feature.",
+    "httpStatus": 200,
     "accessFailures": 1
   },
   {
@@ -141726,11 +141726,11 @@
   },
   {
     "url": "https://www.kauffmann.nl/2015/11/26/web-services-examples-part-1-the-basic-pattern/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-15",
-    "status": "error",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.kauffmann.nl/2016/10/24/web-services-example-7-call-nav-odata-web-services-part-1/",
-    "httpStatus": 403,
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.kauffmann.nl/2016/10/24/web-services-example-7-call-nav-odata-web-services-part-1/ Second access succeeded; full article compared against catalog: Full 2015 article describes REST calls using .NET HttpClient in C/AL NAV 2015; no BC 13+ feature.",
+    "httpStatus": 200,
     "accessFailures": 1
   },
   {
@@ -183329,20 +183329,20 @@
   {
     "url": "https://msdynamicsworld.com/story/microsoft-dynamics-partner-roundup-compensation-management-rebranding-client-services-hire",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-15",
-    "status": "error",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=67 Public excerpt screened on 2026-12-03. Full review remains queued.",
-    "httpStatus": 403,
-    "accessFailures": 1
+    "lastAttemptDate": "2026-12-16",
+    "status": "dead",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=67 Public excerpt screened on 2026-12-03. Full review remains queued. Second access returned HTTP 200 but full content requires membership; no content review was credited.",
+    "httpStatus": 200,
+    "accessFailures": 2
   },
   {
     "url": "https://msdynamicsworld.com/story/microsoft-dynamics-partner-roundup-aec-app-update-new-subsidiary-customer-data-isv-e-commerce",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-15",
-    "status": "error",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=67 Public excerpt screened on 2026-12-03. Full review remains queued.",
-    "httpStatus": 403,
-    "accessFailures": 1
+    "lastAttemptDate": "2026-12-16",
+    "status": "dead",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://msdynamicsworld.com/software-topics/business-central?page=67 Public excerpt screened on 2026-12-03. Full review remains queued. Second access returned HTTP 200 but full content requires membership; no content review was credited.",
+    "httpStatus": 200,
+    "accessFailures": 2
   },
   {
     "url": "https://msdynamicsworld.com/story/microsoft-dynamics-365-business-central-blogs-universal-code-initiative-library-apps-service",
@@ -260999,19 +260999,21 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-query-properties",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties"
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Full query-properties index reviewed; linked properties queued and compared against register.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-report-properties",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties"
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport properties index https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties Compared against catalog: Full supplemental report-properties index read; three new linked references queued.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-xmlport-properties",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-using-namespaces-with-xmlports",
@@ -261041,11 +261043,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/xmlport/xmlportinstance-breakunbound-method",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Discovered from Microsoft XMLport reference",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-textencoding-property"
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered from Microsoft XMLport reference Compared against catalog: Full BreakUnbound method reference read: exits an XMLport loop, runtime 1.0; no dated post-BC13 change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-textencoding-property",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-usetemporary-report-property",
@@ -261080,5 +261083,192 @@
     "scope": "Discovered from Microsoft XMLport reference Full page and linked references compared against catalog: TextEncoding option selects MSDOS, UTF8, UTF16 or Windows encodings; runtime 1.0; no dated post-BC13 feature.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-using-namespaces-with-xmlports",
     "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-dataitemlink-reports-property",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered from Microsoft report property reference https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-report-properties Full page compared with catalog: DataItemLink links report data items by matching fields, available from runtime 1.0; no dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-report-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-optionmembers-report-property",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered from Microsoft report property reference https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-report-properties Full page compared with catalog: OptionMembers defines report column option values, available from runtime 1.0; no dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-report-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-data-type",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from Microsoft report property reference https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-report-properties",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-report-properties"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-dataitemlink-query-property",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered from Microsoft report DataItemLink reference Full page compared with catalog: DataItemLink matches query fields and works with SqlJoinType; runtime 1.0, no dated post-BC13 change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-dataitemlink-reports-property",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-dataitemlinkreference-property",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered from Microsoft report DataItemLink reference Full page compared with catalog: DataItemLinkReference sets linked parent report data item, runtime 1.0; no dated post-BC13 change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-dataitemlink-reports-property",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/triggers-auto/reportdataitem/devenv-onpredataitem-reportdataitem-trigger",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered from Microsoft report DataItemLink reference Full page compared with catalog: OnPreDataItem trigger runs before processing report data item, runtime 1.0; no dated post-BC13 change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-dataitemlink-reports-property",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-query-links-joins",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from Microsoft query DataItemLink reference",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-dataitemlink-query-property"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-sqljointype-property",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered from Microsoft query DataItemLink reference Full SqlJoinType reference compared with catalog: five SQL join values documented from runtime 1.0; no dated post-BC13 change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-dataitemlink-query-property",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-query-filters",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from Microsoft query joins reference",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-query-links-joins"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-query-totals-grouping",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from Microsoft query joins reference",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-query-links-joins"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-columnfilter-property",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered from Microsoft query properties index Full page compared against catalog: ColumnFilter limits query results, runtime 1.0; no dated post-BC13 change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-query-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-dataitemtablefilter-property",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered from Microsoft query properties index Full page compared against catalog: DataItemTableFilter limits query source records, runtime 1.0; no dated post-BC13 change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-query-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-entitycaption-property",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from Microsoft query properties index",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-query-properties"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-entitycaptionml-property",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from Microsoft query properties index",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-query-properties"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-entitysetcaptionml-property",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from Microsoft query properties index",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-query-properties"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-helplink-property",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered from Microsoft query properties index Full page compared against catalog: HelpLink supplies a UI help link, runtime 1.0; no dated post-BC13 change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-query-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-orderby-property",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from Microsoft query properties index",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-query-properties"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-readstate-property",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered from Microsoft query properties index Full page compared against catalog: ReadState ReadCommitted is documented from runtime 18.0; official runtime mapping places runtime 18 in BC29. Added query-specific change in V234.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-query-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-reversesign-property",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered from Microsoft query properties index Full page compared against catalog: ReverseSign negates query column values, runtime 1.0; no dated post-BC13 change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-query-properties",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-query-overview",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from Microsoft ColumnFilter reference",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-columnfilter-property"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/query/queryinstance-setfilter-method",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from Microsoft ColumnFilter reference",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-columnfilter-property"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/query/queryinstance-setrange-method",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Discovered from Microsoft ColumnFilter reference",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-columnfilter-property"
   }
 ]
