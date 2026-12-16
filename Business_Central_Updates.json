@@ -2736,6 +2736,25 @@
     "blogSource": "https://yzhums.com/1090/"
   },
   {
+    "majorVersion": "16",
+    "minorVersion": "16.0",
+    "releaseWave": "2020 release wave 1",
+    "productArea": "Application",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "Install multiple languages independently of environment region",
+    "description": "Install supported language apps from AppSource independently for each tenant environment, allowing users to work in a supported language regardless of the environment country or region. For on-premises, the language apps are included in the installation media.",
+    "changeType": "Enhancement",
+    "releaseStatus": "General availability",
+    "previewDate": "February 2020",
+    "gaDate": "April 2020",
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/multiple-languages",
+    "officialDocumentation": null,
+    "blogSource": "https://yzhums.com/406/"
+  },
+  {
     "majorVersion": "17",
     "minorVersion": "17.0",
     "releaseWave": "2020 release wave 2",
