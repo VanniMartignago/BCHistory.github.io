@@ -2,7 +2,7 @@
 
 ## 2026-12-16 — Scheduled 200-URL batch (new run)
 
-- Baseline `2925c61ab36527e7411097755358c0df61a5d2e9`; 6 completed, 194 remaining. Ledger `log_pr/reviews-200-nightly-new.txt` (working copy `.work/nightly-dec17/reviews.txt`). Queue: 34 unopened, 10,202 awaiting review, 0 retries. Resume pending queue; TextConst runtime 15.1, FieldRef.CalcSum, Record.Copy and LockTable require version or change verification. V237 adds BC27 editable fields in profile customization; GA date is not inferred.
+- Baseline `2925c61ab36527e7411097755358c0df61a5d2e9`; 8 completed, 192 remaining. Ledger `log_pr/reviews-200-nightly-new.txt` (working copy `.work/nightly-dec17/reviews.txt`). Queue: 39 unopened, 10,200 awaiting review, 0 retries. Resume pending queue; TextConst runtime 15.1, FieldRef.CalcSum, Record.Copy and LockTable require version or change verification. V237 adds BC27 editable fields in profile customization; GA date is not inferred.
 
 ## 2026-12-16 — Compact review test (10 URLs)
 

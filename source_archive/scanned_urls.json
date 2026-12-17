@@ -68930,9 +68930,9 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/fieldref/fieldref-calcsum-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read; further feature/release comparison pending.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-al-database-methods-and-performance-on-server",
     "httpStatus": 200,
     "accessFailures": 1
@@ -68950,9 +68950,9 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-copy-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read; further feature/release comparison pending.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-al-database-methods-and-performance-on-server",
     "httpStatus": 200,
     "accessFailures": 1
@@ -69041,9 +69041,9 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-locktable-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read; further feature/release comparison pending.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-al-database-methods-and-performance-on-server",
     "httpStatus": 200,
     "accessFailures": 1
@@ -69101,9 +69101,9 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-getbysystemid-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read; further feature/release comparison pending.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-data-access",
     "httpStatus": 200,
     "accessFailures": 1
@@ -69951,9 +69951,9 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-saveas-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read; further feature/release comparison pending.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-reports-trace",
     "httpStatus": 200,
     "accessFailures": 1
@@ -76120,10 +76120,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-applicationarea-property",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Full reference compared with catalog: BC21 inheritance and BC22 refactoring code action already catalogued; remaining property guidance identifies no dated change.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/compliance/apptest-overview",
     "httpStatus": 200,
     "accessFailures": 1
@@ -76142,9 +76142,9 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-usagecategory-property",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read; further feature/release comparison pending.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/compliance/apptest-overview",
     "httpStatus": 200,
     "accessFailures": 1
@@ -76593,10 +76593,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-caption-property",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Full reference compared with catalog: Caption is a runtime 1.0 property; no dated BC13+ change in the reference.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/compliance/apptest-prefix-suffix",
     "httpStatus": 200,
     "accessFailures": 1
@@ -79535,9 +79535,9 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/dialog/dialog-open-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read; further feature/release comparison pending.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/ai-build-experience",
     "httpStatus": 200,
     "accessFailures": 1
@@ -106672,9 +106672,9 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-execute-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read; further feature/release comparison pending.",
     "linkedFrom": "https://yzhums.com/40072/",
     "httpStatus": 200,
     "accessFailures": 1
@@ -106702,9 +106702,9 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-runmodal-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read; further feature/release comparison pending.",
     "linkedFrom": "https://yzhums.com/40072/",
     "httpStatus": 200,
     "accessFailures": 1
@@ -254138,33 +254138,33 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textconst/textconst-toupper-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Content read; further feature/release comparison pending.",
     "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textconst/textconst-trim-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Content read; further feature/release comparison pending.",
     "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textconst/textconst-trimend-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Content read; further feature/release comparison pending.",
     "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textconst/textconst-trimstart-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Content read; further feature/release comparison pending.",
     "httpStatus": 200
   },
   {
@@ -261450,5 +261450,45 @@
     "lastAttemptDate": null,
     "scope": "Discovered from Microsoft AL method reference.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-clear-joker-method"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/session/session-applicationarea-method",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Discovered from Microsoft property reference.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-applicationarea-property"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/recordref/recordref-locktable-method",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Discovered from Microsoft reference during partial review.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-locktable-method"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/reportformat/reportformat-option",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Discovered from Microsoft reference during partial review.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-saveas-method"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/reportinstance-runmodal-method",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Discovered from Microsoft reference during partial review.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-runmodal-method"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/reportinstance-run-method",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Discovered from Microsoft reference during partial review.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-runmodal-method"
   }
 ]
