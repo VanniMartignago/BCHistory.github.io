@@ -55527,10 +55527,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-allowincustomizations-property",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-28",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Fully compared to catalog: BC23 field customization and BC27 editable fields; BC27 enhancement added in V237.",
     "linkedFrom": "https://duiliotacconi.com/2023/10/19/in-client-designer-strikes-back/",
     "httpStatus": 200,
     "accessFailures": 1
@@ -68969,10 +68969,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-deleteall-method",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Full reference compared to catalog: record-deleteall-method is runtime 1.0; no dated BC13+ addition or enhancement identified.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-al-database-methods-and-performance-on-server",
     "httpStatus": 200,
     "accessFailures": 1
@@ -69009,10 +69009,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-findset-method",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Full reference compared to catalog: record-findset-method is runtime 1.0; no dated BC13+ addition or enhancement identified.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-al-database-methods-and-performance-on-server",
     "httpStatus": 200,
     "accessFailures": 1,
@@ -78633,10 +78633,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/codeunit/codeunit-run-method",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Full reference compared to catalog: codeunit/codeunit-run-method documents runtime 1.0 and no dated BC13+ change.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-al-error-handling",
     "httpStatus": 200,
     "accessFailures": 1
@@ -106711,10 +106711,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-runrequestpage-method",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Full reference compared to catalog: RunRequestPage runtime 1.0; no dated BC13+ change.",
     "linkedFrom": "https://yzhums.com/40072/",
     "httpStatus": 200,
     "accessFailures": 1
@@ -261363,11 +261363,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-clear-joker-method",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Discovered from approved Microsoft query method reference.",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/query/queryinstance-setrange-method"
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered from approved Microsoft query method reference. Full reference compared to catalog: system/system-clear-joker-method documents runtime 1.0 and no dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/query/queryinstance-setrange-method",
+    "httpStatus": 200
   },
   {
     "url": "https://support.microsoft.com/en-us/help/4501292/released-cumulative-updates-for-microsoft-dynamics-365-business",
@@ -261400,5 +261401,54 @@
     "status": "retry",
     "scope": "Discovered from approved source during 10-URL test.",
     "linkedFrom": "https://yzhums.com/834/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/recordref/recordref-findset-boolean-method",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Discovered from Microsoft Record method reference.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-findset-method"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-findset-boolean-method",
+    "status": "processed",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "scope": "Canonical destination discovered by redirect from record-findset-method. Full content compared with catalog: FindSet runtime 1.0; no dated BC13+ addition or enhancement identified.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-findset-method",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/codeunit/codeunit-data-type",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Discovered from Microsoft AL method reference.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/codeunit/codeunit-run-method"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-clearall-method",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Discovered from Microsoft AL method reference.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-clear-joker-method"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-initvalue-property",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Discovered from Microsoft AL method reference.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-clear-joker-method"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-createguid-method",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Discovered from Microsoft AL method reference.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-clear-joker-method"
   }
 ]

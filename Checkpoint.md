@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-16 — Scheduled 200-URL batch (new run)
+
+- Baseline `2925c61ab36527e7411097755358c0df61a5d2e9`; 6 completed, 194 remaining. Ledger `log_pr/reviews-200-nightly-new.txt` (working copy `.work/nightly-dec17/reviews.txt`). Queue: 34 unopened, 10,202 awaiting review, 0 retries. Resume pending queue; TextConst runtime 15.1, FieldRef.CalcSum, Record.Copy and LockTable require version or change verification. V237 adds BC27 editable fields in profile customization; GA date is not inferred.
+
 ## 2026-12-16 — Compact review test (10 URLs)
 
 - V236 adds BC 23 preview: add existing table fields to profile pages without code. Official release plan reviewed; its URL is archived separately and is not one of the ten test URLs. Excel and JSON match on 1,177 records. The test still has 2 completed and 8 pending. The 309 article suggests launch.json changed in BC 17.0; the existing 17.1 entry cites Microsoft 17.1 release notes, so user guidance was requested.
