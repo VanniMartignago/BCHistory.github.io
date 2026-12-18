@@ -14174,6 +14174,25 @@
     "blogSource": null
   },
   {
+    "majorVersion": "27",
+    "minorVersion": "27.0",
+    "releaseWave": "2025 release wave 2",
+    "productArea": "User experience",
+    "countryRegion": null,
+    "functionalArea": "User Interface",
+    "feature": "Make customized page fields editable",
+    "description": "Fields added to pages through profile customization can be made editable when developers allow it. The AllowInCustomizations property distinguishes AsReadWrite and AsReadOnly; unclassified fields remain read-only by default, while Never prevents their use in customization.",
+    "changeType": "Enhancement",
+    "releaseStatus": null,
+    "previewDate": null,
+    "gaDate": null,
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-allowincustomizations-property",
+    "officialDocumentation": null,
+    "blogSource": null
+  },
+  {
     "majorVersion": "28",
     "minorVersion": "28.0",
     "releaseWave": "2026 release wave 1",

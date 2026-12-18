@@ -55527,10 +55527,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-allowincustomizations-property",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-28",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Fully compared to catalog: BC23 field customization and BC27 editable fields; BC27 enhancement added in V237.",
     "linkedFrom": "https://duiliotacconi.com/2023/10/19/in-client-designer-strikes-back/",
     "httpStatus": 200,
     "accessFailures": 1
@@ -68930,9 +68930,9 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/fieldref/fieldref-calcsum-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read; further feature/release comparison pending.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-al-database-methods-and-performance-on-server",
     "httpStatus": 200,
     "accessFailures": 1
@@ -68950,9 +68950,9 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-copy-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read; further feature/release comparison pending.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-al-database-methods-and-performance-on-server",
     "httpStatus": 200,
     "accessFailures": 1
@@ -68969,10 +68969,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-deleteall-method",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Full reference compared to catalog: record-deleteall-method is runtime 1.0; no dated BC13+ addition or enhancement identified.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-al-database-methods-and-performance-on-server",
     "httpStatus": 200,
     "accessFailures": 1
@@ -69009,10 +69009,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-findset-method",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Full reference compared to catalog: record-findset-method is runtime 1.0; no dated BC13+ addition or enhancement identified.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-al-database-methods-and-performance-on-server",
     "httpStatus": 200,
     "accessFailures": 1,
@@ -69041,9 +69041,9 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-locktable-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read; further feature/release comparison pending.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-al-database-methods-and-performance-on-server",
     "httpStatus": 200,
     "accessFailures": 1
@@ -69101,9 +69101,9 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-getbysystemid-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read; further feature/release comparison pending.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-data-access",
     "httpStatus": 200,
     "accessFailures": 1
@@ -69951,9 +69951,9 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-saveas-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read; further feature/release comparison pending.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-reports-trace",
     "httpStatus": 200,
     "accessFailures": 1
@@ -76120,10 +76120,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-applicationarea-property",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Full reference compared with catalog: BC21 inheritance and BC22 refactoring code action already catalogued; remaining property guidance identifies no dated change.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/compliance/apptest-overview",
     "httpStatus": 200,
     "accessFailures": 1
@@ -76142,9 +76142,9 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-usagecategory-property",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read; further feature/release comparison pending.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/compliance/apptest-overview",
     "httpStatus": 200,
     "accessFailures": 1
@@ -76593,10 +76593,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-caption-property",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Full reference compared with catalog: Caption is a runtime 1.0 property; no dated BC13+ change in the reference.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/compliance/apptest-prefix-suffix",
     "httpStatus": 200,
     "accessFailures": 1
@@ -78633,10 +78633,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/codeunit/codeunit-run-method",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Full reference compared to catalog: codeunit/codeunit-run-method documents runtime 1.0 and no dated BC13+ change.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-al-error-handling",
     "httpStatus": 200,
     "accessFailures": 1
@@ -79535,9 +79535,9 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/dialog/dialog-open-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read; further feature/release comparison pending.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/ai-build-experience",
     "httpStatus": 200,
     "accessFailures": 1
@@ -106672,9 +106672,9 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-execute-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read; further feature/release comparison pending.",
     "linkedFrom": "https://yzhums.com/40072/",
     "httpStatus": 200,
     "accessFailures": 1
@@ -106702,19 +106702,19 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-runmodal-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Content read; further feature/release comparison pending.",
     "linkedFrom": "https://yzhums.com/40072/",
     "httpStatus": 200,
     "accessFailures": 1
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-runrequestpage-method",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
-    "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued.",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened on 2026-12-03. Detailed review remains queued. Full reference compared to catalog: RunRequestPage runtime 1.0; no dated BC13+ change.",
     "linkedFrom": "https://yzhums.com/40072/",
     "httpStatus": 200,
     "accessFailures": 1
@@ -254138,33 +254138,33 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textconst/textconst-toupper-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Content read; further feature/release comparison pending.",
     "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textconst/textconst-trim-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Content read; further feature/release comparison pending.",
     "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textconst/textconst-trimend-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Content read; further feature/release comparison pending.",
     "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textconst/textconst-trimstart-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-16",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Content read; further feature/release comparison pending.",
     "httpStatus": 200
   },
   {
@@ -261363,11 +261363,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-clear-joker-method",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Discovered from approved Microsoft query method reference.",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/query/queryinstance-setrange-method"
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "status": "processed",
+    "scope": "Discovered from approved Microsoft query method reference. Full reference compared to catalog: system/system-clear-joker-method documents runtime 1.0 and no dated BC13+ change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/query/queryinstance-setrange-method",
+    "httpStatus": 200
   },
   {
     "url": "https://support.microsoft.com/en-us/help/4501292/released-cumulative-updates-for-microsoft-dynamics-365-business",
@@ -261400,5 +261401,574 @@
     "status": "retry",
     "scope": "Discovered from approved source during 10-URL test.",
     "linkedFrom": "https://yzhums.com/834/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/recordref/recordref-findset-boolean-method",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Discovered from Microsoft Record method reference.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-findset-method"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-findset-boolean-method",
+    "status": "processed",
+    "scanDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-16",
+    "scope": "Canonical destination discovered by redirect from record-findset-method. Full content compared with catalog: FindSet runtime 1.0; no dated BC13+ addition or enhancement identified.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-findset-method",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/codeunit/codeunit-data-type",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Discovered from Microsoft AL method reference.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/codeunit/codeunit-run-method"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-clearall-method",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Discovered from Microsoft AL method reference.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-clear-joker-method"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-initvalue-property",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Discovered from Microsoft AL method reference.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-clear-joker-method"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-createguid-method",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Discovered from Microsoft AL method reference.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-clear-joker-method"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/session/session-applicationarea-method",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Discovered from Microsoft property reference.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-applicationarea-property"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/recordref/recordref-locktable-method",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Discovered from Microsoft reference during partial review.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-locktable-method"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/reportformat/reportformat-option",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Discovered from Microsoft reference during partial review.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-saveas-method"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/reportinstance-runmodal-method",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Discovered from Microsoft reference during partial review.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-runmodal-method"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/reportinstance-run-method",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Discovered from Microsoft reference during partial review.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-runmodal-method"
+  },
+  {
+    "url": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": "2026-12-17",
+    "scope": "User-provided approved secondary source; pending content review. Article read; multi-feature comparison pending. Hidden concurrent-posting item is explicitly described as unfinished.",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/issues/14602",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/issues/14736",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/issues/7690",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10009",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10011",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10050",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10135",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10149",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10207",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10253",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10367",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10412",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10417",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10509",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10787",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10998",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/11000",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/12078",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/12244",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/12316",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/12419",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/12807",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/13316",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/13353",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/13800",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/13863",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/13864",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/13953",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/14285",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/14355",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/14815",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/14816",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/6396",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/6782",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/6844",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/6894",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/7214",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/7437",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/7492",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/7942",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/7948",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/8308",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/8553",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/8927",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/8935",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/8944",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9005",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9073",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9074",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9126",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9146",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9195",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9351",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9571",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9600",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9734",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9745",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9817",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9820",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
   }
 ]

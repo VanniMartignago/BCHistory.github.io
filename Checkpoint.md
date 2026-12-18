@@ -1,5 +1,13 @@
 # Business Central research checkpoint
 
+## 2026-12-17 — User-provided BC29 performance article
+
+- Registered and read the approved Duilio Tacconi article `https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/`; comprehensive feature-level comparison is pending. Added 59 Microsoft BCApps pull/issue URLs for further review. The hidden concurrent general ledger posting is explicitly described as unfinished; do not treat it as available. SIFT index management is already in the catalog. Candidate retention-policy TruncateAll (#7437/#7942), Shopify sync controls (#6396) and Trial Balance by Period Excel performance (#13316) require lifecycle/version and bug-fix classification before catalog updates.
+
+## 2026-12-16 — Scheduled 200-URL batch (new run)
+
+- Baseline `2925c61ab36527e7411097755358c0df61a5d2e9`; 8 completed, 192 remaining. Ledger `log_pr/reviews-200-nightly-new.txt` (working copy `.work/nightly-dec17/reviews.txt`). Queue: 39 unopened, 10,200 awaiting review, 0 retries. Resume pending queue; TextConst runtime 15.1, FieldRef.CalcSum, Record.Copy and LockTable require version or change verification. V237 adds BC27 editable fields in profile customization; GA date is not inferred.
+
 ## 2026-12-16 — Compact review test (10 URLs)
 
 - V236 adds BC 23 preview: add existing table fields to profile pages without code. Official release plan reviewed; its URL is archived separately and is not one of the ten test URLs. Excel and JSON match on 1,177 records. The test still has 2 completed and 8 pending. The 309 article suggests launch.json changed in BC 17.0; the existing 17.1 entry cites Microsoft 17.1 release notes, so user guidance was requested.
