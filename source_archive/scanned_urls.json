@@ -261490,5 +261490,485 @@
     "lastAttemptDate": null,
     "scope": "Discovered from Microsoft reference during partial review.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-runmodal-method"
+  },
+  {
+    "url": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": "2026-12-17",
+    "scope": "User-provided approved secondary source; pending content review. Article read; multi-feature comparison pending. Hidden concurrent-posting item is explicitly described as unfinished.",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/issues/14602",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/issues/14736",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/issues/7690",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10009",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10011",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10050",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10135",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10149",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10207",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10253",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10367",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10412",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10417",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10509",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10787",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/10998",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/11000",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/12078",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/12244",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/12316",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/12419",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/12807",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/13316",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/13353",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/13800",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/13863",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/13864",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/13953",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/14285",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/14355",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/14815",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/14816",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/6396",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/6782",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/6844",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/6894",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/7214",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/7437",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/7492",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/7942",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/7948",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/8308",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/8553",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/8927",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/8935",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/8944",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9005",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9073",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9074",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9126",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9146",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9195",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9351",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9571",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9600",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9734",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9745",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9817",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://github.com/microsoft/BCApps/pull/9820",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
+    "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
   }
 ]
