@@ -261978,5 +261978,13 @@
     "status": "retry",
     "scope": "User-provided official Microsoft source. User explicitly requested recheck; page reachable, lifecycle comparison partially complete; additional features and version evidence pending.",
     "httpStatus": 200
+  },
+  {
+    "url": "https://yzhums.com/77891/",
+    "status": "processed",
+    "scanDate": "2026-12-19",
+    "lastAttemptDate": "2026-12-19",
+    "httpStatus": 200,
+    "scope": "Approved user-provided blog reviewed; describes fixed asset journal approvals, already cataloged, with version disagreement: blog says 29.2, Microsoft 29.1 release note lists GA. Blog reference added without changing release pending clarification."
   }
 ]

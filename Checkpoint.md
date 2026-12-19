@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-18 — Fixed asset journal approval source
+
+- V239 adds https://yzhums.com/77891/ to the existing fixed asset journal approval record. Blog says unavailable in 29.1 and available in 29.2, whereas Microsoft 29.1 update lists the feature as GA. Release remains 29.1 pending clarification; keep the two sources and ask before changing it. Excel/JSON parity: 1,178.
+
 ## 2026-12-18 — BC 29.2 lifecycle review
 
 - V238 updates eight existing Expense Agent records to general availability, which Microsoft lists in update 29.2. Their introduction minor versions remain 29.0 or 29.1 based on the earlier release notes. The user-provided 29.2 Learn URL, previously marked dead, is accessible and reopened; both user-provided sources remain queued for further verification. Five 29.2 titles need comparison before adding, and Auto paste's exact introduction minor remains unconfirmed. See `log_pr/2026-12-18-update-bc-features-v238.md`. Excel/JSON parity: 1,178 records.
