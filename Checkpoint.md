@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-18 — BC 29.2 lifecycle review
+
+- V238 updates eight existing Expense Agent records to general availability, which Microsoft lists in update 29.2. Their introduction minor versions remain 29.0 or 29.1 based on the earlier release notes. The user-provided 29.2 Learn URL, previously marked dead, is accessible and reopened; both user-provided sources remain queued for further verification. Five 29.2 titles need comparison before adding, and Auto paste's exact introduction minor remains unconfirmed. See `log_pr/2026-12-18-update-bc-features-v238.md`. Excel/JSON parity: 1,178 records.
+
 ## 2026-12-17 — User-provided BC29 performance article
 
 - Registered and read the approved Duilio Tacconi article `https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/`; comprehensive feature-level comparison is pending. Added 59 Microsoft BCApps pull/issue URLs for further review. The hidden concurrent general ledger posting is explicitly described as unfinished; do not treat it as available. SIFT index management is already in the catalog. Candidate retention-policy TruncateAll (#7437/#7942), Shopify sync controls (#6396) and Trial Balance by Period Excel performance (#13316) require lifecycle/version and bug-fix classification before catalog updates.

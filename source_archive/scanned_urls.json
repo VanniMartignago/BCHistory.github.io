@@ -20463,10 +20463,10 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-29-2",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-28",
-    "status": "dead",
-    "httpStatus": 404,
-    "scope": "Release-note sections for feature and localization changes Second access attempt failed (HTTP 404). Archived.",
+    "lastAttemptDate": "2026-12-19",
+    "status": "retry",
+    "httpStatus": 200,
+    "scope": "Release-note sections for feature and localization changes Second access attempt failed (HTTP 404). Archived. User explicitly requested recheck; page reachable, lifecycle comparison partially complete; additional features and version evidence pending.",
     "error": "HTTP 404",
     "accessFailures": 2
   },
@@ -261970,5 +261970,13 @@
     "lastAttemptDate": null,
     "scope": "Microsoft BCApps reference discovered in user-provided approved secondary source; verification pending.",
     "linkedFrom": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/"
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2026/12/update-29-2-for-microsoft-dynamics-365-business-central-2026-release-wave-2",
+    "scanDate": null,
+    "lastAttemptDate": "2026-12-19",
+    "status": "retry",
+    "scope": "User-provided official Microsoft source. User explicitly requested recheck; page reachable, lifecycle comparison partially complete; additional features and version evidence pending.",
+    "httpStatus": 200
   }
 ]
