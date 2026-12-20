@@ -261986,5 +261986,13 @@
     "lastAttemptDate": "2026-12-20",
     "scope": "User-provided approved secondary source awaiting review. Article read; multi-feature comparison pending. Microsoft 29.2 notes obsolete caption and notification on Custom Report Layouts; conflicts with catalog claim of removal in 29.0, awaiting user decision.",
     "httpStatus": 200
+  },
+  {
+    "url": "https://yzhums.com/77891/",
+    "status": "processed",
+    "scanDate": "2026-12-19",
+    "lastAttemptDate": "2026-12-19",
+    "httpStatus": 200,
+    "scope": "Approved user-provided blog reviewed; describes fixed asset journal approvals, already cataloged, with version disagreement: blog says 29.2, Microsoft 29.1 release note lists GA. Blog reference added without changing release pending clarification."
   }
 ]
