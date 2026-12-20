@@ -261978,5 +261978,13 @@
     "status": "retry",
     "scope": "User-provided official Microsoft source. User explicitly requested recheck; page reachable, lifecycle comparison partially complete; additional features and version evidence pending.",
     "httpStatus": 200
+  },
+  {
+    "url": "https://thinkaboutit.be/2026/12/quick-tip-whats-in-business-central-2026-release-wave-2-update-29-2/",
+    "status": "retry",
+    "scanDate": null,
+    "lastAttemptDate": "2026-12-20",
+    "scope": "User-provided approved secondary source awaiting review. Article read; multi-feature comparison pending. Microsoft 29.2 notes obsolete caption and notification on Custom Report Layouts; conflicts with catalog claim of removal in 29.0, awaiting user decision.",
+    "httpStatus": 200
   }
 ]

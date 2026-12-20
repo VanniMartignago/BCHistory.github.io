@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-19 — BC 29.2 article and report layouts
+
+- User-provided approved blog https://thinkaboutit.be/2026/12/quick-tip-whats-in-business-central-2026-release-wave-2-update-29-2/ has been read and remains pending feature-level comparison. It is a release roundup, not a feature-specific blog source. Microsoft Support update 29.2 entry 658846 says Custom Report Layouts is marked obsolete and displays a notification when opened; this conflicts with the catalog entry asserting removal in 29.0. Microsoft base application page describes ObsoleteState Pending from 28.0 and removal in a future version. User decision requested before changing the disputed 29.0 removal record.
+
 ## 2026-12-18 — BC 29.2 lifecycle review
 
 - V238 updates eight existing Expense Agent records to general availability, which Microsoft lists in update 29.2. Their introduction minor versions remain 29.0 or 29.1 based on the earlier release notes. The user-provided 29.2 Learn URL, previously marked dead, is accessible and reopened; both user-provided sources remain queued for further verification. Five 29.2 titles need comparison before adding, and Auto paste's exact introduction minor remains unconfirmed. See `log_pr/2026-12-18-update-bc-features-v238.md`. Excel/JSON parity: 1,178 records.
