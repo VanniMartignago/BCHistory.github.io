@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-19 — Report layout record corrected
+
+- At the user's request, V240 replaces the unsupported 29.0 removal assertion with the 29.2 Obsoleted caption and notification documented by Microsoft Support. Microsoft currently describes removal as a future event. The separate 28.0 deprecation record is unchanged; V239's fixed-asset journal source remains included. Excel/JSON parity: 1,178 records. The BC29.2 blog roundup remains queued for full comparison.
+
 ## 2026-12-18 — Fixed asset journal approval source
 
 - V239 adds https://yzhums.com/77891/ to the existing fixed asset journal approval record. Blog says unavailable in 29.1 and available in 29.2, whereas Microsoft 29.1 update lists the feature as GA. Release remains 29.1 pending clarification; keep the two sources and ask before changing it. Excel/JSON parity: 1,178.
