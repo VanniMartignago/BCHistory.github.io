@@ -63826,9 +63826,9 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/webservices/web-services-authentication",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-21",
     "status": "retry",
-    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "scope": "Discovered relevant linked page Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued. Read for historical context; states web service access keys unsupported in Business Central online starting October 2022; exact release attribution pending.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/across-working-with-business-central-in-powerbi",
     "httpStatus": 200,
     "accessFailures": 1
@@ -108989,10 +108989,10 @@
   },
   {
     "url": "https://yzhums.com/15571/",
-    "scanDate": null,
+    "scanDate": "2026-12-21",
     "lastAttemptDate": "2026-12-21",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Content extracted and screened on 2026-11-27; full feature review remains queued. Fetched in nightly 20-URL batch; full feature and version review pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Content extracted and screened on 2026-11-27; full feature review remains queued. Fetched in nightly 20-URL batch; full feature and version review pending. Full article compared with catalog: Full article: troubleshooting deletion of users without transactions by clearing existing personalization; no dated introduction or new product change identified.",
     "linkedFrom": "https://yzhums.com/43832/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/7af5eb370d1a43aaaa0e08971879a108c96788731432d7d81cd55f364af59c5f.json"
@@ -109292,8 +109292,8 @@
     "url": "https://yzhums.com/9846/",
     "scanDate": null,
     "lastAttemptDate": "2026-12-21",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Fetched in nightly 20-URL batch; full feature and version review pending.",
+    "status": "excluded",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Fetched in nightly 20-URL batch; full feature and version review pending. Chinese translation of reviewed https://yzhums.com/9836/; duplicate content, not credited as a separate review.",
     "linkedFrom": "https://yzhums.com/22177/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/fcdadbf68da209a681a4f4dbc3d1dcecaa496b5e01303e9f5aea76ac5476ac9b.json"
@@ -109820,10 +109820,10 @@
   },
   {
     "url": "https://yzhums.com/15578/",
-    "scanDate": null,
+    "scanDate": "2026-12-21",
     "lastAttemptDate": "2026-12-21",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Fetched in nightly 20-URL batch; full feature and version review pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Fetched in nightly 20-URL batch; full feature and version review pending. Full article compared with catalog: Full article: standard filter-to-value and saved views usage; existing catalog entries cover filtering and views; no dated new change identified.",
     "linkedFrom": "https://yzhums.com/15566/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/5c7d13118e89ff6dd0243fa597809b640e126229997fe41bf07cfcc3df8126c0.json"
@@ -110201,10 +110201,10 @@
   },
   {
     "url": "https://yzhums.com/9836/",
-    "scanDate": null,
+    "scanDate": "2026-12-21",
     "lastAttemptDate": "2026-12-21",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Fetched in nightly 20-URL batch; full feature and version review pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Fetched in nightly 20-URL batch; full feature and version review pending. Full article compared with catalog: Full tutorial on building a custom setup page; no dated new standard Business Central capability identified.",
     "linkedFrom": "https://yzhums.com/category/other-languages/%e6%97%a5%e6%9c%ac%e8%aa%9e/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/b4e82cfa2ba1dd4103d76cf6a05db1e74a7827ff7131580f534cfa81d5c07e96.json"
@@ -127431,10 +127431,10 @@
   },
   {
     "url": "https://yzhums.com/30/",
-    "scanDate": null,
+    "scanDate": "2026-12-21",
     "lastAttemptDate": "2026-12-21",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/52/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Fetched in nightly 20-URL batch; full feature and version review pending.",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/52/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Fetched in nightly 20-URL batch; full feature and version review pending. Full article compared with catalog: Full overview of Dynamics 365 products; no dated Business Central capability change.",
     "httpStatus": 200
   },
   {
@@ -136122,9 +136122,9 @@
   {
     "url": "https://www.kauffmann.nl/2021/01/07/deprecation-of-basic-auth-for-saas-has-been-postponed-to-2022/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-21",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.kauffmann.nl/category/dynamics-365/page/2/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://www.kauffmann.nl/category/dynamics-365/page/2/ Content extracted and screened on 2026-11-27; full feature review remains queued. Read for historical context; planned BC20 deprecation requires comparison with later Microsoft October 2022 unsupported status.",
     "httpStatus": 200
   },
   {

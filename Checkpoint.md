@@ -2,7 +2,7 @@
 
 ## 2026-12-21 — Nightly compact batch
 
-- Quota counters unavailable; selected and retrieved 20 queued URLs. Five fully reviewed, 15 remain pending feature/version comparison. Ledger `log_pr/reviews-nightly-compact.txt`; selected list `log_pr/selected-nightly-compact.txt`. No feature or catalog changes. Current queue: 98 unopened, 10,198 awaiting review, zero retries. Resume the 15 unfinished selected pages and other pending sources.
+- Quota counters unavailable; selected and retrieved 20 queued URLs. Nine fully reviewed, one duplicate translation excluded, and 10 of the original 20 remain pending feature/version comparison. Ledger `log_pr/reviews-nightly-compact.txt`; selected list `log_pr/selected-nightly-compact.txt`. No feature or catalog changes. Current queue: 98 unopened, 10,193 awaiting review, zero retries. Resume the 10 unfinished selected pages and replace the duplicate if a full 20 distinct reviews is required. Potential discrepancy: the 2020 Admin Center article shows production-to-sandbox copy already existed, while the BC19.0 catalog record calls it an addition; BC19.1 describes its later extension. User decision requested. The 2021 Jet Reports article mentions planned BC20 Basic Auth deprecation; Microsoft authentication guidance states access keys unsupported online starting October 2022, but exact release attribution and lifecycle need verification.
 
 ## 2026-12-18 — BC 29.2 lifecycle review
 
