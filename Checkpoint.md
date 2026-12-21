@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-21 — Nightly compact batch
+
+- Quota counters unavailable; selected and retrieved 20 queued URLs. Five fully reviewed, 15 remain pending feature/version comparison. Ledger `log_pr/reviews-nightly-compact.txt`; selected list `log_pr/selected-nightly-compact.txt`. No feature or catalog changes. Current queue: 98 unopened, 10,198 awaiting review, zero retries. Resume the 15 unfinished selected pages and other pending sources.
+
 ## 2026-12-18 — BC 29.2 lifecycle review
 
 - V238 updates eight existing Expense Agent records to general availability, which Microsoft lists in update 29.2. Their introduction minor versions remain 29.0 or 29.1 based on the earlier release notes. The user-provided 29.2 Learn URL, previously marked dead, is accessible and reopened; both user-provided sources remain queued for further verification. Five 29.2 titles need comparison before adding, and Auto paste's exact introduction minor remains unconfirmed. See `log_pr/2026-12-18-update-bc-features-v238.md`. Excel/JSON parity: 1,178 records.

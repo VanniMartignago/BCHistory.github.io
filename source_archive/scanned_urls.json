@@ -106321,10 +106321,10 @@
   },
   {
     "url": "https://yzhums.com/11257/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/56774/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-21",
+    "lastAttemptDate": "2026-12-21",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/56774/ Content extracted and screened on 2026-11-27; full feature review remains queued. Full content compared with catalog scope: Certification exam promotion; no Business Central product change.",
     "linkedFrom": "https://yzhums.com/19550/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/ca2f757ac7485c8f4208e0e1b05e6c63348ec1db6d237d57c0adfc6fc9f7caad.json"
@@ -108990,9 +108990,9 @@
   {
     "url": "https://yzhums.com/15571/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-21",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Content extracted and screened on 2026-11-27; full feature review remains queued. Fetched in nightly 20-URL batch; full feature and version review pending.",
     "linkedFrom": "https://yzhums.com/43832/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/7af5eb370d1a43aaaa0e08971879a108c96788731432d7d81cd55f364af59c5f.json"
@@ -109261,9 +109261,9 @@
   {
     "url": "https://yzhums.com/15566/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-21",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Fetched in nightly 20-URL batch; full feature and version review pending.",
     "linkedFrom": "https://yzhums.com/15571/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/50339349b84a3b4e81435151457fd3f011ad5192df6f727714abc49b30cae86c.json"
@@ -109281,9 +109281,9 @@
   {
     "url": "https://yzhums.com/15562/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-21",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Fetched in nightly 20-URL batch; full feature and version review pending.",
     "linkedFrom": "https://yzhums.com/22177/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/c0e326cab85444b123aad21f57180e69c60cf50006434a6bca3bee4e50730e59.json"
@@ -109291,9 +109291,9 @@
   {
     "url": "https://yzhums.com/9846/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-21",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Fetched in nightly 20-URL batch; full feature and version review pending.",
     "linkedFrom": "https://yzhums.com/22177/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/fcdadbf68da209a681a4f4dbc3d1dcecaa496b5e01303e9f5aea76ac5476ac9b.json"
@@ -109821,9 +109821,9 @@
   {
     "url": "https://yzhums.com/15578/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-21",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Fetched in nightly 20-URL batch; full feature and version review pending.",
     "linkedFrom": "https://yzhums.com/15566/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/5c7d13118e89ff6dd0243fa597809b640e126229997fe41bf07cfcc3df8126c0.json"
@@ -110182,19 +110182,19 @@
   {
     "url": "https://yzhums.com/10178/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-21",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Fetched in nightly 20-URL batch; full feature and version review pending.",
     "linkedFrom": "https://yzhums.com/category/other-languages/%e6%97%a5%e6%9c%ac%e8%aa%9e/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/97f7feeebd59035835e07b4b03185d37150270939bd1283339a850d87946a7c6.json"
   },
   {
     "url": "https://yzhums.com/11518/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-21",
+    "lastAttemptDate": "2026-12-21",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Full content compared with catalog scope: Guide to the third-party Error Lens VS Code extension; no Business Central product change.",
     "linkedFrom": "https://yzhums.com/category/other-languages/%e6%97%a5%e6%9c%ac%e8%aa%9e/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/0b4414d6efe9d6fa8b99e0a458f3a0f6f59455063c6c65bc557e907ea6282792.json"
@@ -110202,9 +110202,9 @@
   {
     "url": "https://yzhums.com/9836/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-21",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Fetched in nightly 20-URL batch; full feature and version review pending.",
     "linkedFrom": "https://yzhums.com/category/other-languages/%e6%97%a5%e6%9c%ac%e8%aa%9e/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/b4e82cfa2ba1dd4103d76cf6a05db1e74a7827ff7131580f534cfa81d5c07e96.json"
@@ -127432,33 +127432,33 @@
   {
     "url": "https://yzhums.com/30/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-21",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/52/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/52/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Fetched in nightly 20-URL batch; full feature and version review pending.",
     "httpStatus": 200
   },
   {
     "url": "https://yzhums.com/52/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/category/dynamics365/dynamics365businesscentral/page/182/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-21",
+    "lastAttemptDate": "2026-12-21",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/category/dynamics365/dynamics365businesscentral/page/182/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Full content compared with catalog scope: DynamicsCon event announcement; no Business Central product change.",
     "httpStatus": 200
   },
   {
     "url": "https://yzhums.com/56/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/category/dynamics365/dynamics365businesscentral/page/182/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-21",
+    "lastAttemptDate": "2026-12-21",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/category/dynamics365/dynamics365businesscentral/page/182/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Full content compared with catalog scope: Announcement of a consultant certification exam; no Business Central product change.",
     "httpStatus": 200
   },
   {
     "url": "https://yzhums.com/59/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/183/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-21",
+    "lastAttemptDate": "2026-12-21",
+    "status": "processed",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/183/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Fetched in nightly 20-URL batch; full feature and version review pending. Full article compared with catalog: on-premises installation walkthrough for existing BC 16.3; no dated product change identified.",
     "httpStatus": 200
   },
   {
@@ -131749,17 +131749,17 @@
   {
     "url": "https://yzhums.com/204/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-21",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/182/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Test: article read; version or catalog comparison remains unresolved.",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/182/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Test: article read; version or catalog comparison remains unresolved. Fetched in nightly 20-URL batch; full feature and version review pending.",
     "httpStatus": 200
   },
   {
     "url": "https://yzhums.com/373/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-21",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/182/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Test: article read; version or catalog comparison remains unresolved.",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/182/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Test: article read; version or catalog comparison remains unresolved. Fetched in nightly 20-URL batch; full feature and version review pending.",
     "httpStatus": 200
   },
   {
@@ -131781,17 +131781,17 @@
   {
     "url": "https://yzhums.com/646/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-21",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/180/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Test: article read; version or catalog comparison remains unresolved.",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/180/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Test: article read; version or catalog comparison remains unresolved. Fetched in nightly 20-URL batch; full feature and version review pending.",
     "httpStatus": 200
   },
   {
     "url": "https://yzhums.com/834/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-21",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/180/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Test: article read; version or catalog comparison remains unresolved.",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/180/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Test: article read; version or catalog comparison remains unresolved. Fetched in nightly 20-URL batch; full feature and version review pending.",
     "httpStatus": 200
   },
   {
@@ -208192,9 +208192,9 @@
   {
     "url": "https://yzhums.com/696/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-21",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/180/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Test: article read; version or catalog comparison remains unresolved.",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/180/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Test: article read; version or catalog comparison remains unresolved. Fetched in nightly 20-URL batch; full feature and version review pending.",
     "httpStatus": 200
   },
   {
@@ -208520,9 +208520,9 @@
   {
     "url": "https://yzhums.com/309/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-21",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/182/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Test: article read; version or catalog comparison remains unresolved.",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/182/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Test: article read; version or catalog comparison remains unresolved. Fetched in nightly 20-URL batch; full feature and version review pending.",
     "httpStatus": 200
   },
   {
@@ -209722,9 +209722,9 @@
   {
     "url": "https://yzhums.com/105/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-16",
+    "lastAttemptDate": "2026-12-21",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/183/ Test: article read; version or catalog comparison remains unresolved.",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/183/ Test: article read; version or catalog comparison remains unresolved. Fetched in nightly 20-URL batch; full feature and version review pending.",
     "httpStatus": 200
   },
   {
