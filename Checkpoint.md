@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-22 — Nightly compact batch
+
+- Usage counters unavailable; accessed 20 queued URLs, of which 13 received complete content/catalog reviews and seven remain pending. No features added or modified. See `log_pr/selected-nightly-2026-12-22.txt` and `log_pr/reviews-nightly-2026-12-22.txt`. Seven pages need deeper feature/version or full-index review (17290, 22165, 22189, 22206, 26288, 28730, 28748); the ten unfinished pages from the previous nightly batch also remain queued. Queue: 98 unopened, 10,180 awaiting review, zero access errors. This batch did not meet 20 completed reviews; no claim is made that usage limits were respected.
+
 ## 2026-12-21 — Nightly compact batch
 
 - Quota counters unavailable; selected and retrieved 20 queued URLs. Nine fully reviewed, one duplicate translation excluded, and 10 of the original 20 remain pending feature/version comparison. Ledger `log_pr/reviews-nightly-compact.txt`; selected list `log_pr/selected-nightly-compact.txt`. No feature or catalog changes. Current queue: 98 unopened, 10,193 awaiting review, zero retries. Resume the 10 unfinished selected pages and replace the duplicate if a full 20 distinct reviews is required. Potential discrepancy: the 2020 Admin Center article shows production-to-sandbox copy already existed, while the BC19.0 catalog record calls it an addition; BC19.1 describes its later extension. User decision requested. The 2021 Jet Reports article mentions planned BC20 Basic Auth deprecation; Microsoft authentication guidance states access keys unsupported online starting October 2022, but exact release attribution and lifecycle need verification.
