@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-22 — Follow-up on seven pending URLs
+
+- Re-examined all seven. Completed 17290 (existing user time and Azure sign-in guidance) and 28730 (NAV download index outside BC 13+). Five remain in content review: 22165 (Admin Center API; existing production-copy release discrepancy), 22189 (geolocation module introduction unknown), 22206 (online basic-auth removal attribution), 26288 (BC download/release index, linked updates still need triage), and 28748 (CC/BCC default deprecation needs release evidence). No catalog records added or changed. Nightly batch now 15 fully reviewed of 20.
+
 ## 2026-12-22 — Nightly compact batch
 
 - Usage counters unavailable; accessed 20 queued URLs, of which 13 received complete content/catalog reviews and seven remain pending. No features added or modified. See `log_pr/selected-nightly-2026-12-22.txt` and `log_pr/reviews-nightly-2026-12-22.txt`. Seven pages need deeper feature/version or full-index review (17290, 22165, 22189, 22206, 26288, 28730, 28748); the ten unfinished pages from the previous nightly batch also remain queued. Queue: 98 unopened, 10,180 awaiting review, zero access errors. This batch did not meet 20 completed reviews; no claim is made that usage limits were respected.

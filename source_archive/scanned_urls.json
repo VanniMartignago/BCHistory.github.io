@@ -105076,10 +105076,10 @@
   },
   {
     "url": "https://yzhums.com/28730/",
-    "scanDate": null,
+    "scanDate": "2026-12-22",
     "lastAttemptDate": "2026-12-22",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/126/ Content extracted and screened on 2026-11-27; full feature review remains queued. Nightly 2026-12-22: page opened; feature/version or full index review remains pending.",
+    "status": "processed",
+    "scope": "Reviewed article scope: NAV 2013–2018 download index, before Business Central 13; no in-scope feature.",
     "linkedFrom": "https://yzhums.com/26288/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/8b62bb9ab80e85c42549cba1ae41d5b23c9f1acfb081627c9f2234e3bbaef876.json"
@@ -106351,10 +106351,10 @@
   },
   {
     "url": "https://yzhums.com/17290/",
-    "scanDate": null,
+    "scanDate": "2026-12-22",
     "lastAttemptDate": "2026-12-22",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/96/ Content extracted and screened on 2026-11-27; full feature review remains queued. Nightly 2026-12-22: page opened; feature/version or full index review remains pending.",
+    "status": "processed",
+    "scope": "Reviewed user time registers and Azure sign-in log guidance; describes existing mechanisms without a documented BC addition, change or version.",
     "linkedFrom": "https://yzhums.com/34874/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/9e3755be0f667e69e91471f541cdcf0af240b557d44a9df73167d69c2b23daa6.json"
