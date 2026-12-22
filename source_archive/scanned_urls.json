@@ -89915,10 +89915,10 @@
   },
   {
     "url": "https://yzhums.com/26288/",
-    "scanDate": null,
+    "scanDate": "2026-12-22",
     "lastAttemptDate": "2026-12-22",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/category/dynamics365/dynamics365businesscentral/page/182/ Content extracted and screened on 2026-11-27; full feature review remains queued. Nightly 2026-12-22: page opened; feature/version or full index review remains pending.",
+    "status": "processed",
+    "scope": "Reviewed Business Central on-premises cumulative-update download index; linked Microsoft update pages recorded separately for content review. No individual feature specified in index.",
     "linkedFrom": "https://yzhums.com/77124/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/f881347163f111607d3dc60a794e38f83f824b191dd596a69ac41f21e1a4b80f.json"
@@ -261978,5 +261978,949 @@
     "status": "retry",
     "scope": "User-provided official Microsoft source. User explicitly requested recheck; page reachable, lifecycle comparison partially complete; additional features and version evidence pending.",
     "httpStatus": 200
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2026/12/update-28-8-for-microsoft-dynamics-365-business-central-2026-release-wave-1",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2026/12/update-27-14-for-microsoft-dynamics-365-business-central-2025-release-wave-2",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5064779",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5059415",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5064778",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5063361",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5061917",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5059414",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5056718",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5054448",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5050249",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5049396",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5047904",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5064777",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5063360",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5061916",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5059413",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5056717",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5054447",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5050248",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5049395",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5047903",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5046146",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5043981",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5042530",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5041133",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5040044",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5038531",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5056716",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5054446",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5050247",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5049394",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5047902",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5046145",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5043980",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5042529",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5041132",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5040043",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5038530",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5037541",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5036474",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5035207",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5034720",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5033775",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5032755",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5040042",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5038529",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5036473",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5034719",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5033776",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5032754",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5031951",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5031031",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5029765",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5029057",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5027892",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5026932",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5037539",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5034718",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5026931",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5024403",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5022714",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5021672",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5027890",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5024402",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5021671",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5021002",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5025973",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5024401",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5023399",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5022712",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5021670",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5021003",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5019240",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5017794",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5017016",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5016303",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5015474",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5014490",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5013422",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5012307",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5011306",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5010207",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5009178",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5007779",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5019239",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5017793",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5017015",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5016302",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5015473",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5014489",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5013421",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5012306",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5011305",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5010206",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5009179",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5007778",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5007026",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5006076",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5005375",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5004715",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5004062",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5003475",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5013420",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5012305",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5011304",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5010205",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5009177",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5007777",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5007025",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5006075",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5005374",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5004716",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5010910",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5007024",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5006074",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5005373",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
+  },
+  {
+    "url": "https://support.microsoft.com/help/5004717",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
+    "linkedFrom": "https://yzhums.com/26288/"
   }
 ]

@@ -1,5 +1,10 @@
 # Business Central research checkpoint
 
+## 2026-12-22 — Five-URL follow-up
+
+- Completed the BC on-premises cumulative-update index 26288; recorded 118 new distinct Microsoft Support URLs for independent content review. Nightly batch now 16 of 20 complete; four pending. Queue: 216 unopened, 10,177 awaiting review, no access errors.
+- 22165: 2021 API tutorial shows production-to-sandbox copying predating BC19.0, while the BC19.0 catalog entry describes an improvement but marks it Addition; exact attribution remains ambiguous. 22189: geolocation tutorial does not establish introduction release. 22206: Microsoft deprecation guidance says removal in 2022 wave 1, but also gives October 1, 2022 as the SaaS enforcement date; release attribution needs further evidence. Official source: https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-features-platform#web-service-access-keys-basic-auth-for-business-central-online. 28748: CC/BCC article says a default mechanism will be deprecated without a release; later removal and whether it is a separate catalog record remain unverified. No catalog changes.
+
 ## 2026-12-22 — Follow-up on seven pending URLs
 
 - Re-examined all seven. Completed 17290 (existing user time and Azure sign-in guidance) and 28730 (NAV download index outside BC 13+). Five remain in content review: 22165 (Admin Center API; existing production-copy release discrepancy), 22189 (geolocation module introduction unknown), 22206 (online basic-auth removal attribution), 26288 (BC download/release index, linked updates still need triage), and 28748 (CC/BCC default deprecation needs release evidence). No catalog records added or changed. Nightly batch now 15 fully reviewed of 20.
