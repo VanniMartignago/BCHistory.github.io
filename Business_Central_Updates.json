@@ -22380,5 +22380,24 @@
     "primarySource": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-readstate-property",
     "officialDocumentation": null,
     "blogSource": null
+  },
+  {
+    "majorVersion": "21",
+    "minorVersion": "21.0",
+    "releaseWave": "2022 release wave 2",
+    "productArea": "User experience",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "Search across company data",
+    "description": "Search for words or values across configured tables and fields in company data from the Role Center. Results appear as tables are searched and open the matching records.",
+    "changeType": "Addition",
+    "releaseStatus": "General availability",
+    "previewDate": null,
+    "gaDate": "October 2022",
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": null,
+    "officialDocumentation": "https://learn.microsoft.com/en-us/dynamics365/business-central/ui-search-data",
+    "blogSource": "https://yzhums.com/30639/"
   }
 ]
