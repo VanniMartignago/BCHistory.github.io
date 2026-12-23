@@ -22399,5 +22399,24 @@
     "primarySource": null,
     "officialDocumentation": "https://learn.microsoft.com/en-us/dynamics365/business-central/ui-search-data",
     "blogSource": "https://yzhums.com/30639/"
+  },
+  {
+    "majorVersion": "23",
+    "minorVersion": "23.0",
+    "releaseWave": "2023 release wave 2",
+    "productArea": "Modern developer tools",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "Add missing field groups through table extensions",
+    "description": "Create a missing DropDown or Brick field group on an existing table by adding fields through a table extension. Fields contributed by multiple extensions are merged in extension load order.",
+    "changeType": "Enhancement",
+    "releaseStatus": "General availability",
+    "previewDate": "September 12, 2023",
+    "gaDate": "October 2, 2023",
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/add-new-fieldgroup-existing-table",
+    "officialDocumentation": null,
+    "blogSource": "https://yzhums.com/42611/"
   }
 ]

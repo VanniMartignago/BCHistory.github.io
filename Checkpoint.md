@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-22 — BC23 field groups
+
+- V243 adds missing DropDown or Brick field groups through table extensions in BC23, with Microsoft release-plan preview and general availability dates and an approved feature-specific blog. Excel/JSON parity: 1,180; cloud/on-premises are project defaults. Based on pending V242/V241/V240 branches.
+
 ## 2026-12-22 — BC 21 attachment source
 
 - V242 adds the specific Yun Zhu attachment/Power Automate tutorial https://yzhums.com/39365/ as the blog source for the existing BC21.3 connector attachment entry. Excel/JSON parity: 1,179. Based on pending V241/V240 branches.
