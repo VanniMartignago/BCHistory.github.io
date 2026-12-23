@@ -1,5 +1,10 @@
 # Business Central research checkpoint
 
+## 2026-12-22 — Nightly next 20 URL batch
+
+- Baseline a0bfe61; selected 20 from pending approved Yun Zhu articles. Completed 19, one remains in review: https://yzhums.com/37488/ requires a decision about separately documenting SaaS production and sandbox Basic Auth removals, BC21/22; blog and Microsoft wording require lifecycle reconciliation. Ledger `log_pr/reviews-nightly-next-2026-12-22.txt`, selected list `log_pr/selected-nightly-next-2026-12-22.txt`. Queue: 217 unopened, 10,158 awaiting review, 0 access errors. One newly discovered Microsoft Learn URL was queued. The prior batch's unresolved items are preserved.
+- V241 adds Search across company data, V242 adds a focused blog to Power Apps and Power Automate support for document attachments, V243 adds Add missing field groups through table extensions. Excel/JSON parity verified on 1,180 features. Final catalog branch `update/bc-features-v243` is based on unmerged V240; V241 and V242 commits are retained. This source-review branch is separate and both sets of changes must be reconciled when a future PR is authorized. No PR or merge was performed. Usage counters unavailable; 20 URLs were selected as the scheduled fallback, but quota compliance cannot be measured.
+
 ## 2026-12-22 — Five-URL follow-up
 
 - Completed the BC on-premises cumulative-update index 26288; recorded 118 new distinct Microsoft Support URLs for independent content review. Nightly batch now 16 of 20 complete; four pending. Queue: 216 unopened, 10,177 awaiting review, no access errors.
