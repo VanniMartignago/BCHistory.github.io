@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-22 — BC 21 attachment source
+
+- V242 adds the specific Yun Zhu attachment/Power Automate tutorial https://yzhums.com/39365/ as the blog source for the existing BC21.3 connector attachment entry. Excel/JSON parity: 1,179. Based on pending V241/V240 branches.
+
 ## 2026-12-22 — BC 21 company-data search
 
 - V241 adds one BC 21.0 feature, Search across company data, described as available in 2022 wave 2 by approved Yun Zhu article https://yzhums.com/30639/ and functionally documented by Microsoft https://learn.microsoft.com/en-us/dynamics365/business-central/ui-search-data. The BC23 record describes the later ability to start the search from anywhere and remains separate. The exact minor is unconfirmed and uses the project 21.0 default. Cloud and on-premises values use project defaults; no explicit deployment confirmation was found. Excel/JSON parity: 1,179. V241 is based on the pending V240 branch and has not been merged.
