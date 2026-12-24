@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-24 — BC27 RecordRef fields by name
+
+- V244 adds RecordRef.Field(Text) and FieldExist(Text) overloads for runtime 16.0, associated with BC27 by the approved feature-specific blog. Microsoft method documentation confirms both overloads and runtime. Minor defaults to 27.0; preview/GA status and dates are not inferred. Cloud/on-premises are project defaults. Excel/JSON parity: 1,181. Based on pending V243/V242/V241/V240 branches.
+
 ## 2026-12-22 — BC23 field groups
 
 - V243 adds missing DropDown or Brick field groups through table extensions in BC23, with Microsoft release-plan preview and general availability dates and an approved feature-specific blog. Excel/JSON parity: 1,180; cloud/on-premises are project defaults. Based on pending V242/V241/V240 branches.

@@ -22418,5 +22418,24 @@
     "primarySource": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/add-new-fieldgroup-existing-table",
     "officialDocumentation": null,
     "blogSource": "https://yzhums.com/42611/"
+  },
+  {
+    "majorVersion": "27",
+    "minorVersion": "27.0",
+    "releaseWave": "2025 release wave 2",
+    "productArea": "Modern developer tools",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "Find RecordRef fields by name in AL",
+    "description": "Use the RecordRef.Field(Text) and FieldExist(Text) overloads to retrieve a field reference or test whether a field exists using its name. These overloads require runtime 16.0 or later.",
+    "changeType": "Enhancement",
+    "releaseStatus": null,
+    "previewDate": null,
+    "gaDate": null,
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/recordref/recordref-field-string-method",
+    "officialDocumentation": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/recordref/recordref-fieldexist-string-method",
+    "blogSource": "https://yzhums.com/67623/"
   }
 ]
