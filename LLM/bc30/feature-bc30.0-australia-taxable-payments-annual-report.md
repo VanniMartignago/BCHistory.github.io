@@ -7,6 +7,7 @@ countryRegion: "Australia"
 functionalArea: "Finance"
 releaseStatus: "Under investigation; planned wave"
 tags:
+  - cloud
   - onprem
   - addition
 ---

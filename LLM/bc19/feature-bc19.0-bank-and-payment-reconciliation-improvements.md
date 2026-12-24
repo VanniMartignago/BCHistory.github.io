@@ -4,7 +4,9 @@ minorVersion: "19.0"
 releaseWave: "2021 release wave 2"
 productArea: "Application"
 functionalArea: "Finance"
-gaDate: "October 2021"
+releaseStatus: "General availability"
+previewDate: "September 1, 2021"
+gaDate: "October 1, 2021"
 tags:
   - cloud
   - onprem
@@ -15,8 +17,8 @@ tags:
 
 ## Description
 
-Adds preview posting and improves matching and filtering in bank and payment reconciliations, helping users review proposed entries and resolve unmatched transactions.
+Bank account reconciliation supports many-to-one matching of statement lines to a ledger entry, a choice to keep or overwrite existing matches, improved statement-date filters and test report, and automatic matching of differences posted through a general journal.
 
 ## Sources
 
-- [Primary source](<https://download.microsoft.com/download/f/a/1/fa1c383b-cdc8-4053-baa1-86887b96a355/2021RW2%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/bank-payment-reconciliations>)

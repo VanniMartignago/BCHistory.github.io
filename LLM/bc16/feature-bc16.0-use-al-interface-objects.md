@@ -3,7 +3,9 @@ majorVersion: 16
 minorVersion: "16.0"
 releaseWave: "2020 release wave 1"
 productArea: "Development"
-gaDate: "April 2020"
+releaseStatus: "General availability"
+previewDate: "February 2020"
+gaDate: "April 2, 2020"
 tags:
   - cloud
   - onprem
@@ -14,8 +16,8 @@ tags:
 
 ## Description
 
-Use AL interface objects.
+Declare method signatures in an AL interface object and use implements to associate an implementation. The compiler checks conformance, allowing callers to depend on the interface while implementations vary.
 
 ## Sources
 
-- [Primary source](<https://download.microsoft.com/download/e/a/4/ea431db2-4e20-4aab-aeb5-d8f7646e46d0/2020RW1%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/al-interfaces>)

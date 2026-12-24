@@ -6,6 +6,7 @@ productArea: "Finance"
 releaseStatus: "General availability"
 gaDate: "October 2023"
 tags:
+  - cloud
   - onprem
   - replacement
 ---

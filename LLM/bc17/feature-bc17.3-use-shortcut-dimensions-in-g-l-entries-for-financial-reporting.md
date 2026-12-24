@@ -6,7 +6,7 @@ productArea: "Application"
 functionalArea: "Financial Business Intelligence"
 releaseStatus: "General availability"
 previewDate: "December 2020"
-gaDate: "January 2021"
+gaDate: "January 11, 2021"
 tags:
   - cloud
   - onprem
@@ -17,8 +17,8 @@ tags:
 
 ## Description
 
-Makes configured shortcut dimensions available on entry pages so users can filter financial information by values such as area and export those columns for analysis.
+Set shortcut dimensions in General Ledger Setup to filter general ledger, customer ledger, and vendor ledger entries by dimension values. Export the dimension columns to Excel for ad hoc analysis.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-17-3>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/use-shortcut-dimensions-gl-entries-financial-reporting>)

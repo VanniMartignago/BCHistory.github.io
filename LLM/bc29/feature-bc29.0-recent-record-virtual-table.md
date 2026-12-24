@@ -3,6 +3,7 @@ majorVersion: 29
 minorVersion: "29.0"
 releaseWave: "2026 release wave 2"
 tags:
+  - cloud
   - onprem
   - addition
 ---

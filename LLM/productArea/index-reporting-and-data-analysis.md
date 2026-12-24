@@ -5,6 +5,9 @@ productArea: "Reporting and data analysis"
 # Reporting and data analysis
 
 - [BC 18.0 · Use one-dimensional barcodes in online reports](../bc18/feature-bc18.0-use-one-dimensional-barcodes-in-online-reports.md)
+- [BC 19.0 · Remove legacy sales document reports 204 through 207](../bc19/feature-bc19.0-remove-legacy-sales-document-reports-204-through-207.md)
+- [BC 20.0 · Manage layouts from the Report Layouts page](../bc20/feature-bc20.0-manage-layouts-from-the-report-layouts-page.md)
+- [BC 22.0 · Configure date and number formats by report region](../bc22/feature-bc22.0-configure-date-and-number-formats-by-report-region.md)
 - [BC 23.3 · Translatable Excel layouts](../bc23/feature-bc23.3-translatable-excel-layouts.md)
 - [BC 23.3 · Make use of static and runtime metadata available in Excel layouts](../bc23/feature-bc23.3-make-use-of-static-and-runtime-metadata-available-in-excel-layouts.md)
 - [BC 24.0 · Power BI dashboards for core ERP](../bc24/feature-bc24.0-power-bi-dashboards-for-core-erp.md)

@@ -5,7 +5,7 @@ releaseWave: "2022 release wave 1"
 productArea: "Application"
 releaseStatus: "General availability"
 previewDate: "March 2022"
-gaDate: "April 2022"
+gaDate: "April 1, 2022"
 tags:
   - cloud
   - onprem
@@ -16,9 +16,9 @@ tags:
 
 ## Description
 
-Set default dimensions on a location card. When a document line specifies that location, Business Central copies its dimensions to the line. Users can adjust the copied values, subject to any posting requirements.
+Define default dimensions on the Location Card. The values flow to document lines that specify the location, and administrators can require dimension values before posting and use them in priority and combination rules.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/set-default-dimensions-locations>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/set-default-dimensions-locations>)
 - [Blog source](<https://yzhums.com/23245/>)

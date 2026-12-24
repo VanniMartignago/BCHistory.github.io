@@ -4,8 +4,8 @@ minorVersion: "22.0"
 releaseWave: "2023 release wave 1"
 productArea: "Application"
 releaseStatus: "General availability"
-previewDate: "March 2023"
-gaDate: "April 2023"
+previewDate: "March 1, 2023"
+gaDate: "April 1, 2023"
 tags:
   - cloud
   - onprem
@@ -16,9 +16,9 @@ tags:
 
 ## Description
 
-Filter source records when running Create Inventory Put-away, Pick, or Movement. This lets warehouse users control which eligible lines are included in the documents created by the batch job.
+Filter source lines by location, item, job task, production order line, or the applicable source-line date when creating inventory put-aways, picks, and movements in batch.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/define-content-created-warehouse-documents-filters>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/define-content-created-warehouse-documents-filters>)
 - [Blog source](<https://yzhums.com/35702/>)

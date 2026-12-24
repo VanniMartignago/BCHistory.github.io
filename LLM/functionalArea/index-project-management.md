@@ -6,6 +6,8 @@ functionalArea: "Project Management"
 
 - [BC 14.0 · Copy customer default dimensions to new jobs](../bc14/feature-bc14.0-copy-customer-default-dimensions-to-new-jobs.md)
 - [BC 15.2 · Include job information in archived sales and purchase documents](../bc15/feature-bc15.2-include-job-information-in-archived-sales-and-purchase-documents.md)
+- [BC 19.0 · Set up time sheets and enter time on mobile devices](../bc19/feature-bc19.0-set-up-time-sheets-and-enter-time-on-mobile-devices.md)
+- [BC 21.0 · Track items on job planning lines](../bc21/feature-bc21.0-track-items-on-job-planning-lines.md)
 - [BC 24.0 · Improved project invoicing](../bc24/feature-bc24.0-improved-project-invoicing.md)
 - [BC 24.0 · Archive and restore projects](../bc24/feature-bc24.0-archive-and-restore-projects.md)
 - [BC 24.0 · Enter time sheets more productively](../bc24/feature-bc24.0-enter-time-sheets-more-productively.md)

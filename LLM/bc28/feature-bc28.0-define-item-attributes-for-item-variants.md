@@ -16,8 +16,8 @@ tags:
 
 ## Description
 
-Allows item variants to inherit item attributes and adjust their attribute values to represent differences such as color or size.
+Allows item variants to inherit item attributes and adjust or remove attribute values for differences such as color or size. Users can force synchronization from the item to its variants with the Update Variant Attributes action.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-28-0>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/define-item-attributes-item-variants>)

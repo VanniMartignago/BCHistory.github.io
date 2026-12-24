@@ -4,6 +4,7 @@ minorVersion: "15.0"
 releaseWave: "2019 release wave 2"
 releaseStatus: "Released"
 tags:
+  - cloud
   - onprem
   - removal
 ---

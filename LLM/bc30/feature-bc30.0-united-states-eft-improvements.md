@@ -6,6 +6,7 @@ productArea: "Country/region"
 countryRegion: "United States"
 releaseStatus: "Under investigation; planned wave"
 tags:
+  - cloud
   - onprem
   - enhancement
 ---

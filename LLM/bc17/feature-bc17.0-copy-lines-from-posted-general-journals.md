@@ -6,7 +6,7 @@ productArea: "Application"
 functionalArea: "Finance"
 releaseStatus: "General availability"
 previewDate: "August 2020"
-gaDate: "October 2020"
+gaDate: "October 1, 2020"
 tags:
   - cloud
   - onprem
@@ -17,9 +17,9 @@ tags:
 
 ## Description
 
-When Copy to Posted Jnl. Lines is enabled on a general journal template, Business Central retains posted lines so users can copy them back into a journal. A batch can be copied with a different posting date or with opposite signs when preparing a correction.
+Enable Copy to Posted Jnl. Lines to retain posted lines. Copy selected posted lines or all lines from a G/L register to a journal, optionally changing the posting date or document number or reversing the signs.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/use-copy-journal-function-general-journals-gl-registers-when-reversing-entries>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/use-copy-journal-function-general-journals-gl-registers-when-reversing-entries>)
 - [Blog source](<https://yzhums.com/1335/>)

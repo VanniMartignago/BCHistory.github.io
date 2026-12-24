@@ -7,6 +7,7 @@ countryRegion: "Italy"
 releaseStatus: "General availability"
 gaDate: "June 2020"
 tags:
+  - cloud
   - onprem
   - enhancement
 ---

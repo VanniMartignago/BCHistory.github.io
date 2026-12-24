@@ -5,8 +5,8 @@ releaseWave: "2023 release wave 1"
 productArea: "Application"
 functionalArea: "Finance"
 releaseStatus: "General availability"
-previewDate: "March 2023"
-gaDate: "April 2023"
+previewDate: "March 1, 2023"
+gaDate: "April 1, 2023"
 tags:
   - cloud
   - onprem
@@ -17,9 +17,9 @@ tags:
 
 ## Description
 
-Preview posting shows the expected entries for item journals and additional journals and documents before posting. This lets users inspect the effects and correct data before creating ledger entries.
+Review the entries a posting would create before committing it. Preview Posting extends to additional warehouse receipts and shipments, physical inventory and production documents, and item reclassification, consumption, capacity, and revaluation journals.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/preview-item-journals-before-posting>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/preview-item-journals-before-posting>)
 - [Blog source](<https://yzhums.com/35497/>)

@@ -6,6 +6,7 @@ productArea: "Service and platform"
 releaseStatus: "General availability"
 gaDate: "July 2025"
 tags:
+  - cloud
   - onprem
   - replacement
 ---

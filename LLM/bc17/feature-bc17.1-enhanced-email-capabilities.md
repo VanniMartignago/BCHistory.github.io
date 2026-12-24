@@ -5,7 +5,7 @@ releaseWave: "2020 release wave 2"
 productArea: "Application"
 releaseStatus: "General availability"
 previewDate: "August 2020"
-gaDate: "November 2020"
+gaDate: "November 11, 2020"
 tags:
   - cloud
   - onprem
@@ -16,8 +16,8 @@ tags:
 
 ## Description
 
-Improves email communication with support for multiple accounts, distribution groups, and attachment management, enabling businesses to send documents through modern email providers.
+Send business documents through modern email providers. Configure multiple email accounts and use distribution groups and improved attachment handling.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-17-1>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/enhanced-email-capabilities>)

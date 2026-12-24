@@ -3,7 +3,7 @@ majorVersion: 29
 minorVersion: "29.0"
 releaseWave: "2026 release wave 2"
 productArea: "Expense Agent"
-releaseStatus: "Public preview"
+releaseStatus: "General availability"
 tags:
   - cloud
   - enhancement
@@ -13,7 +13,7 @@ tags:
 
 ## Description
 
-Extends mileage calculations in Expense Agent with date ranges and vehicle types for applying appropriate reimbursement rates.
+Extends mileage calculations in Expense Agent with date ranges and vehicle types for applying appropriate reimbursement rates. Microsoft lists general availability in Business Central update 29.2.
 
 ## Sources
 

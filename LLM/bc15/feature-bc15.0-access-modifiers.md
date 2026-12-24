@@ -7,6 +7,7 @@ releaseStatus: "General availability"
 previewDate: "August 2019"
 gaDate: "October 2019"
 tags:
+  - cloud
   - onprem
   - addition
 ---

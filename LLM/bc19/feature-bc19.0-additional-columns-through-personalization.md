@@ -3,7 +3,9 @@ majorVersion: 19
 minorVersion: "19.0"
 releaseWave: "2021 release wave 2"
 productArea: "Application"
-gaDate: "October 2021"
+releaseStatus: "General availability"
+previewDate: "September 2021"
+gaDate: "October 1, 2021"
 tags:
   - cloud
   - onprem
@@ -14,8 +16,8 @@ tags:
 
 ## Description
 
-Makes more fields available for users to add to pages through personalization, allowing each role to see additional relevant information without an extension.
+Personalize pages to expose additional fields such as order references on receipt and shipment lines, balance-at-date columns on bank accounts, External Document No. on journals, and source fields on general ledger entries.
 
 ## Sources
 
-- [Primary source](<https://download.microsoft.com/download/f/a/1/fa1c383b-cdc8-4053-baa1-86887b96a355/2021RW2%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/add-additional-columns-through-personalization-various-pages-gain-more-insight>)

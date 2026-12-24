@@ -6,6 +6,7 @@ productArea: "Development"
 releaseStatus: "General availability"
 gaDate: "April 2025"
 tags:
+  - cloud
   - onprem
   - addition
 ---

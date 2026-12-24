@@ -3,7 +3,9 @@ majorVersion: 16
 minorVersion: "16.0"
 releaseWave: "2020 release wave 1"
 productArea: "Modern client"
-gaDate: "April 2020"
+releaseStatus: "General availability"
+previewDate: "February 2020"
+gaDate: "April 1, 2020"
 tags:
   - cloud
   - onprem
@@ -14,8 +16,8 @@ tags:
 
 ## Description
 
-Import profiles and UI customizations.
+Import a ZIP package of exported profiles and their UI customizations. The wizard previews the profiles and lets administrators choose which existing profiles to overwrite, supporting backup and reuse across environments.
 
 ## Sources
 
-- [Primary source](<https://download.microsoft.com/download/e/a/4/ea431db2-4e20-4aab-aeb5-d8f7646e46d0/2020RW1%20-%20Dynamics%20365%20Business%20Central%20-%20Overview%20Guide.pdf>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave1/dynamics365-business-central/import-profiles-ui-customizations>)

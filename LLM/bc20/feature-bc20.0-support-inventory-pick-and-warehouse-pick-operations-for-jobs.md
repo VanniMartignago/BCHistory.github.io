@@ -5,8 +5,8 @@ releaseWave: "2022 release wave 1"
 productArea: "Application"
 functionalArea: "Warehouse Management"
 releaseStatus: "General availability"
-previewDate: "March 2022"
-gaDate: "April 2022"
+previewDate: "March 1, 2022"
+gaDate: "April 1, 2022"
 tags:
   - cloud
   - onprem
@@ -17,7 +17,7 @@ tags:
 
 ## Description
 
-Supports inventory and warehouse picks for job-related item consumption, adapting the process to the location's warehouse configuration.
+Enable inventory and warehouse picks for jobs in Feature Management. Create either pick type from an open Job Card for eligible item planning lines and locations configured to require picking.
 
 ## Sources
 

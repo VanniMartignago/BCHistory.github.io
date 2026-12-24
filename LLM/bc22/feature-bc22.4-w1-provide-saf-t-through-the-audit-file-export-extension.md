@@ -6,6 +6,7 @@ productArea: "Country/region"
 countryRegion: "W1"
 functionalArea: "Finance"
 releaseStatus: "General availability"
+gaDate: "April 1, 2023"
 tags:
   - cloud
   - onprem
@@ -16,8 +17,8 @@ tags:
 
 ## Description
 
-Moves SAF-T functionality into the W1 application and provides a generic audit file framework through the Audit File Export extension, making the capability available for supported localizations.
+Use the Audit File Export extension to map G/L accounts and VAT codes, control exported dimensions, and generate SAF-T or SIE files directly or through the job queue. The extension also imports SIE files.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-22-4>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/audit-file-export>)

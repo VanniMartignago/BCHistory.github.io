@@ -58,3 +58,5 @@ majorVersion: BC24
 - [BC 24.4 · Italy — Report vendors in deny-listed jurisdictions](feature-bc24.4-italy-report-vendors-in-deny-listed-jurisdictions.md)
 - [BC 24.4 · Mexico — Upgrade the Carta Porte complement to version 3.1](feature-bc24.4-mexico-upgrade-the-carta-porte-complement-to-version-3-1.md)
 - [BC 24.0 · Define Copilot prompt actions on AL pages](feature-bc24.0-define-copilot-prompt-actions-on-al-pages.md)
+- [BC 24.0 · View and filter users with additional user details](feature-bc24.0-view-and-filter-users-with-additional-user-details.md)
+- [BC 24.0 · Assign salesperson to customer ship-to addresses](feature-bc24.0-assign-salesperson-to-customer-ship-to-addresses.md)

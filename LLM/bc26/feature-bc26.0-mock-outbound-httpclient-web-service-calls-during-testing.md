@@ -7,7 +7,6 @@ releaseStatus: "General availability"
 previewDate: "April 2025"
 gaDate: "April 2025"
 tags:
-  - cloud
   - onprem
   - addition
 ---
@@ -16,8 +15,9 @@ tags:
 
 ## Description
 
-Lets AL tests intercept outbound HttpClient requests and provide controlled responses, enabling isolated testing without calling the external service.
+Lets AL tests intercept outbound HttpClient requests and supply controlled responses without calling an external service. Microsoft documents this test capability as supported only in Business Central on-premises, including test containers.
 
 ## Sources
 
 - [Primary source](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-26-0>)
+- [Official documentation](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-httpclient-mock-outbound-calls>)
