@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-24 — BC23 AL namespaces
+
+- V245 adds AL namespaces, separately from later BC28/29 namespace improvements. Microsoft release plan confirms preview and GA dates; cloud/on-premises use project defaults. Excel/JSON parity: 1,182. Based on unmerged V244 and predecessor versions.
+
 ## 2026-12-24 — BC27 RecordRef fields by name
 
 - V244 adds RecordRef.Field(Text) and FieldExist(Text) overloads for runtime 16.0, associated with BC27 by the approved feature-specific blog. Microsoft method documentation confirms both overloads and runtime. Minor defaults to 27.0; preview/GA status and dates are not inferred. Cloud/on-premises are project defaults. Excel/JSON parity: 1,181. Based on pending V243/V242/V241/V240 branches.
