@@ -107,3 +107,4 @@ majorVersion: BC29
 - [BC 29.0 · Remove SOAP publishing for Microsoft UI pages](feature-bc29.0-remove-soap-publishing-for-microsoft-ui-pages.md)
 - [BC 29.0 · Resolve creator and modifier names through system audit FlowFields](feature-bc29.0-resolve-creator-and-modifier-names-through-system-audit-flowfields.md)
 - [BC 29.0 · Autofill fields from copied text with Auto paste](feature-bc29.0-autofill-fields-from-copied-text-with-auto-paste.md)
+- [BC 29.0 · Use ReadCommitted isolation for query data reads](feature-bc29.0-use-readcommitted-isolation-for-query-data-reads.md)

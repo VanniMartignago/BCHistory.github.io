@@ -4,8 +4,8 @@ minorVersion: "21.0"
 releaseWave: "2022 release wave 2"
 productArea: "Application"
 releaseStatus: "General availability"
-previewDate: "September 2022"
-gaDate: "October 2022"
+previewDate: "September 1, 2022"
+gaDate: "October 1, 2022"
 tags:
   - cloud
   - onprem
@@ -16,9 +16,9 @@ tags:
 
 ## Description
 
-The Connect your files to the cloud assisted setup lets administrators configure how Business Central uses OneDrive for Business for opening and sharing files.
+Use OneDrive Setup to enable system and application integrations independently and help migrate legacy OneDrive or SharePoint settings. On-premises administrators can also configure the connection in this guide.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/configure-onedrive-integration>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/configure-onedrive-integration>)
 - [Blog source](<https://yzhums.com/29685/>)

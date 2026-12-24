@@ -6,8 +6,8 @@ productArea: "Country/region"
 countryRegion: "Sweden"
 functionalArea: "Exchanging Data Electronically"
 releaseStatus: "General availability"
-previewDate: "April 2023"
-gaDate: "May 2023"
+previewDate: "April 1, 2023"
+gaDate: "May 1, 2023"
 tags:
   - cloud
   - onprem
@@ -18,8 +18,8 @@ tags:
 
 ## Description
 
-Delivers the Swedish localization as an extension and provides a data upgrade path from the previous localization.
+Deploy the Swedish localization as an extension. An upgrade migrates data from the earlier localization to the new extension.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-22-1>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/swedish-localization-app--delocalization>)

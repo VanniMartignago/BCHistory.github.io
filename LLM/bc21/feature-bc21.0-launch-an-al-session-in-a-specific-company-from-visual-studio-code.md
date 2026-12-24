@@ -4,8 +4,8 @@ minorVersion: "21.0"
 releaseWave: "2022 release wave 2"
 productArea: "Modern developer tools"
 releaseStatus: "General availability"
-previewDate: "September 2022"
-gaDate: "October 2022"
+previewDate: "September 1, 2022"
+gaDate: "October 1, 2022"
 tags:
   - cloud
   - onprem
@@ -16,9 +16,9 @@ tags:
 
 ## Description
 
-Set the startupCompany property in an AL launch configuration so Business Central opens directly in the intended company when running or debugging an extension.
+Set startupCompany in the Visual Studio Code launch.json configuration to choose the company when running or debugging Business Central from the editor.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/launch-specific-company-visual-studio-code>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/launch-specific-company-visual-studio-code>)
 - [Blog source](<https://yzhums.com/29115/>)

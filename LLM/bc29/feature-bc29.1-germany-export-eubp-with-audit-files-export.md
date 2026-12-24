@@ -7,6 +7,7 @@ countryRegion: "Germany"
 functionalArea: "Finance"
 releaseStatus: "Public preview"
 tags:
+  - cloud
   - onprem
   - enhancement
 ---

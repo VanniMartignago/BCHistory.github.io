@@ -139,3 +139,4 @@ majorVersion: BC26
 - [BC 26.3 · Include AL system symbols with Business Central Server](feature-bc26.3-include-al-system-symbols-with-business-central-server.md)
 - [BC 26.0 · Read the current call stack without raising an error](feature-bc26.0-read-the-current-call-stack-without-raising-an-error.md)
 - [BC 26.0 · Host a single user control on an AL page](feature-bc26.0-host-a-single-user-control-on-an-al-page.md)
+- [BC 26.0 · Generate negative keys with AutoSplitKey before the first row](feature-bc26.0-generate-negative-keys-with-autosplitkey-before-the-first-row.md)

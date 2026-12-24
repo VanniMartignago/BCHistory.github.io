@@ -5,7 +5,7 @@ releaseWave: "2021 release wave 1"
 productArea: "Modern developer tools"
 releaseStatus: "General availability"
 previewDate: "September 2021"
-gaDate: "September 2021"
+gaDate: "September 1, 2021"
 tags:
   - cloud
   - onprem
@@ -16,8 +16,8 @@ tags:
 
 ## Description
 
-Validates per-tenant extensions before an upgrade, checking dependencies, compilation, breaking schema changes, and duplicate object IDs so upgrades can proceed only after validation succeeds.
+Validate per-tenant extensions during an environment upgrade. Check dependencies, compilation, schema compatibility and duplicate object IDs before allowing the upgrade to proceed.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-18-5>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/extension-validation-upgrade>)

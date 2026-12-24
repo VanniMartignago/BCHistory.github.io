@@ -4,8 +4,8 @@ minorVersion: "22.1"
 releaseWave: "2023 release wave 1"
 productArea: "Adapt faster with Power Platform"
 releaseStatus: "General availability"
-previewDate: "April 2023"
-gaDate: "May 2023"
+previewDate: "April 4, 2023"
+gaDate: "May 1, 2023"
 tags:
   - cloud
   - onprem
@@ -16,8 +16,8 @@ tags:
 
 ## Description
 
-Lets administrators enable or disable automatic event-driven synchronization for individual Dataverse integration table mappings, reducing synchronization load when many coupled records change frequently.
+Enable or disable event-driven synchronization with Dataverse for each table on Integration Table Mappings. Existing integrations retain the enabled default.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-22-1>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/turn-off-event-based-synch-specific-integration-table-mappings>)

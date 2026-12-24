@@ -5,6 +5,7 @@ releaseWave: "2021 release wave 2"
 productArea: "Modern client"
 releaseStatus: "Released"
 tags:
+  - cloud
   - onprem
   - replacement
 ---

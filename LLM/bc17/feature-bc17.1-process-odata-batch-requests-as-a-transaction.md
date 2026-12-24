@@ -3,6 +3,7 @@ majorVersion: 17
 minorVersion: "17.1"
 releaseWave: "2020 release wave 2"
 tags:
+  - cloud
   - onprem
   - addition
 ---

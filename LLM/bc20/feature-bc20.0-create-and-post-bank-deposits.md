@@ -4,8 +4,8 @@ minorVersion: "20.0"
 releaseWave: "2022 release wave 1"
 productArea: "Application"
 releaseStatus: "General availability"
-previewDate: "March 2022"
-gaDate: "April 2022"
+previewDate: "March 7, 2022"
+gaDate: "April 1, 2022"
 tags:
   - cloud
   - onprem
@@ -16,9 +16,11 @@ tags:
 
 ## Description
 
-Record all transactions that make up a bank deposit in one document and post them together. Posted deposit details remain available for reviewing individual transactions and reconciling the bank account.
+Group incoming transactions in one bank deposit, apply lines to outstanding invoices or credit memos, and post the deposit as a lump sum for bank reconciliation.
+
+**Search terms** fatturazione
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/bank-deposits>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/bank-deposits>)
 - [Blog source](<https://yzhums.com/23796/>)

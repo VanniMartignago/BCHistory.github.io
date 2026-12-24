@@ -6,6 +6,7 @@ productArea: "Development"
 releaseStatus: "General availability"
 gaDate: "August 2020"
 tags:
+  - cloud
   - onprem
   - replacement
 ---

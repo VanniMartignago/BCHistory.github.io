@@ -42,3 +42,4 @@ majorVersion: BC18
 - [BC 18.0 · Find Business Central contacts directly in Microsoft Teams](feature-bc18.0-find-business-central-contacts-directly-in-microsoft-teams.md)
 - [BC 18.0 · Use one-dimensional barcodes in online reports](feature-bc18.0-use-one-dimensional-barcodes-in-online-reports.md)
 - [BC 18.0 · Synchronize item availability to Dynamics 365 Sales](feature-bc18.0-synchronize-item-availability-to-dynamics-365-sales.md)
+- [BC 18.0 · Show contextual visual guidance in the client](feature-bc18.0-show-contextual-visual-guidance-in-the-client.md)

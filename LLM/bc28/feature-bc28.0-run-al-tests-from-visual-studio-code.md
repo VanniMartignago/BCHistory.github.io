@@ -14,7 +14,7 @@ tags:
 
 ## Description
 
-Adds built-in Visual Studio Code Test Explorer support for discovering and running AL tests from the development workspace.
+Adds built-in Visual Studio Code Test Explorer support for discovering and running AL tests from the active workspace, including debugging and procedure coverage. Microsoft supports online sandboxes and local on-premises servers, but not production environments. AI tests and some test-runner event dependencies are not supported.
 
 ## Sources
 

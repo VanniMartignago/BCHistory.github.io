@@ -6,6 +6,7 @@ productArea: "Finance"
 functionalArea: "Fixed Assets"
 releaseStatus: "General availability"
 tags:
+  - cloud
   - onprem
   - enhancement
 ---

@@ -4,7 +4,8 @@ minorVersion: "17.0"
 releaseWave: "2020 release wave 2"
 productArea: "Governance and administration"
 functionalArea: "Sales"
-gaDate: "October 2020"
+releaseStatus: "General availability"
+gaDate: "October 1, 2020"
 tags:
   - cloud
   - onprem
@@ -15,8 +16,8 @@ tags:
 
 ## Description
 
-Lets customers purchase additional production environments, each with associated sandbox environments, to support additional workloads and testing needs.
+Purchase additional online production environments through a CSP partner. At launch, each additional production environment included three sandbox environments and 4 GB of tenant-wide database capacity. Administrators could create these environments and see their quotas in the admin center.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics/s-e/365business/msdbcentralonprem20wave2_delta>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/support-unlimited-number-production-sandbox-environments>)

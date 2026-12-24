@@ -4,6 +4,7 @@ minorVersion: "16.0"
 releaseWave: "2020 release wave 1"
 releaseStatus: "Released"
 tags:
+  - cloud
   - onprem
   - deprecation
 ---

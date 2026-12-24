@@ -13,4 +13,7 @@ productArea: "Productive with Microsoft 365"
 - [BC 21.0 · Improved Microsoft 365 collaboration](../bc21/feature-bc21.0-improved-microsoft-365-collaboration.md)
 - [BC 21.1 · Access Business Central with your Microsoft 365 license](../bc21/feature-bc21.1-access-business-central-with-your-microsoft-365-license.md)
 - [BC 21.1 · Embed Business Central in Teams tabs](../bc21/feature-bc21.1-embed-business-central-in-teams-tabs.md)
+- [BC 22.0 · Improve Business Central record cards in Microsoft Teams](../bc22/feature-bc22.0-improve-business-central-record-cards-in-microsoft-teams.md)
+- [BC 22.0 · Set up Business Central access with Microsoft 365 licenses through a wizard](../bc22/feature-bc22.0-set-up-business-central-access-with-microsoft-365-licenses-through-a-wizard.md)
+- [BC 22.0 · Hide Business Central record summaries on new Teams cards](../bc22/feature-bc22.0-hide-business-central-record-summaries-on-new-teams-cards.md)
 - [BC 28.0 · Stay in flow of work with updated Outlook integration](../bc28/feature-bc28.0-stay-in-flow-of-work-with-updated-outlook-integration.md)

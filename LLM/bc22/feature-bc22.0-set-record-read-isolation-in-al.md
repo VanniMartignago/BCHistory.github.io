@@ -4,8 +4,8 @@ minorVersion: "22.0"
 releaseWave: "2023 release wave 1"
 productArea: "Modern developer tools"
 releaseStatus: "General availability"
-previewDate: "March 2023"
-gaDate: "April 2023"
+previewDate: "March 1, 2023"
+gaDate: "April 1, 2023"
 tags:
   - cloud
   - onprem
@@ -16,9 +16,9 @@ tags:
 
 ## Description
 
-The ReadIsolation property lets AL developers choose the isolation level for reads on a record instance. This provides more control over read consistency and locking within a transaction.
+Set ReadIsolation on an individual record instance to control database reads. AL supports Default, ReadCommitted, ReadUncommitted, RepeatableRead, and UpdLock.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/control-database-locking-behavior>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/control-database-locking-behavior>)
 - [Blog source](<https://yzhums.com/35994/>)

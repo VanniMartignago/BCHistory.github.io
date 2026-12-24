@@ -6,6 +6,7 @@ productArea: "Country/region"
 countryRegion: "France"
 releaseStatus: "Public preview"
 tags:
+  - cloud
   - onprem
   - replacement
 ---

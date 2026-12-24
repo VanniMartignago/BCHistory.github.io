@@ -5,6 +5,7 @@ releaseWave: "2027 release wave 1"
 productArea: "Governance and administration"
 releaseStatus: "Planned"
 tags:
+  - cloud
   - onprem
   - replacement
 ---

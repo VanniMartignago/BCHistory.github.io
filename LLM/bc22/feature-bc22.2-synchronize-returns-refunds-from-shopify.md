@@ -4,10 +4,9 @@ minorVersion: "22.2"
 releaseWave: "2023 release wave 1"
 functionalArea: "Sales"
 releaseStatus: "General availability"
-gaDate: "June 2023"
+gaDate: "June 12, 2023"
 tags:
   - cloud
-  - onprem
   - enhancement
 ---
 
@@ -15,8 +14,8 @@ tags:
 
 ## Description
 
-Imports returns and refunds recorded in Shopify into Business Central as part of order synchronization.
+Import returns and refunds with their Shopify orders. Configure return locations and refund accounts, then choose manual or automatic credit memo creation for imported refunds.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-22-2>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/synchronize-returns-refunds-shopify>)

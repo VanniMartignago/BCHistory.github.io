@@ -7,6 +7,7 @@ countryRegion: "Switzerland"
 releaseStatus: "General availability"
 gaDate: "April 2020"
 tags:
+  - cloud
   - onprem
   - addition
 ---
