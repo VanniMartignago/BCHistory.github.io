@@ -1,5 +1,10 @@
 # Business Central research checkpoint
 
+## 2026-12-24 — Nightly 20-URL batch
+
+- Baseline 07641d1; 20 URLs selected and opened from the pending queue, 17 complete and three pending: 40817 (SystemId historical introduction), 41586 (report-request-page teaching-tip release attribution), and 44397 (large code sample and SystemId history). Ledger `log_pr/reviews-nightly-2026-12-24.txt`; selection `log_pr/selected-nightly-2026-12-24.txt`. Queue: 218 unopened, 10,143 awaiting review, zero retries for access errors. Three newly discovered Microsoft documents were registered, two already opened for limited feature evidence.
+- V244 adds Find RecordRef fields by name in AL (BC27, runtime16), V245 adds Organize AL objects with namespaces (BC23), and V246 adds Warn when tables approach SQL column limits (BC29). Their commits f7eb523, 73df16c and 8038a1d are on `update/bc-features-v246`, based on unmerged V243 and predecessors. Workbook/JSON parity verified on 1,183 features. Registry changes remain on `update/nightly-compact-review`; reconcile both branches when authorized. No PR/merge. Usage counters unavailable; 20-URL fallback used without asserting quota compliance.
+
 ## 2026-12-22 — Nightly next 20 URL batch
 
 - Baseline a0bfe61; selected 20 from pending approved Yun Zhu articles. Completed 19, one remains in review: https://yzhums.com/37488/ requires a decision about separately documenting SaaS production and sandbox Basic Auth removals, BC21/22; blog and Microsoft wording require lifecycle reconciliation. Ledger `log_pr/reviews-nightly-next-2026-12-22.txt`, selected list `log_pr/selected-nightly-next-2026-12-22.txt`. Queue: 217 unopened, 10,158 awaiting review, 0 access errors. One newly discovered Microsoft Learn URL was queued. The prior batch's unresolved items are preserved.
