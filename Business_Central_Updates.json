@@ -22456,5 +22456,24 @@
     "primarySource": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave2/smb/dynamics365-business-central/segment-al-code-reduce-naming-conflicts-namespaces",
     "officialDocumentation": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-namespaces-overview",
     "blogSource": "https://yzhums.com/42262/"
+  },
+  {
+    "majorVersion": "29",
+    "minorVersion": "29.0",
+    "releaseWave": "2026 release wave 2",
+    "productArea": "Modern developer tools",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "Warn when tables approach SQL column limits",
+    "description": "AL compiler warnings AL0914 and AL0915 flag tables or table extensions with many fields that may limit extensibility because the combined SQL column count is constrained.",
+    "changeType": "Enhancement",
+    "releaseStatus": null,
+    "previewDate": null,
+    "gaDate": null,
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/diagnostics/diagnostic-al914",
+    "officialDocumentation": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/diagnostics/diagnostic-al915",
+    "blogSource": "https://yzhums.com/76053/"
   }
 ]
