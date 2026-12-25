@@ -22532,5 +22532,24 @@
     "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/access-worksheet-pages-mobile-phones",
     "officialDocumentation": null,
     "blogSource": "https://yzhums.com/44625/"
+  },
+  {
+    "majorVersion": "18",
+    "minorVersion": "18.0",
+    "releaseWave": "2021 release wave 1",
+    "productArea": "User experience",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "Show in-app contextual help and teaching tips",
+    "description": "Display contextual visual guidance that introduces important pages, fields, and actions. Developers can author teaching tips for their extensions using AboutTitle and AboutText.",
+    "changeType": "Addition",
+    "releaseStatus": "General availability",
+    "previewDate": "February 1, 2021",
+    "gaDate": "April 1, 2021",
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/in-app-contextual-help-improvements",
+    "officialDocumentation": null,
+    "blogSource": "https://yzhums.com/10931/"
   }
 ]

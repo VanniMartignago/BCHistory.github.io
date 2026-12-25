@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-25 — BC18 contextual help
+
+- V251 adds BC18 in-app contextual help and teaching tips. Microsoft release plan confirms preview February 1 and GA April 1, 2021. Existing BC19/20 records describe later improvements. Cloud/on-prem are project defaults. Excel/JSON parity: 1,187. Based on pending V250 and predecessors.
+
 ## 2026-12-25 — Multiple file upload version correction
 
 - V250 corrects Drag and drop multiple files from BC24.0 to BC25.0: the specific Microsoft 2024 wave 2 release plan confirms GA October 4, 2024. Replaces the non-specific BC24 source and adds the focused approved blog. Excel/JSON parity: 1,186. Based on pending V249 and predecessors.
