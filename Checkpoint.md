@@ -1,5 +1,98 @@
 # Business Central research checkpoint
 
+## 2026-12-25 — Catalog and source review reconciliation
+
+- Prepared the V251 catalog and the accumulated nightly source-review register together for integration. Excel/JSON parity: 1,187 records. Queue: 220 unopened, 10,128 awaiting review, no access errors. Catalog version commits remain separate; earlier references to the review and catalog branches being separate describe their historical state. Outstanding candidate release/version questions remain in the dated checkpoints below.
+
+## 2026-12-25 — BC18 contextual help
+
+- V251 adds BC18 in-app contextual help and teaching tips. Microsoft release plan confirms preview February 1 and GA April 1, 2021. Existing BC19/20 records describe later improvements. Cloud/on-prem are project defaults. Excel/JSON parity: 1,187. Based on pending V250 and predecessors.
+
+## 2026-12-25 — Multiple file upload version correction
+
+- V250 corrects Drag and drop multiple files from BC24.0 to BC25.0: the specific Microsoft 2024 wave 2 release plan confirms GA October 4, 2024. Replaces the non-specific BC24 source and adds the focused approved blog. Excel/JSON parity: 1,186. Based on pending V249 and predecessors.
+
+## 2026-12-25 — BC24 mobile worksheet pages
+
+- V249 adds worksheet page access on Android and iPhone. The archived Microsoft 2024 wave 1 release plan confirms BC24.0 and April 2, 2024 dates, replacing the redirected older 2023 wave 2 source. Cloud/on-prem values use project defaults. Excel/JSON parity: 1,186. Based on pending V248 and predecessors.
+
+## 2026-12-25 — BC25 date/time methods
+
+- V248 adds AL date/time component methods. Microsoft method pages confirm runtime 14.0; Microsoft runtime mapping associates it with BC25, and approved blog https://yzhums.com/55408/ describes the feature. Minor 25.0 is the fallback; GA/status unverified and cloud/on-prem use project defaults. Excel/JSON parity: 1,185. Based on pending V247 and predecessors.
+
+## 2026-12-25 — BC23.4 administrator role
+
+- V247 adds the Business Central Administrator Entra role for administering online environments and the admin center. Microsoft update 23.4 confirms the capability; the feature-specific approved blog supplies context. SaaS only. Excel/JSON parity: 1,184; based on pending V246 and predecessors.
+
+## 2026-12-24 — BC29 SQL column-limit warnings
+
+- V246 adds AL0914/AL0915 warnings on tables with many fields. Microsoft diagnostic pages confirm behavior; approved feature-specific blog associates them with BC29 preview. 29.0 is the default minor, release status and GA remain unverified, and cloud/on-premises use project defaults. Excel/JSON parity: 1,183. Based on unmerged V245 and predecessors.
+
+## 2026-12-24 — BC23 AL namespaces
+
+- V245 adds AL namespaces, separately from later BC28/29 namespace improvements. Microsoft release plan confirms preview and GA dates; cloud/on-premises use project defaults. Excel/JSON parity: 1,182. Based on unmerged V244 and predecessor versions.
+
+## 2026-12-24 — BC27 RecordRef fields by name
+
+- V244 adds RecordRef.Field(Text) and FieldExist(Text) overloads for runtime 16.0, associated with BC27 by the approved feature-specific blog. Microsoft method documentation confirms both overloads and runtime. Minor defaults to 27.0; preview/GA status and dates are not inferred. Cloud/on-premises are project defaults. Excel/JSON parity: 1,181. Based on pending V243/V242/V241/V240 branches.
+
+## 2026-12-22 — BC23 field groups
+
+- V243 adds missing DropDown or Brick field groups through table extensions in BC23, with Microsoft release-plan preview and general availability dates and an approved feature-specific blog. Excel/JSON parity: 1,180; cloud/on-premises are project defaults. Based on pending V242/V241/V240 branches.
+
+## 2026-12-22 — BC 21 attachment source
+
+- V242 adds the specific Yun Zhu attachment/Power Automate tutorial https://yzhums.com/39365/ as the blog source for the existing BC21.3 connector attachment entry. Excel/JSON parity: 1,179. Based on pending V241/V240 branches.
+
+## 2026-12-22 — BC 21 company-data search
+
+- V241 adds one BC 21.0 feature, Search across company data, described as available in 2022 wave 2 by approved Yun Zhu article https://yzhums.com/30639/ and functionally documented by Microsoft https://learn.microsoft.com/en-us/dynamics365/business-central/ui-search-data. The BC23 record describes the later ability to start the search from anywhere and remains separate. The exact minor is unconfirmed and uses the project 21.0 default. Cloud and on-premises values use project defaults; no explicit deployment confirmation was found. Excel/JSON parity: 1,179. V241 is based on the pending V240 branch and has not been merged.
+
+## 2026-12-19 — Report layout record corrected
+
+- At the user's request, V240 replaces the unsupported 29.0 removal assertion with the 29.2 Obsoleted caption and notification documented by Microsoft Support. Microsoft currently describes removal as a future event. The separate 28.0 deprecation record is unchanged; V239's fixed-asset journal source remains included. Excel/JSON parity: 1,178 records. The BC29.2 blog roundup remains queued for full comparison.
+
+## 2026-12-18 — Fixed asset journal approval source
+
+- V239 adds https://yzhums.com/77891/ to the existing fixed asset journal approval record. Blog says unavailable in 29.1 and available in 29.2, whereas Microsoft 29.1 update lists the feature as GA. Release remains 29.1 pending clarification; keep the two sources and ask before changing it. Excel/JSON parity: 1,178.
+
+
+## 2026-12-19 — BC 29.2 article and report layouts
+
+- User-provided approved blog https://thinkaboutit.be/2026/12/quick-tip-whats-in-business-central-2026-release-wave-2-update-29-2/ has been read and remains pending feature-level comparison. It is a release roundup, not a feature-specific blog source. Microsoft Support update 29.2 entry 658846 says Custom Report Layouts is marked obsolete and displays a notification when opened; this conflicts with the catalog entry asserting removal in 29.0. Microsoft base application page describes ObsoleteState Pending from 28.0 and removal in a future version. User decision requested before changing the disputed 29.0 removal record.
+
+## 2026-12-25 — Nightly 20-URL batch
+
+- Baseline 84be255; 20 eligible approved Yun Zhu URLs selected and opened, 19 completed. Remaining https://yzhums.com/46364/ is a 2023 roundup requiring complete linked-feature comparison. Ledger `log_pr/reviews-nightly-2026-12-25.txt`, selection `log_pr/selected-nightly-2026-12-25.txt`. Queue: 220 unopened, 10,127 awaiting review, zero access errors. Five relevant Microsoft documentation URLs were registered, three already accessed for targeted evidence.
+- V247 adds the BC23.4 Business Central Administrator role; V248 adds BC25 AL date/time component methods; V249 adds BC24 mobile worksheet pages; V250 corrects multiple-file drag and drop from BC24 to BC25; V251 adds BC18 in-app contextual help. Excel/JSON parity: 1,187. Final feature branch `update/bc-features-v251` is based on unmerged V246 and predecessors; registry branch remains separate. Commits 1434128, e8b38b6, f8f0f90, 682fa45, 6b70725. No PR or merge. Main advanced to 8f87620 with LLM/workspace changes; catalog, instructions, registry and checkpoint on main are unchanged from their earlier baseline. Usage counters unavailable; 20-URL fallback used without asserting quota compliance.
+
+## 2026-12-24 — Nightly 20-URL batch
+
+- Baseline 07641d1; 20 URLs selected and opened from the pending queue, 17 complete and three pending: 40817 (SystemId historical introduction), 41586 (report-request-page teaching-tip release attribution), and 44397 (large code sample and SystemId history). Ledger `log_pr/reviews-nightly-2026-12-24.txt`; selection `log_pr/selected-nightly-2026-12-24.txt`. Queue: 218 unopened, 10,143 awaiting review, zero retries for access errors. Three newly discovered Microsoft documents were registered, two already opened for limited feature evidence.
+- V244 adds Find RecordRef fields by name in AL (BC27, runtime16), V245 adds Organize AL objects with namespaces (BC23), and V246 adds Warn when tables approach SQL column limits (BC29). Their commits f7eb523, 73df16c and 8038a1d are on `update/bc-features-v246`, based on unmerged V243 and predecessors. Workbook/JSON parity verified on 1,183 features. Registry changes remain on `update/nightly-compact-review`; reconcile both branches when authorized. No PR/merge. Usage counters unavailable; 20-URL fallback used without asserting quota compliance.
+
+## 2026-12-22 — Nightly next 20 URL batch
+
+- Baseline a0bfe61; selected 20 from pending approved Yun Zhu articles. Completed 19, one remains in review: https://yzhums.com/37488/ requires a decision about separately documenting SaaS production and sandbox Basic Auth removals, BC21/22; blog and Microsoft wording require lifecycle reconciliation. Ledger `log_pr/reviews-nightly-next-2026-12-22.txt`, selected list `log_pr/selected-nightly-next-2026-12-22.txt`. Queue: 217 unopened, 10,158 awaiting review, 0 access errors. One newly discovered Microsoft Learn URL was queued. The prior batch's unresolved items are preserved.
+- V241 adds Search across company data, V242 adds a focused blog to Power Apps and Power Automate support for document attachments, V243 adds Add missing field groups through table extensions. Excel/JSON parity verified on 1,180 features. Final catalog branch `update/bc-features-v243` is based on unmerged V240; V241 and V242 commits are retained. This source-review branch is separate and both sets of changes must be reconciled when a future PR is authorized. No PR or merge was performed. Usage counters unavailable; 20 URLs were selected as the scheduled fallback, but quota compliance cannot be measured.
+
+## 2026-12-22 — Five-URL follow-up
+
+- Completed the BC on-premises cumulative-update index 26288; recorded 118 new distinct Microsoft Support URLs for independent content review. Nightly batch now 16 of 20 complete; four pending. Queue: 216 unopened, 10,177 awaiting review, no access errors.
+- 22165: 2021 API tutorial shows production-to-sandbox copying predating BC19.0, while the BC19.0 catalog entry describes an improvement but marks it Addition; exact attribution remains ambiguous. 22189: geolocation tutorial does not establish introduction release. 22206: Microsoft deprecation guidance says removal in 2022 wave 1, but also gives October 1, 2022 as the SaaS enforcement date; release attribution needs further evidence. Official source: https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-features-platform#web-service-access-keys-basic-auth-for-business-central-online. 28748: CC/BCC article says a default mechanism will be deprecated without a release; later removal and whether it is a separate catalog record remain unverified. No catalog changes.
+
+## 2026-12-22 — Follow-up on seven pending URLs
+
+- Re-examined all seven. Completed 17290 (existing user time and Azure sign-in guidance) and 28730 (NAV download index outside BC 13+). Five remain in content review: 22165 (Admin Center API; existing production-copy release discrepancy), 22189 (geolocation module introduction unknown), 22206 (online basic-auth removal attribution), 26288 (BC download/release index, linked updates still need triage), and 28748 (CC/BCC default deprecation needs release evidence). No catalog records added or changed. Nightly batch now 15 fully reviewed of 20.
+
+## 2026-12-22 — Nightly compact batch
+
+- Usage counters unavailable; accessed 20 queued URLs, of which 13 received complete content/catalog reviews and seven remain pending. No features added or modified. See `log_pr/selected-nightly-2026-12-22.txt` and `log_pr/reviews-nightly-2026-12-22.txt`. Seven pages need deeper feature/version or full-index review (17290, 22165, 22189, 22206, 26288, 28730, 28748); the ten unfinished pages from the previous nightly batch also remain queued. Queue: 98 unopened, 10,180 awaiting review, zero access errors. This batch did not meet 20 completed reviews; no claim is made that usage limits were respected.
+
+## 2026-12-21 — Nightly compact batch
+
+- Quota counters unavailable; selected and retrieved 20 queued URLs. Nine fully reviewed, one duplicate translation excluded, and 10 of the original 20 remain pending feature/version comparison. Ledger `log_pr/reviews-nightly-compact.txt`; selected list `log_pr/selected-nightly-compact.txt`. No feature or catalog changes. Current queue: 98 unopened, 10,193 awaiting review, zero retries. Resume the 10 unfinished selected pages and replace the duplicate if a full 20 distinct reviews is required. Potential discrepancy: the 2020 Admin Center article shows production-to-sandbox copy already existed, while the BC19.0 catalog record calls it an addition; BC19.1 describes its later extension. User decision requested. The 2021 Jet Reports article mentions planned BC20 Basic Auth deprecation; Microsoft authentication guidance states access keys unsupported online starting October 2022, but exact release attribution and lifecycle need verification.
+
 ## 2026-12-18 — BC 29.2 lifecycle review
 
 - V238 updates eight existing Expense Agent records to general availability, which Microsoft lists in update 29.2. Their introduction minor versions remain 29.0 or 29.1 based on the earlier release notes. The user-provided 29.2 Learn URL, previously marked dead, is accessible and reopened; both user-provided sources remain queued for further verification. Five 29.2 titles need comparison before adding, and Auto paste's exact introduction minor remains unconfirmed. See `log_pr/2026-12-18-update-bc-features-v238.md`. Excel/JSON parity: 1,178 records.
