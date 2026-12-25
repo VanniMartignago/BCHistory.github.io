@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-25 — BC23.4 administrator role
+
+- V247 adds the Business Central Administrator Entra role for administering online environments and the admin center. Microsoft update 23.4 confirms the capability; the feature-specific approved blog supplies context. SaaS only. Excel/JSON parity: 1,184; based on pending V246 and predecessors.
+
 ## 2026-12-24 — BC29 SQL column-limit warnings
 
 - V246 adds AL0914/AL0915 warnings on tables with many fields. Microsoft diagnostic pages confirm behavior; approved feature-specific blog associates them with BC29 preview. 29.0 is the default minor, release status and GA remain unverified, and cloud/on-premises use project defaults. Excel/JSON parity: 1,183. Based on unmerged V245 and predecessors.
