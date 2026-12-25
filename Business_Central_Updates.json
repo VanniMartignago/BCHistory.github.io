@@ -8607,23 +8607,23 @@
     "blogSource": null
   },
   {
-    "majorVersion": "24",
-    "minorVersion": "24.0",
-    "releaseWave": "2024 release wave 1",
+    "majorVersion": "25",
+    "minorVersion": "25.0",
+    "releaseWave": "2024 release wave 2",
     "productArea": "User experience",
     "countryRegion": null,
     "functionalArea": null,
     "feature": "Drag and drop multiple files",
     "description": "Lets users attach multiple files to Business Central records by dragging and dropping them into the client, reducing steps when adding supporting documents.",
     "changeType": "Enhancement",
-    "releaseStatus": null,
+    "releaseStatus": "General availability",
     "previewDate": null,
-    "gaDate": "October 2024",
+    "gaDate": "October 4, 2024",
     "cloud": "Yes",
     "onPrem": "Yes",
-    "primarySource": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/update-versions-24",
+    "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave2/smb/dynamics365-business-central/use-drag-drop-attach-multiple-files",
     "officialDocumentation": null,
-    "blogSource": null
+    "blogSource": "https://yzhums.com/55626/"
   },
   {
     "majorVersion": "24",

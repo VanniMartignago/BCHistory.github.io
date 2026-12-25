@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-25 — Multiple file upload version correction
+
+- V250 corrects Drag and drop multiple files from BC24.0 to BC25.0: the specific Microsoft 2024 wave 2 release plan confirms GA October 4, 2024. Replaces the non-specific BC24 source and adds the focused approved blog. Excel/JSON parity: 1,186. Based on pending V249 and predecessors.
+
 ## 2026-12-25 — BC24 mobile worksheet pages
 
 - V249 adds worksheet page access on Android and iPhone. The archived Microsoft 2024 wave 1 release plan confirms BC24.0 and April 2, 2024 dates, replacing the redirected older 2023 wave 2 source. Cloud/on-prem values use project defaults. Excel/JSON parity: 1,186. Based on pending V248 and predecessors.
