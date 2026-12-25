@@ -1,5 +1,10 @@
 # Business Central research checkpoint
 
+## 2026-12-25 — Nightly 20-URL batch
+
+- Baseline 84be255; 20 eligible approved Yun Zhu URLs selected and opened, 19 completed. Remaining https://yzhums.com/46364/ is a 2023 roundup requiring complete linked-feature comparison. Ledger `log_pr/reviews-nightly-2026-12-25.txt`, selection `log_pr/selected-nightly-2026-12-25.txt`. Queue: 220 unopened, 10,127 awaiting review, zero access errors. Five relevant Microsoft documentation URLs were registered, three already accessed for targeted evidence.
+- V247 adds the BC23.4 Business Central Administrator role; V248 adds BC25 AL date/time component methods; V249 adds BC24 mobile worksheet pages; V250 corrects multiple-file drag and drop from BC24 to BC25; V251 adds BC18 in-app contextual help. Excel/JSON parity: 1,187. Final feature branch `update/bc-features-v251` is based on unmerged V246 and predecessors; registry branch remains separate. Commits 1434128, e8b38b6, f8f0f90, 682fa45, 6b70725. No PR or merge. Main advanced to 8f87620 with LLM/workspace changes; catalog, instructions, registry and checkpoint on main are unchanged from their earlier baseline. Usage counters unavailable; 20-URL fallback used without asserting quota compliance.
+
 ## 2026-12-24 — Nightly 20-URL batch
 
 - Baseline 07641d1; 20 URLs selected and opened from the pending queue, 17 complete and three pending: 40817 (SystemId historical introduction), 41586 (report-request-page teaching-tip release attribution), and 44397 (large code sample and SystemId history). Ledger `log_pr/reviews-nightly-2026-12-24.txt`; selection `log_pr/selected-nightly-2026-12-24.txt`. Queue: 218 unopened, 10,143 awaiting review, zero retries for access errors. Three newly discovered Microsoft documents were registered, two already opened for limited feature evidence.
