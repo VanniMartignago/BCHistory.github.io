@@ -3,6 +3,8 @@ majorVersion: 22
 minorVersion: "22.2"
 releaseWave: "2023 release wave 1"
 functionalArea: "Finance"
+releaseStatus: "General availability"
+gaDate: "June 2, 2023"
 tags:
   - cloud
   - onprem
@@ -13,8 +15,8 @@ tags:
 
 ## Description
 
-Permits a Dataverse connection when its base currency differs from the Business Central local currency, provided the Dataverse currency is configured in Business Central with an exchange rate.
+Connect to Dataverse when its base transaction currency differs from the Business Central local currency. Set up the Dataverse currency code and at least one exchange rate in Business Central first.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-22-2>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/connect-dataverse-when-business-central-local-currency-if-different-dataverse-base-transaction-currency>)

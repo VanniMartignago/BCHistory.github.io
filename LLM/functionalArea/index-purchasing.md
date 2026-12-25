@@ -7,6 +7,8 @@ functionalArea: "Purchasing"
 - [BC 13.0 · Document line tracking](../bc13/feature-bc13.0-document-line-tracking.md)
 - [BC 14.0 · Show vendor invoice numbers in purchase invoice and credit memo lists](../bc14/feature-bc14.0-show-vendor-invoice-numbers-in-purchase-invoice-and-credit-memo-lists.md)
 - [BC 15.2 · Add the Name 2 field to customer and vendor cards](../bc15/feature-bc15.2-add-the-name-2-field-to-customer-and-vendor-cards.md)
+- [BC 16.0 · Use resources in purchase documents](../bc16/feature-bc16.0-use-resources-in-purchase-documents.md)
+- [BC 16.0 · Receive more items than ordered using over-receipt codes](../bc16/feature-bc16.0-receive-more-items-than-ordered-using-over-receipt-codes.md)
 - [BC 17.2 · Application Performance Improvements](../bc17/feature-bc17.2-application-performance-improvements.md)
 - [BC 20.0 · Consolidate customer and vendor balances](../bc20/feature-bc20.0-consolidate-customer-and-vendor-balances.md)
 - [BC 22.0 · Alternative customer/vendor posting groups](../bc22/feature-bc22.0-alternative-customer-vendor-posting-groups.md)

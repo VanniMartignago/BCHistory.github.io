@@ -8,6 +8,7 @@ functionalArea: "Exchanging Data Electronically"
 releaseStatus: "General availability"
 gaDate: "February 2020"
 tags:
+  - cloud
   - onprem
   - enhancement
 ---

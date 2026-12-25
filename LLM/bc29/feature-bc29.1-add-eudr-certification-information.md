@@ -6,6 +6,7 @@ productArea: "Application"
 functionalArea: "Sustainability"
 releaseStatus: "General availability"
 tags:
+  - cloud
   - onprem
   - addition
 ---

@@ -4,6 +4,8 @@ functionalArea: "Service Management"
 
 # Service Management
 
+- [BC 21.0 · Configure email body layouts for service reports](../bc21/feature-bc21.0-configure-email-body-layouts-for-service-reports.md)
+- [BC 21.0 · Include service and non-inventory items in standard service codes](../bc21/feature-bc21.0-include-service-and-non-inventory-items-in-standard-service-codes.md)
 - [BC 23.0 · Demo tool and data for service scenarios](../bc23/feature-bc23.0-demo-tool-and-data-for-service-scenarios.md)
 - [BC 24.0 · Block items, variants, and service items in service transactions](../bc24/feature-bc24.0-block-items-variants-and-service-items-in-service-transactions.md)
 - [BC 24.0 · Correct errors in service invoices](../bc24/feature-bc24.0-correct-errors-in-service-invoices.md)

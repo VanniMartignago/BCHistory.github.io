@@ -4,6 +4,7 @@ minorVersion: "29.0"
 releaseWave: "2026 release wave 2"
 productArea: "Reporting and data analysis"
 tags:
+  - cloud
   - onprem
   - removal
 ---

@@ -6,6 +6,7 @@ productArea: "Reporting and data analysis"
 functionalArea: "Finance"
 releaseStatus: "Released"
 tags:
+  - cloud
   - onprem
   - removal
 ---

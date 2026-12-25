@@ -7,6 +7,7 @@ countryRegion: "Iceland"
 functionalArea: "Finance"
 releaseStatus: "Public preview"
 tags:
+  - cloud
   - onprem
   - addition
 ---

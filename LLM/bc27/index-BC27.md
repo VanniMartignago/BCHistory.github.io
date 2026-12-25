@@ -96,3 +96,4 @@ majorVersion: BC27
 - [BC 27.4 · Export sandbox environment databases^1^](feature-bc27.4-export-sandbox-environment-databases-1.md)
 - [BC 27.5 · Set up Service Participants to Company Information](feature-bc27.5-set-up-service-participants-to-company-information.md)
 - [BC 27.5 · Migrate to the cloud from any SQL database^1^](feature-bc27.5-migrate-to-the-cloud-from-any-sql-database-1.md)
+- [BC 27.0 · Make customized page fields editable](feature-bc27.0-make-customized-page-fields-editable.md)

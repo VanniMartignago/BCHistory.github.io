@@ -5,7 +5,7 @@ releaseWave: "2023 release wave 1"
 productArea: "Application"
 functionalArea: "Exchanging Data Electronically"
 releaseStatus: "General availability"
-gaDate: "June 2023"
+gaDate: "June 2, 2023"
 tags:
   - cloud
   - onprem
@@ -16,8 +16,8 @@ tags:
 
 ## Description
 
-Lets users add files attached to document lines to an email through the source document attachment selection in the email editor.
+Use Add file from source document in the email editor to select files from supported source document lines. Review selected attachments and their sizes before sending.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-22-2>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/use-attachments-document-lines-while-sending-emails>)

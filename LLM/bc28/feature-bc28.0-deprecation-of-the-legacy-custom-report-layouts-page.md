@@ -4,6 +4,7 @@ minorVersion: "28.0"
 releaseWave: "2026 release wave 1"
 productArea: "Reporting and data analysis"
 tags:
+  - cloud
   - onprem
   - deprecation
 ---

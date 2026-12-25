@@ -6,8 +6,8 @@ productArea: "Country/region"
 countryRegion: "Sweden; Finland"
 functionalArea: "Finance"
 releaseStatus: "General availability"
-previewDate: "April 2023"
-gaDate: "May 2023"
+previewDate: "April 1, 2023"
+gaDate: "May 1, 2023"
 tags:
   - cloud
   - onprem
@@ -18,8 +18,8 @@ tags:
 
 ## Description
 
-Uses customized posting groups to automate recurring journal, sales, or purchase postings and allocations across accounts or dimensions.
+Use automatic account codes in Sweden and Finland to allocate recurring transactions across accounts or dimensions. BC 22.1 delivers the existing local BaseApp capability as an extension.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-22-1>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/automatic-account-codes>)

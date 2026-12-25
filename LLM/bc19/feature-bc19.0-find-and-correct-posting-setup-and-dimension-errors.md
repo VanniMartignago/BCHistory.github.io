@@ -16,9 +16,9 @@ tags:
 
 ## Description
 
-The Error Messages page can show the source and field responsible for a posting setup or dimension error. Users with the appropriate permissions can follow the link to the relevant setup and correct it.
+The Error Messages page shows the source and field of posting setup errors, links authorized users to the relevant setup or document, and provides troubleshooting guidance. Dimension error links are not available for item, resource, employee, or fixed asset journals or locally added posting group G/L accounts.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/improved-user-experience-keep-posting-setup-dimension-issues-going-wrong>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/improved-user-experience-keep-posting-setup-dimension-issues-going-wrong>)
 - [Blog source](<https://yzhums.com/17861/>)

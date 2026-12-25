@@ -4,7 +4,7 @@ minorVersion: "18.3"
 releaseWave: "2021 release wave 1"
 releaseStatus: "General availability"
 previewDate: "June 2021"
-gaDate: "July 2021"
+gaDate: "July 9, 2021"
 tags:
   - cloud
   - onprem
@@ -15,8 +15,8 @@ tags:
 
 ## Description
 
-Adds a data-only Excel output on the report request page, exporting the report dataset without applying its presentation layout.
+Choose Microsoft Excel Document (data only) in the request page Send to menu to export the report dataset with the selected filters and calculations, without the report layout.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-18-3>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/get-report-raw-data-excel-request-page>)

@@ -7,6 +7,7 @@ countryRegion: "Spain"
 releaseStatus: "General availability"
 gaDate: "July 2026"
 tags:
+  - cloud
   - onprem
   - enhancement
 ---

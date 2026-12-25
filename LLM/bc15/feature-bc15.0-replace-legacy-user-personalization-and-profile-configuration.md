@@ -6,6 +6,7 @@ productArea: "Modern client"
 functionalArea: "User Interface"
 releaseStatus: "Released"
 tags:
+  - cloud
   - onprem
   - replacement
 ---

@@ -5,6 +5,7 @@ releaseWave: "2019 release wave 2"
 releaseStatus: "General availability"
 gaDate: "October 2019"
 tags:
+  - cloud
   - onprem
   - enhancement
 ---

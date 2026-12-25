@@ -3,6 +3,8 @@ majorVersion: 19
 minorVersion: "19.2"
 releaseWave: "2021 release wave 2"
 functionalArea: "Sales"
+releaseStatus: "General availability"
+gaDate: "December 1, 2021"
 tags:
   - cloud
   - enhancement
@@ -12,8 +14,8 @@ tags:
 
 ## Description
 
-Customers can now add two-dimensional barcodes to reports. This release wave adds fonts to generate two-dimensional barcodes in Business Central production and sandbox environments. This means that any custom layouts using the fonts will work. We have licensed the font packages provided by IDAutomation Inc. We also have added a new AL module to make it easy for developers to encode strings in the different barcode symbologies that the fonts support.
+Generate two-dimensional barcodes in custom report layouts using the fonts supplied in Business Central online production and sandbox environments. An AL module encodes data for the supported barcode formats.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-19-2>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/use-two-dimensional-barcodes-reports-business-central-online>)

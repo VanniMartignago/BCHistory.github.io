@@ -5,6 +5,7 @@ releaseWave: "2022 release wave 2"
 productArea: "Modern developer tools"
 releaseStatus: "General availability"
 tags:
+  - cloud
   - onprem
   - addition
 ---

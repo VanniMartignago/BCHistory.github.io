@@ -4,8 +4,9 @@ minorVersion: "29.1"
 releaseWave: "2026 release wave 2"
 productArea: "Expense Agent"
 functionalArea: "Finance"
-releaseStatus: "Public preview"
+releaseStatus: "General availability"
 tags:
+  - cloud
   - enhancement
 ---
 
@@ -13,7 +14,7 @@ tags:
 
 ## Description
 
-Automatically create expense reports for individual trips.
+Automatically create expense reports for individual trips. Microsoft lists general availability in Business Central update 29.2.
 
 ## Sources
 

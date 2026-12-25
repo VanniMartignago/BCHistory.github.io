@@ -5,6 +5,7 @@ functionalArea: "Manufacturing"
 # Manufacturing
 
 - [BC 18.0 · Define lot sizes for production stages](../bc18/feature-bc18.0-define-lot-sizes-for-production-stages.md)
+- [BC 19.0 · Use stockkeeping unit production BOMs and routings in planning](../bc19/feature-bc19.0-use-stockkeeping-unit-production-boms-and-routings-in-planning.md)
 - [BC 20.0 · Fixed Quantity in production bills of materials](../bc20/feature-bc20.0-fixed-quantity-in-production-bills-of-materials.md)
 - [BC 25.2 · Use embedded Power BI reports out of the box (general availability)](../bc25/feature-bc25.2-use-embedded-power-bi-reports-out-of-the-box-general-availability.md)
 - [BC 26.0 · Cancel production orders that have consumption](../bc26/feature-bc26.0-cancel-production-orders-that-have-consumption.md)

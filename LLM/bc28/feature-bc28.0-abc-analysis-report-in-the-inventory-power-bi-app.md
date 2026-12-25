@@ -5,6 +5,7 @@ releaseWave: "2026 release wave 1"
 productArea: "Reporting and data analysis"
 releaseStatus: "General availability"
 tags:
+  - cloud
   - onprem
   - new-feature
 ---

@@ -5,7 +5,7 @@ releaseWave: "2021 release wave 2"
 productArea: "Application"
 releaseStatus: "General availability"
 previewDate: "September 2021"
-gaDate: "October 2021"
+gaDate: "October 1, 2021"
 tags:
   - cloud
   - onprem
@@ -16,9 +16,9 @@ tags:
 
 ## Description
 
-Run the Adjust Exchange Rates batch job for selected customer, vendor, or bank accounts. The account type and record filters let accountants revalue only the balances they need to adjust.
+Use filters in the Adjust Exchange Rates batch job to run the adjustment for selected customers, vendors, or bank accounts.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/more-control-over-currency-exchange-rate-adjustment>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/more-control-over-currency-exchange-rate-adjustment>)
 - [Blog source](<https://yzhums.com/18020/>)

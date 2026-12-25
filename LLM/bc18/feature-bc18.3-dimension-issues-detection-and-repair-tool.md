@@ -6,7 +6,7 @@ productArea: "Application"
 functionalArea: "Finance"
 releaseStatus: "General availability"
 previewDate: "June 2021"
-gaDate: "July 2021"
+gaDate: "July 5, 2021"
 tags:
   - cloud
   - onprem
@@ -17,8 +17,8 @@ tags:
 
 ## Description
 
-Detects incorrect shortcut dimension numbers in dimension-set entries, such as values introduced by imports without validation, and helps repair problems that affect reports and page values.
+Detect invalid Shortcut Dimension No. values in dimension set entries created through configuration packages or custom code that skipped validation. Use the repair tool to correct affected dimension sets so shortcut dimensions display and report correctly.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-18-3>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/dimension-issues-detection-repair-tool>)

@@ -6,6 +6,7 @@ productArea: "E-documents"
 functionalArea: "Exchanging Data Electronically"
 releaseStatus: "Public preview"
 tags:
+  - cloud
   - onprem
   - enhancement
 ---

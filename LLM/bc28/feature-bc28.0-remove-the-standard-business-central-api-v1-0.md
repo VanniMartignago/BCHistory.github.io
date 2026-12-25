@@ -5,6 +5,7 @@ releaseWave: "2026 release wave 1"
 productArea: "Development"
 releaseStatus: "Released"
 tags:
+  - cloud
   - onprem
   - removal
 ---

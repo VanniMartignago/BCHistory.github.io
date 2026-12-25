@@ -6,6 +6,7 @@ releaseStatus: "General availability"
 previewDate: "September 2020"
 gaDate: "October 2020"
 tags:
+  - cloud
   - onprem
   - enhancement
 ---

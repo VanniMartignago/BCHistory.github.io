@@ -6,6 +6,7 @@ productArea: "Copilot and agents"
 releaseStatus: "General availability"
 gaDate: "September 2023"
 tags:
+  - cloud
   - onprem
   - enhancement
 ---

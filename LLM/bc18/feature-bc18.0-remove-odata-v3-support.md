@@ -4,6 +4,7 @@ minorVersion: "18.0"
 releaseWave: "2021 release wave 1"
 releaseStatus: "Released"
 tags:
+  - cloud
   - onprem
   - removal
 ---

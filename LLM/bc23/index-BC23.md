@@ -68,6 +68,7 @@ majorVersion: BC23
 - [BC 23.3 · Marketplace app hotfixes are now validated against the latest available app version](feature-bc23.3-marketplace-app-hotfixes-are-now-validated-against-the-latest-available-app-version.md)
 - [BC 23.4 · Marketplace ISV publishers can preview their Marketplace apps with select customers](feature-bc23.4-marketplace-isv-publishers-can-preview-their-marketplace-apps-with-select-customers.md)
 - [BC 23.5 · Improved update release processes](feature-bc23.5-improved-update-release-processes.md)
+- [BC 23.0 · Add existing table fields to pages without code](feature-bc23.0-add-existing-table-fields-to-pages-without-code.md)
 - [BC 23.0 · End support for the OAuth password grant in Business Central online](feature-bc23.0-end-support-for-the-oauth-password-grant-in-business-central-online.md)
 - [BC 23.4 · Spain — Prevent duplicate SII submissions from concurrent job queues](feature-bc23.4-spain-prevent-duplicate-sii-submissions-from-concurrent-job-queues.md)
 - [BC 23.4 · Denmark — Use a Microsoft-managed certificate for electronic VAT drafts](feature-bc23.4-denmark-use-a-microsoft-managed-certificate-for-electronic-vat-drafts.md)
