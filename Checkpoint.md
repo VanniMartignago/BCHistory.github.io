@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-25 — BC25 date/time methods
+
+- V248 adds AL date/time component methods. Microsoft method pages confirm runtime 14.0; Microsoft runtime mapping associates it with BC25, and approved blog https://yzhums.com/55408/ describes the feature. Minor 25.0 is the fallback; GA/status unverified and cloud/on-prem use project defaults. Excel/JSON parity: 1,185. Based on pending V247 and predecessors.
+
 ## 2026-12-25 — BC23.4 administrator role
 
 - V247 adds the Business Central Administrator Entra role for administering online environments and the admin center. Microsoft update 23.4 confirms the capability; the feature-specific approved blog supplies context. SaaS only. Excel/JSON parity: 1,184; based on pending V246 and predecessors.

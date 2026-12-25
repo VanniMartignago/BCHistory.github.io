@@ -22494,5 +22494,24 @@
     "primarySource": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-23-4#access-and-administer-environments-as-dynamics-365-business-central-administrator",
     "officialDocumentation": null,
     "blogSource": "https://yzhums.com/44786/"
+  },
+  {
+    "majorVersion": "25",
+    "minorVersion": "25.0",
+    "releaseWave": "2024 release wave 2",
+    "productArea": "Modern developer tools",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "Read date and time components with AL methods",
+    "description": "Use Date, Time, and DateTime methods to access date and time components such as year, month, day, hour, minute, and second. The methods require runtime 14.0 or later.",
+    "changeType": "Enhancement",
+    "releaseStatus": null,
+    "previewDate": null,
+    "gaDate": null,
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/date/date-year-method",
+    "officialDocumentation": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/time/time-hour-method",
+    "blogSource": "https://yzhums.com/55408/"
   }
 ]
