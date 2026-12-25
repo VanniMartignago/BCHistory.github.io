@@ -5,8 +5,8 @@ releaseWave: "2022 release wave 1"
 productArea: "Application"
 functionalArea: "Exchanging Data Electronically"
 releaseStatus: "General availability"
-previewDate: "March 2022"
-gaDate: "July 2022"
+previewDate: "March 1, 2022"
+gaDate: "July 7, 2022"
 tags:
   - cloud
   - onprem
@@ -17,8 +17,8 @@ tags:
 
 ## Description
 
-Allows users to release or reopen multiple documents together and shows a confirmation indicating the selected documents and those left unchanged.
+Release or reopen selected documents in bulk. The confirmation shows selected and unchanged counts, the operation shows progress, and errors appear on the Error Messages page.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-20-2>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/release-reopen-multiple-documents>)

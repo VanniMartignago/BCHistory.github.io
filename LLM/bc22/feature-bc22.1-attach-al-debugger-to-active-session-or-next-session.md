@@ -4,8 +4,8 @@ minorVersion: "22.1"
 releaseWave: "2023 release wave 1"
 productArea: "Development"
 releaseStatus: "General availability"
-previewDate: "April 2023"
-gaDate: "April 2023"
+previewDate: "April 4, 2023"
+gaDate: "April 4, 2023"
 tags:
   - cloud
   - onprem
@@ -16,8 +16,8 @@ tags:
 
 ## Description
 
-Lets developers attach the AL debugger to a running session or the next session for a specified user using launch configuration identifiers and appropriate permissions.
+Specify a session ID or user ID in the AL debugger attach configuration to target a running or next session. Use the Attach Debugging permission set for cross-user debugging.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-22-1>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/attach-al-debugger-active-session-or-next-session-specific-user>)

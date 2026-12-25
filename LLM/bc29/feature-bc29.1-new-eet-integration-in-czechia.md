@@ -6,6 +6,7 @@ productArea: "Country/region"
 countryRegion: "Czechia"
 releaseStatus: "Public preview"
 tags:
+  - cloud
   - onprem
   - addition
 ---

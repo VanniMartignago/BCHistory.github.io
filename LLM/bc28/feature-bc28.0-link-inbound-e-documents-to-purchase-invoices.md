@@ -16,10 +16,10 @@ tags:
 
 ## Description
 
-Lets users link an inbound e-document to an existing purchase invoice or credit memo, matching candidates using information such as vendor and total amount.
+Links an inbound e-document to an existing purchase invoice or credit memo using vendor and amount to find candidates. The documented workflow supports intercompany transactions and requires an IC Partner Code on the vendor. A processed e-document can also be linked to a different document.
 
 **Search terms** fatturazione
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-28-0>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/link-inbound-e-documents-purchase-invoices>)

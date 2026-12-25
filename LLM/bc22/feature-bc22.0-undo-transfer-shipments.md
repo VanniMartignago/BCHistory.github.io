@@ -4,8 +4,8 @@ minorVersion: "22.0"
 releaseWave: "2023 release wave 1"
 productArea: "Application"
 releaseStatus: "General availability"
-previewDate: "March 2023"
-gaDate: "April 2023"
+previewDate: "March 1, 2023"
+gaDate: "April 1, 2023"
 tags:
   - cloud
   - onprem
@@ -16,9 +16,9 @@ tags:
 
 ## Description
 
-Undo an eligible posted transfer shipment to correct a shipping error. Business Central creates corrective entries so the transfer can be corrected before it is processed again.
+Undo a posted transfer shipment before it is received. Business Central creates corrective lines and adjusts shipped and outstanding quantities. Cancel reservations before undoing, and use this action only for transfers without receipts or direct transfer.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/undo-transfer-shipments>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/undo-transfer-shipments>)
 - [Blog source](<https://yzhums.com/35521/>)

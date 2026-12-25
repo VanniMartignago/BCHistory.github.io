@@ -6,6 +6,7 @@ productArea: "Adapt faster with Power Platform"
 
 - [BC 16.0 · Integrate with Common Data Service](../bc16/feature-bc16.0-integrate-with-common-data-service.md)
 - [BC 19.0 · Bulk couple Business Central and Dataverse records](../bc19/feature-bc19.0-bulk-couple-business-central-and-dataverse-records.md)
+- [BC 20.0 · Find data and add related records with the Power Platform connector](../bc20/feature-bc20.0-find-data-and-add-related-records-with-the-power-platform-connector.md)
 - [BC 21.3 · Power Apps and Power Automate support for document attachments](../bc21/feature-bc21.3-power-apps-and-power-automate-support-for-document-attachments.md)
 - [BC 22.0 · Get started with more sample Power Automate templates and Power Apps](../bc22/feature-bc22.0-get-started-with-more-sample-power-automate-templates-and-power-apps.md)
 - [BC 22.0 · Use business events to notify and trigger external systems](../bc22/feature-bc22.0-use-business-events-to-notify-and-trigger-external-systems.md)

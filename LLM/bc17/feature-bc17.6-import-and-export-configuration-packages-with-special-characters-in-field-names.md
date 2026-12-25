@@ -7,6 +7,7 @@ functionalArea: "Administration"
 releaseStatus: "General availability"
 gaDate: "April 2021"
 tags:
+  - cloud
   - onprem
   - enhancement
 ---

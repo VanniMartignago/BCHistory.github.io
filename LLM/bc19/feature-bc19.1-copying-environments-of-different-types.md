@@ -4,7 +4,7 @@ minorVersion: "19.1"
 releaseWave: "2021 release wave 2"
 productArea: "Governance and administration"
 releaseStatus: "General availability"
-gaDate: "November 2021"
+gaDate: "November 15, 2021"
 tags:
   - cloud
   - onprem
@@ -15,8 +15,8 @@ tags:
 
 ## Description
 
-Extends environment copying to production-to-production, sandbox-to-sandbox, and sandbox-to-production scenarios, giving administrators more flexibility for implementation, testing, and maintenance.
+Copy an online environment from production to production, sandbox to sandbox, or sandbox to production in the admin center. These options extend the existing production-to-sandbox copy.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-19-1>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave2/smb/dynamics365-business-central/copying-environments-different-types>)

@@ -7,7 +7,6 @@ previewDate: "October 2020"
 gaDate: "January 2021"
 tags:
   - cloud
-  - onprem
   - addition
 ---
 
@@ -15,8 +14,8 @@ tags:
 
 ## Description
 
-Connects Business Central and Teams so users can share records as compact cards and view or act on details in a Teams conversation. Microsoft lists general availability of the Teams app in update 17.4.
+The Business Central app for Teams expands record links into compact cards and lets users view details and act on records inside Teams. Microsoft states that this app supports Business Central online, not on-premises, hosted, or private-cloud deployments.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics/s-e/365business/msdbcentralonprem20wave2_delta>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2020wave2/smb/dynamics365-business-central/business-central-teams>)

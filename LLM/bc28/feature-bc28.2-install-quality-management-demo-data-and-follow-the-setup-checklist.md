@@ -15,7 +15,7 @@ tags:
 
 ## Description
 
-Adds an Install Demo Data action to Quality Management Setup to install the Contoso Coffee quality dataset and open its demo tool. A checklist in the Quality Manager Role Center guides first-time setup and registers when a quality manager signs in.
+Adds an Install Demo Data action to Quality Management Setup to install the Contoso Coffee quality dataset and open its demo tool. Microsoft states that the Install Demo Data action is available only in Business Central online. A checklist in the Quality Manager Role Center guides first-time setup and registers when a quality manager signs in.
 
 ## Sources
 

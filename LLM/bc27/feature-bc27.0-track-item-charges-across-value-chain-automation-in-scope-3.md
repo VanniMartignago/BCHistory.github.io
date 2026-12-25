@@ -17,8 +17,8 @@ tags:
 
 ## Description
 
-Includes emissions associated with item charges in the sustainability value chain and related entries.
+Includes emissions associated with item charges in the sustainability value chain. Configure a default sustainability account for item charges and enter emissions on purchase lines. Applying a charge to items also applies its emissions. The documented release supports the Average emission calculation model.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-27-0>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/track-item-charges-across-value-chain-automation-scope-3>)

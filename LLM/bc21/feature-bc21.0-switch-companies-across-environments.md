@@ -4,8 +4,8 @@ minorVersion: "21.0"
 releaseWave: "2022 release wave 2"
 productArea: "Modern client"
 releaseStatus: "General availability"
-previewDate: "September 2022"
-gaDate: "October 2022"
+previewDate: "September 1, 2022"
+gaDate: "October 1, 2022"
 tags:
   - cloud
   - onprem
@@ -16,9 +16,9 @@ tags:
 
 ## Description
 
-The company switcher lets users open a company in another Business Central environment they can access. This reduces the need to track separate URLs for each company.
+Open the company switcher from the app bar or with Ctrl+O. Search accessible companies grouped by environment, and open a company in the current or a new tab. Capabilities can vary between online and on-premises.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/switch-companies-across-environments>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave2/smb/dynamics365-business-central/switch-companies-across-environments>)
 - [Blog source](<https://yzhums.com/29132/>)

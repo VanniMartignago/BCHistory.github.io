@@ -6,6 +6,7 @@ releaseStatus: "General availability"
 previewDate: "October 2021"
 gaDate: "November 2023"
 tags:
+  - cloud
   - onprem
   - replacement
 ---

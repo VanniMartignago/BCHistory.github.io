@@ -5,6 +5,7 @@ releaseWave: "2026 release wave 2"
 productArea: "Governance and administration"
 releaseStatus: "Public preview"
 tags:
+  - cloud
   - onprem
   - enhancement
 ---

@@ -2,6 +2,8 @@
 majorVersion: 18
 minorVersion: "18.3"
 releaseWave: "2021 release wave 1"
+releaseStatus: "General availability"
+gaDate: "July 1, 2021"
 tags:
   - cloud
   - addition
@@ -11,10 +13,10 @@ tags:
 
 ## Description
 
-External applications can authenticate to Business Central APIs and web services using the OAuth client credentials flow. Register the application in Microsoft Entra ID, grant and consent to application permissions, and assign Business Central permission sets. Online support for standard and custom APIs and web services starts in 18.3. On-premises support starts in 18.11 and 19.5 and requires Microsoft Entra authentication with OpenID Connect.
+Use OAuth client credentials for daemons, automation and other unattended services. Register a Microsoft Entra application, assign and consent to its permissions, and observe existing throttling and licensing limits.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-18-3>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/service-service-authentication>)
 - [Official documentation](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/automation-apis-using-s2s-authentication>)
 - [Blog source](<https://www.kauffmann.nl/2021/07/06/service-to-service-authentication-in-business-central-18-3-how-to-set-up/>)

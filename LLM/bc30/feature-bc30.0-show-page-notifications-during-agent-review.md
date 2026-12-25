@@ -5,6 +5,7 @@ releaseWave: "2027 release wave 1"
 productArea: "User experience"
 releaseStatus: "Planned"
 tags:
+  - cloud
   - onprem
   - enhancement
 ---

@@ -7,6 +7,7 @@ countryRegion: "Belgium"
 functionalArea: "Finance"
 releaseStatus: "Public preview"
 tags:
+  - cloud
   - onprem
   - replacement
 ---

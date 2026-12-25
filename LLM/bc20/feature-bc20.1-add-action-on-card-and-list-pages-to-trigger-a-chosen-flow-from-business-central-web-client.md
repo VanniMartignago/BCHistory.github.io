@@ -3,6 +3,9 @@ majorVersion: 20
 minorVersion: "20.1"
 releaseWave: "2022 release wave 1"
 functionalArea: "Sales"
+releaseStatus: "General availability"
+previewDate: "April 1, 2022"
+gaDate: "May 16, 2022"
 tags:
   - cloud
   - onprem
@@ -13,8 +16,8 @@ tags:
 
 ## Description
 
-Adds an Automate action group to eligible pages so users can run an instant Power Automate flow for the current record, such as a customer or sales order.
+Use the Automate action group on table-backed list, card, and document pages to launch an instant Power Automate flow for the current Business Central record.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-20-1>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2022wave1/smb/dynamics365-business-central/action-group-run-chosen-instant-power-automate>)

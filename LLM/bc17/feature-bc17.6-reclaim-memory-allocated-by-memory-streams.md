@@ -6,6 +6,7 @@ productArea: "Service and platform"
 releaseStatus: "General availability"
 gaDate: "April 2021"
 tags:
+  - cloud
   - onprem
   - enhancement
 ---

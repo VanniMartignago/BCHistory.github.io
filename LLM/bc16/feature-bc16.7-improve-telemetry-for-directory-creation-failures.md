@@ -6,6 +6,7 @@ productArea: "Governance and administration"
 releaseStatus: "General availability"
 gaDate: "November 2020"
 tags:
+  - cloud
   - onprem
   - enhancement
 ---

@@ -4,7 +4,7 @@ minorVersion: "29.0"
 releaseWave: "2026 release wave 2"
 productArea: "Expense Agent"
 functionalArea: "Workflow"
-releaseStatus: "Public preview"
+releaseStatus: "General availability"
 tags:
   - cloud
   - addition
@@ -14,7 +14,7 @@ tags:
 
 ## Description
 
-Adds AI-assisted evaluation of expense policies to the expense approval process, allowing approvers to review policy-related findings.
+Adds AI-assisted evaluation of expense policies to the expense approval process, allowing approvers to review policy-related findings. Microsoft lists general availability in Business Central update 29.2.
 
 ## Sources
 

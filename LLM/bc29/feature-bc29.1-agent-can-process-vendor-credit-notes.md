@@ -6,6 +6,7 @@ productArea: "Payables Agent"
 functionalArea: "Exchanging Data Electronically"
 releaseStatus: "General availability"
 tags:
+  - cloud
   - onprem
   - enhancement
 ---

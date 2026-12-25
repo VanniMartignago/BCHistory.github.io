@@ -4,6 +4,7 @@ minorVersion: "20.0"
 releaseWave: "2022 release wave 1"
 releaseStatus: "Released"
 tags:
+  - cloud
   - onprem
   - deprecation
 ---

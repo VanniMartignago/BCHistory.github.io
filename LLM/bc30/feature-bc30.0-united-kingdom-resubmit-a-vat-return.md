@@ -7,6 +7,7 @@ countryRegion: "United Kingdom"
 functionalArea: "Finance"
 releaseStatus: "Under investigation; planned wave"
 tags:
+  - cloud
   - onprem
   - enhancement
 ---

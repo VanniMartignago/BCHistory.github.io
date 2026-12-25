@@ -4,7 +4,7 @@ minorVersion: "29.0"
 releaseWave: "2026 release wave 2"
 productArea: "Expense Agent"
 functionalArea: "Workflow"
-releaseStatus: "Public preview"
+releaseStatus: "General availability"
 tags:
   - cloud
   - enhancement
@@ -14,7 +14,7 @@ tags:
 
 ## Description
 
-Adds VAT calculation and reporting to Expense Agent workflows, transferring VAT details from submitted expense reports into review and posting processes for appropriate tax treatment.
+Adds VAT calculation and reporting to Expense Agent workflows, transferring VAT details from submitted expense reports into review and posting processes for appropriate tax treatment. Microsoft lists general availability in Business Central update 29.2.
 
 ## Sources
 

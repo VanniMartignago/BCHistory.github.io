@@ -4,8 +4,8 @@ minorVersion: "22.0"
 releaseWave: "2023 release wave 1"
 productArea: "Application"
 releaseStatus: "General availability"
-previewDate: "March 2023"
-gaDate: "April 2023"
+previewDate: "March 1, 2023"
+gaDate: "April 1, 2023"
 tags:
   - cloud
   - onprem
@@ -16,9 +16,9 @@ tags:
 
 ## Description
 
-Choose a source company and synchronize selected master data to other companies in the same environment. Administrators specify which tables and fields to synchronize and can schedule regular updates.
+Subscribe a receiving company to master data from another company in the same environment. Select tables and fields, filter records, use the job queue to pull changes, and review synchronization logs.
 
 ## Sources
 
-- [Primary source](<https://learn.microsoft.com/en-us/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/set-up-sync-master-data-across-companies>)
+- [Primary source](<https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2023wave1/smb/dynamics365-business-central/set-up-sync-master-data-across-companies>)
 - [Blog source](<https://yzhums.com/35196/>)

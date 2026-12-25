@@ -7,6 +7,7 @@ releaseStatus: "General availability"
 previewDate: "March 1, 2023"
 gaDate: "April 1, 2023"
 tags:
+  - cloud
   - onprem
   - enhancement
 ---

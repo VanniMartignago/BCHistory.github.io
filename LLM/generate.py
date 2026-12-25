@@ -39,7 +39,7 @@ def feature_document(record):
         "previewDate",
         "gaDate",
     )
-    lines = ["---", f"majorVersion: {int(record['majorVersion'])}"]
+    lines = ["---", f"majorVersion: {int(record['majorVersion']) if record['majorVersion'] is not None else 'null'}"]
     lines.extend(
         f"{field}: {json.dumps(record[field], ensure_ascii=False)}"
         for field in metadata
@@ -83,26 +83,28 @@ def render(catalog):
     for field in ("productArea", "functionalArea", "countryRegion", "changeType"):
         indexes[field] = defaultdict(list)
     for record in catalog:
-        versions[int(record["majorVersion"])].append(record)
+        version = int(record["majorVersion"]) if record["majorVersion"] is not None else None
+        versions[version].append(record)
 
     files = {}
     version_links = ["# Versions", ""]
-    for version, records in sorted(versions.items()):
-        folder = f"bc{version}"
-        version_index = f"{folder}/index-BC{version}.md"
-        version_links.append(f"- [BC {version} ({len(records)})]({version_index})")
-        feature_links = ["---", f"majorVersion: BC{version}", "---", "", f"# BC {version}", ""]
+    for version, records in sorted(versions.items(), key=lambda item: (item[0] is None, item[0] or 0)):
+        folder = f"bc{version}" if version is not None else "unversioned"
+        version_index = f"{folder}/index-BC{version}.md" if version is not None else f"{folder}/index.md"
+        heading = f"BC {version}" if version is not None else "Version unspecified"
+        version_links.append(f"- [{heading} ({len(records)})]({version_index})")
+        feature_links = ["---", f"majorVersion: {'BC' + str(version) if version is not None else 'null'}", "---", "", f"# {heading}", ""]
         for record in records:
             slug = re.sub(r"[^a-z0-9]+", "-", record["feature"].lower()).strip("-")
-            release = record["minorVersion"] or f"{version}.0"
-            basename = f"feature-bc{release}-{slug[:100].rstrip('-')}.md"
+            release = record["minorVersion"] or (f"{version}.0" if version is not None else None)
+            prefix = f"bc{release}" if release else "unversioned"
+            basename = f"feature-{prefix}-{slug[:100].rstrip('-')}.md"
             filename = f"{folder}/{basename}"
             if filename in files:
                 raise ValueError(f"Duplicate feature filename: {filename}")
             files[filename] = feature_document(dict(record, minorVersion=release)) + "\n"
-            label = inline(release)
             title = inline(record["feature"])
-            link_label = f"BC {label} · {title}"
+            link_label = f"BC {inline(release)} · {title}" if release else f"Version unspecified · {title}"
             feature_links.append(f"- [{link_label}]({basename})")
             for field, groups in indexes.items():
                 if record[field]:
@@ -148,6 +150,8 @@ def main():
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
     files = render(catalog)
     generated_paths = (*ROOT.glob("bc[0-9]*/feature-*.md"),
+                       *ROOT.glob("unversioned/feature-*.md"),
+                       *ROOT.glob("unversioned/index.md"),
                        *ROOT.glob("bc[0-9]*/index.md"),
                        *ROOT.glob("bc[0-9]*/IndexBC[0-9]*.md"),
                        *ROOT.glob("bc[0-9]*/index-BC[0-9]*.md"),

@@ -28,7 +28,6 @@ functionalArea: "Exchanging Data Electronically"
 - [BC 15.2 · Use VAT clauses on different document types](../bc15/feature-bc15.2-use-vat-clauses-on-different-document-types.md)
 - [BC 15.3 · View Your Reference and External Document No. on sales documents](../bc15/feature-bc15.3-view-your-reference-and-external-document-no-on-sales-documents.md)
 - [BC 15.3 · Norway — Improve EHF Billing 3.0 for finance charge memos and reminders](../bc15/feature-bc15.3-norway-improve-ehf-billing-3-0-for-finance-charge-memos-and-reminders.md)
-- [BC 16.0 · Use resources in purchase documents](../bc16/feature-bc16.0-use-resources-in-purchase-documents.md)
 - [BC 17.5 · Spain — Use sales invoices as substitution documents for SII](../bc17/feature-bc17.5-spain-use-sales-invoices-as-substitution-documents-for-sii.md)
 - [BC 18.0 · Navigate from non-editable fields to related records](../bc18/feature-bc18.0-navigate-from-non-editable-fields-to-related-records.md)
 - [BC 18.3 · Integration of Word templates with interaction templates](../bc18/feature-bc18.3-integration-of-word-templates-with-interaction-templates.md)
