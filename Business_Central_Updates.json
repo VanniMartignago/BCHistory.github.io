@@ -8547,7 +8547,7 @@
     "onPrem": "Yes",
     "primarySource": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/invoice-customer-multiple-projects",
     "officialDocumentation": null,
-    "blogSource": null
+    "blogSource": "https://yzhums.com/48913/"
   },
   {
     "majorVersion": "24",
@@ -8832,7 +8832,7 @@
     "onPrem": "Yes",
     "primarySource": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-standard-terminology-project-management",
     "officialDocumentation": null,
-    "blogSource": null
+    "blogSource": "https://yzhums.com/48694/"
   },
   {
     "majorVersion": "24",
@@ -8956,7 +8956,7 @@
     "countryRegion": null,
     "functionalArea": null,
     "feature": "Define extension objects in the same app as their base objects",
-    "description": "Lets developers define table, page, and other extension objects in the same app as the base object. This supports organizing related base and extended functionality together while allowing later separation into another app.",
+    "description": "Lets developers define extension objects in the same app as the base object, and define multiple extensions of the same target in one app. For same-app table extensions, fields and keys are merged into the base table schema.",
     "changeType": "Enhancement",
     "releaseStatus": "General availability",
     "previewDate": "April 2024",
@@ -8965,7 +8965,7 @@
     "onPrem": "Yes",
     "primarySource": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/define-extension-objects-same-app-as-their-base-object",
     "officialDocumentation": null,
-    "blogSource": null
+    "blogSource": "https://yzhums.com/48766/"
   },
   {
     "majorVersion": "24",
@@ -8984,7 +8984,7 @@
     "onPrem": "Yes",
     "primarySource": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/define-tooltips-table-fields",
     "officialDocumentation": null,
-    "blogSource": null
+    "blogSource": "https://yzhums.com/48735/"
   },
   {
     "majorVersion": "24",
@@ -22551,5 +22551,81 @@
     "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365-release-plan/2021wave1/smb/dynamics365-business-central/in-app-contextual-help-improvements",
     "officialDocumentation": null,
     "blogSource": "https://yzhums.com/10931/"
+  },
+  {
+    "majorVersion": "24",
+    "minorVersion": "24.0",
+    "releaseWave": "2024 release wave 1",
+    "productArea": "User experience",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "Share error details with another user",
+    "description": "Share troubleshooting details from an error using copy, Microsoft Teams, or email so another user can help investigate.",
+    "changeType": "Enhancement",
+    "releaseStatus": "General availability",
+    "previewDate": "March 4, 2024",
+    "gaDate": "April 1, 2024",
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/share-error-details-get-help-another-user",
+    "officialDocumentation": null,
+    "blogSource": "https://yzhums.com/48743/"
+  },
+  {
+    "majorVersion": "24",
+    "minorVersion": "24.0",
+    "releaseWave": "2024 release wave 1",
+    "productArea": "Application",
+    "countryRegion": null,
+    "functionalArea": "Finance",
+    "feature": "Post employee transactions in foreign currency",
+    "description": "Use a currency code on general journal lines for employee expenses and reimbursements, and adjust employee balances using exchange rates.",
+    "changeType": "Enhancement",
+    "releaseStatus": "General availability",
+    "previewDate": "March 1, 2024",
+    "gaDate": "April 1, 2024",
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-currencies-when-posting-employee-transactions",
+    "officialDocumentation": null,
+    "blogSource": "https://yzhums.com/48873/"
+  },
+  {
+    "majorVersion": "24",
+    "minorVersion": "24.0",
+    "releaseWave": "2024 release wave 1",
+    "productArea": "Modern developer tools",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "Create an AL project from the Explorer button",
+    "description": "When no folder is open in Visual Studio Code, select Create AL Project in Explorer to run AL:Go and create a project.",
+    "changeType": "Enhancement",
+    "releaseStatus": null,
+    "previewDate": null,
+    "gaDate": null,
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://marketplace.visualstudio.com/items/ms-dynamics-smb.al/changelog",
+    "officialDocumentation": null,
+    "blogSource": "https://yzhums.com/48712/"
+  },
+  {
+    "majorVersion": "24",
+    "minorVersion": "24.0",
+    "releaseWave": "2024 release wave 1",
+    "productArea": "Modern developer tools",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "Fold AL using directives automatically",
+    "description": "Use the editor.foldingImportsByDefault setting to collapse AL using directives when a file opens in Visual Studio Code.",
+    "changeType": "Enhancement",
+    "releaseStatus": null,
+    "previewDate": null,
+    "gaDate": null,
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://marketplace.visualstudio.com/items/ms-dynamics-smb.al/changelog",
+    "officialDocumentation": null,
+    "blogSource": "https://yzhums.com/48888/"
   }
 ]

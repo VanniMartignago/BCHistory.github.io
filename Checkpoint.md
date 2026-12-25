@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-25 — BC24 feature review V252
+
+- V252 adds shareable error details, foreign-currency employee transactions, the Create AL Project Explorer button, and automatic folding of AL using directives. Four existing BC24 records gained feature-specific blog links; the extension-object entry also describes multiple extensions of the same target. Release plans and Microsoft AL extension changelog confirm the changes. Cloud/on-prem are project defaults, and GA status of the two AL tooling entries is unverified. Excel/JSON parity: 1,191.
+
 ## 2026-12-25 — Catalog and source review reconciliation
 
 - Prepared the V251 catalog and the accumulated nightly source-review register together for integration. Excel/JSON parity: 1,187 records. Queue: 220 unopened, 10,128 awaiting review, no access errors. Catalog version commits remain separate; earlier references to the review and catalog branches being separate describe their historical state. Outstanding candidate release/version questions remain in the dated checkpoints below.
