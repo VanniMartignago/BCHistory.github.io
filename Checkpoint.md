@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-25 — BC24 mobile worksheet pages
+
+- V249 adds worksheet page access on Android and iPhone. The archived Microsoft 2024 wave 1 release plan confirms BC24.0 and April 2, 2024 dates, replacing the redirected older 2023 wave 2 source. Cloud/on-prem values use project defaults. Excel/JSON parity: 1,186. Based on pending V248 and predecessors.
+
 ## 2026-12-25 — BC25 date/time methods
 
 - V248 adds AL date/time component methods. Microsoft method pages confirm runtime 14.0; Microsoft runtime mapping associates it with BC25, and approved blog https://yzhums.com/55408/ describes the feature. Minor 25.0 is the fallback; GA/status unverified and cloud/on-prem use project defaults. Excel/JSON parity: 1,185. Based on pending V247 and predecessors.

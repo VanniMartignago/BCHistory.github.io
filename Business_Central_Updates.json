@@ -22513,5 +22513,24 @@
     "primarySource": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/date/date-year-method",
     "officialDocumentation": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/time/time-hour-method",
     "blogSource": "https://yzhums.com/55408/"
+  },
+  {
+    "majorVersion": "24",
+    "minorVersion": "24.0",
+    "releaseWave": "2024 release wave 1",
+    "productArea": "User experience",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "Access worksheet pages from mobile phones",
+    "description": "Open and edit worksheet pages on Android phones and iPhones using a simplified layout with a shortened header, worksheet lines, and footer summary.",
+    "changeType": "Enhancement",
+    "releaseStatus": "General availability",
+    "previewDate": "April 2, 2024",
+    "gaDate": "April 2, 2024",
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/access-worksheet-pages-mobile-phones",
+    "officialDocumentation": null,
+    "blogSource": "https://yzhums.com/44625/"
   }
 ]
