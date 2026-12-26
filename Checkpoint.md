@@ -1,5 +1,10 @@
 # Business Central research checkpoint
 
+## 2026-12-25 — Nightly batch after V251 integration
+
+- Baseline 79b6ad6; 20 queued Yun Zhu URLs accessed, 17 content reviews completed. Three remain pending: 47285 (large release-plan roundup), 48672 (preview rollout and delayed Copilot capability require full lifecycle comparison), and 48766 (BC23 Microsoft-only table-move properties versus BC26 general refactoring capability require attribution review). Ledger `log_pr/reviews-nightly-2026-12-25-b.txt`; selection `log_pr/selected-nightly-2026-12-25-b.txt`. Queue: 221 unopened, 10,113 awaiting review, zero access retries. Three new Microsoft source URLs registered.
+- V252 adds BC24 shareable errors, employee foreign-currency posting, Create AL Project button, and AL using-directive folding; adds four focused blog links and expands the same-app extension description. V253 adds BC24 G/L currency revaluation. Excel/JSON parity: 1,192; changes published on `update/bc-features-v253` in separate version commits. No PR or merge. Usage counters unavailable; the 20-URL fallback does not prove quota compliance.
+
 ## 2026-12-25 — BC24 general ledger revaluation
 
 - V253 adds G/L currency revaluation, including source currency data and journal adjustments. Microsoft 2024 wave 1 release plan confirms preview and GA dates. Cloud/on-prem are project defaults. Excel/JSON parity: 1,192.
