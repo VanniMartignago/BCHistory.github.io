@@ -22627,5 +22627,24 @@
     "primarySource": "https://marketplace.visualstudio.com/items/ms-dynamics-smb.al/changelog",
     "officialDocumentation": null,
     "blogSource": "https://yzhums.com/48888/"
+  },
+  {
+    "majorVersion": "24",
+    "minorVersion": "24.0",
+    "releaseWave": "2024 release wave 1",
+    "productArea": "Application",
+    "countryRegion": null,
+    "functionalArea": "Finance",
+    "feature": "Revalue general ledger accounts in foreign currency",
+    "description": "Configure general ledger accounts for currency revaluation and generate exchange-rate adjustment entries in a journal. General ledger entries include source currency code and amount for reference and revaluation.",
+    "changeType": "Addition",
+    "releaseStatus": "General availability",
+    "previewDate": "March 1, 2024",
+    "gaDate": "April 1, 2024",
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-general-ledger-account-revaluation-more-accurate-financial-statements",
+    "officialDocumentation": null,
+    "blogSource": null
   }
 ]

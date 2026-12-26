@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-25 — BC24 general ledger revaluation
+
+- V253 adds G/L currency revaluation, including source currency data and journal adjustments. Microsoft 2024 wave 1 release plan confirms preview and GA dates. Cloud/on-prem are project defaults. Excel/JSON parity: 1,192.
+
 ## 2026-12-25 — BC24 feature review V252
 
 - V252 adds shareable error details, foreign-currency employee transactions, the Create AL Project Explorer button, and automatic folding of AL using directives. Four existing BC24 records gained feature-specific blog links; the extension-object entry also describes multiple extensions of the same target. Release plans and Microsoft AL extension changelog confirm the changes. Cloud/on-prem are project defaults, and GA status of the two AL tooling entries is unverified. Excel/JSON parity: 1,191.
