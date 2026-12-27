@@ -1,5 +1,9 @@
 # Business Central research checkpoint
 
+## 2026-12-26 — BC24 feature review V254
+
+- V254 adds seven verified capabilities: multiline configuration-package text, deferrals in sales/purchase journals, Dataverse synthetic relations, safe company copies, service/project page improvements, archived incoming documents, and AL Table Proxy Generator Entra app changes. Nine existing features gain dedicated blog links. Microsoft release plans confirm six additions and the AL extension changelog confirms the generator change. GA for the generator is unverified; cloud/on-prem use project defaults. Excel/JSON parity: 1,199.
+
 ## 2026-12-25 — Nightly batch after V251 integration
 
 - Baseline 79b6ad6; 20 queued Yun Zhu URLs accessed, 17 content reviews completed. Three remain pending: 47285 (large release-plan roundup), 48672 (preview rollout and delayed Copilot capability require full lifecycle comparison), and 48766 (BC23 Microsoft-only table-move properties versus BC26 general refactoring capability require attribution review). Ledger `log_pr/reviews-nightly-2026-12-25-b.txt`; selection `log_pr/selected-nightly-2026-12-25-b.txt`. Queue: 221 unopened, 10,113 awaiting review, zero access retries. Three new Microsoft source URLs registered.

@@ -8566,7 +8566,7 @@
     "onPrem": "Yes",
     "primarySource": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/archive-projects",
     "officialDocumentation": null,
-    "blogSource": null
+    "blogSource": "https://yzhums.com/49040/"
   },
   {
     "majorVersion": "24",
@@ -8794,7 +8794,7 @@
     "onPrem": "Yes",
     "primarySource": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/define-service-invoice-posting-policy-various-users",
     "officialDocumentation": null,
-    "blogSource": null
+    "blogSource": "https://yzhums.com/49151/"
   },
   {
     "majorVersion": "24",
@@ -8813,7 +8813,7 @@
     "onPrem": "Yes",
     "primarySource": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/manage-document-attachments-service-items-documents",
     "officialDocumentation": null,
-    "blogSource": null
+    "blogSource": "https://yzhums.com/49235/"
   },
   {
     "majorVersion": "24",
@@ -8851,7 +8851,7 @@
     "onPrem": "Yes",
     "primarySource": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/create-projects-that-be-invoiced-multiple-customers",
     "officialDocumentation": null,
-    "blogSource": null
+    "blogSource": "https://yzhums.com/49938/"
   },
   {
     "majorVersion": "24",
@@ -8870,7 +8870,7 @@
     "onPrem": "Yes",
     "primarySource": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/define-default-location-project-or-project-phase",
     "officialDocumentation": null,
-    "blogSource": null
+    "blogSource": "https://yzhums.com/49174/"
   },
   {
     "majorVersion": "24",
@@ -8889,7 +8889,7 @@
     "onPrem": "Yes",
     "primarySource": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-new-excel-layouts-35-selected-reports",
     "officialDocumentation": null,
-    "blogSource": null
+    "blogSource": "https://yzhums.com/49510/"
   },
   {
     "majorVersion": "24",
@@ -8908,7 +8908,7 @@
     "onPrem": "Yes",
     "primarySource": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/manage-work-orders-field-service-invoice-them-business-central",
     "officialDocumentation": null,
-    "blogSource": null
+    "blogSource": "https://yzhums.com/49592/"
   },
   {
     "majorVersion": "24",
@@ -9231,7 +9231,7 @@
     "onPrem": "Yes",
     "primarySource": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/add-table-field-mappings-existing-integration-tables",
     "officialDocumentation": null,
-    "blogSource": null
+    "blogSource": "https://yzhums.com/49260/"
   },
   {
     "majorVersion": "24",
@@ -9288,7 +9288,7 @@
     "onPrem": "Yes",
     "primarySource": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-in-client-page-scripting-tool-acceptance-testing",
     "officialDocumentation": null,
-    "blogSource": null
+    "blogSource": "https://yzhums.com/49358/"
   },
   {
     "majorVersion": "24",
@@ -22646,5 +22646,138 @@
     "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-general-ledger-account-revaluation-more-accurate-financial-statements",
     "officialDocumentation": null,
     "blogSource": null
+  },
+  {
+    "majorVersion": "24",
+    "minorVersion": "24.0",
+    "releaseWave": "2024 release wave 1",
+    "productArea": "Application",
+    "countryRegion": null,
+    "functionalArea": "Administration",
+    "feature": "Import and export multiline text with configuration packages",
+    "description": "Include multiline text stored in BLOB fields when exporting configuration packages to Excel and import updated values back into Business Central.",
+    "changeType": "Enhancement",
+    "releaseStatus": "General availability",
+    "previewDate": "March 4, 2024",
+    "gaDate": "April 5, 2024",
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/export-import-multiline-text-using-configuration-packages",
+    "officialDocumentation": null,
+    "blogSource": "https://yzhums.com/48983/"
+  },
+  {
+    "majorVersion": "24",
+    "minorVersion": "24.0",
+    "releaseWave": "2024 release wave 1",
+    "productArea": "Application",
+    "countryRegion": null,
+    "functionalArea": "Finance",
+    "feature": "Use deferral codes in purchase and sales journals",
+    "description": "Specify deferral codes on purchase and sales journal lines to post deferral transactions without switching to general journals.",
+    "changeType": "Enhancement",
+    "releaseStatus": "General availability",
+    "previewDate": "March 1, 2024",
+    "gaDate": "April 1, 2024",
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-deferral-codes-purchase-sales-journals",
+    "officialDocumentation": null,
+    "blogSource": "https://yzhums.com/49113/"
+  },
+  {
+    "majorVersion": "24",
+    "minorVersion": "24.0",
+    "releaseWave": "2024 release wave 1",
+    "productArea": "Adapt faster with Power Platform",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "Relate synchronized Dataverse data to virtual tables",
+    "description": "Create synthetic relationships between synchronized Dataverse tables and Business Central virtual tables so related data can be viewed without copying all data.",
+    "changeType": "Enhancement",
+    "releaseStatus": "General availability",
+    "previewDate": "March 4, 2024",
+    "gaDate": "April 2, 2024",
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-virtual-tables-expose-more-business-central-data-dataverse",
+    "officialDocumentation": null,
+    "blogSource": "https://yzhums.com/49355/"
+  },
+  {
+    "majorVersion": "24",
+    "minorVersion": "24.0",
+    "releaseWave": "2024 release wave 1",
+    "productArea": "Adapt faster with Power Platform",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "Copy companies safely when Dataverse integration is enabled",
+    "description": "Clear integration connection settings, coupled-record references, synchronization jobs, and synchronization errors in the target company when copying a company.",
+    "changeType": "Enhancement",
+    "releaseStatus": "General availability",
+    "previewDate": "March 4, 2024",
+    "gaDate": "April 1, 2024",
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/copy-companies-dataverse-integration-safely",
+    "officialDocumentation": null,
+    "blogSource": "https://yzhums.com/49444/"
+  },
+  {
+    "majorVersion": "24",
+    "minorVersion": "24.0",
+    "releaseWave": "2024 release wave 1",
+    "productArea": "Application",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "Improve service and project page usability",
+    "description": "Show project details and Power BI FactBoxes on the project list, expose item references on service lines, and make additional document and customer information available on service and project pages.",
+    "changeType": "Enhancement",
+    "releaseStatus": "General availability",
+    "previewDate": "March 1, 2024",
+    "gaDate": "April 2, 2024",
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/usability-improves-service-projects",
+    "officialDocumentation": null,
+    "blogSource": "https://yzhums.com/49478/"
+  },
+  {
+    "majorVersion": "24",
+    "minorVersion": "24.0",
+    "releaseWave": "2024 release wave 1",
+    "productArea": "Application",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "View incoming documents from archived quotes and orders",
+    "description": "Open linked incoming documents from archived sales and purchase quotes and orders, including after the original order has been deleted.",
+    "changeType": "Enhancement",
+    "releaseStatus": "General availability",
+    "previewDate": "March 4, 2024",
+    "gaDate": "April 5, 2024",
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/view-incoming-documents-archived-quotes-orders",
+    "officialDocumentation": null,
+    "blogSource": "https://yzhums.com/49703/"
+  },
+  {
+    "majorVersion": "24",
+    "minorVersion": "24.0",
+    "releaseWave": "2024 release wave 1",
+    "productArea": "Modern developer tools",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "Use a registered Entra app with the AL Table Proxy Generator",
+    "description": "The AL Table Proxy Generator requires ClientId and RedirectUri for a user-registered Microsoft Entra application; the built-in default application was removed.",
+    "changeType": "Enhancement",
+    "releaseStatus": null,
+    "previewDate": null,
+    "gaDate": null,
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://marketplace.visualstudio.com/items/ms-dynamics-smb.al/changelog",
+    "officialDocumentation": null,
+    "blogSource": "https://yzhums.com/49871/"
   }
 ]
