@@ -1,5 +1,10 @@
 # Business Central research checkpoint
 
+## 2026-12-26 — Nightly 20-URL batch
+
+- Baseline 2dd7ba7; 20 queued approved Yun Zhu URLs accessed, 19 complete. Remaining https://yzhums.com/49092/ mentions VAT date in posting preview already present in BC23.4, while the Microsoft BC24 release plan has a later availability date; attribution requires confirmation. Ledger `log_pr/reviews-nightly-2026-12-26.txt`; selection `log_pr/selected-nightly-2026-12-26.txt`. Queue: 221 unopened, 10,094 awaiting review, zero access retries. Two Microsoft release-plan URLs were normalized to their observed archived canonical destinations.
+- V254 adds seven BC24 feature records and updates nine existing records with feature-specific blog links. Excel/JSON parity: 1,199; deduplication and six source-archive tests passed. Commit ac6c663 is on `update/bc-features-v254`, based on unmerged V252/V253. No PR or merge. Usage counters unavailable; the 20-URL fallback cannot establish quota compliance. An updated 2026 blog link https://yzhums.com/76918/ on the AL Table Proxy Generator packaging may merit future feature comparison; do not infer a release.
+
 ## 2026-12-26 — BC24 feature review V254
 
 - V254 adds seven verified capabilities: multiline configuration-package text, deferrals in sales/purchase journals, Dataverse synthetic relations, safe company copies, service/project page improvements, archived incoming documents, and AL Table Proxy Generator Entra app changes. Nine existing features gain dedicated blog links. Microsoft release plans confirm six additions and the AL extension changelog confirms the generator change. GA for the generator is unverified; cloud/on-prem use project defaults. Excel/JSON parity: 1,199.
