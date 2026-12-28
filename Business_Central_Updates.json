@@ -15719,17 +15719,17 @@
     "productArea": "Governance and administration",
     "countryRegion": null,
     "functionalArea": "Exchanging Data Electronically",
-    "feature": "Upload, install, and manage PTEs in the admin center^1^",
-    "description": "This feature gives administrators full lifecycle control over per-tenant extensions directly from the Business Central admin center and its APIs. It simplifies deployment workflows, enables reliable automation, and reduces operational overhead. Partners and customers can integrate extension management into CI/CD pipelines, improving governance, predictability, and release velocity. Business Central offers full management of per-tenant extensions (PTEs) in the admin center and through admin center API endpoints. In addition to viewing and uninstalling extensions, administrators can upload PTE packages, install them immediately or schedule installations, and view upcoming extension versions. The API accepts...",
+    "feature": "Upload, install, and manage PTEs in the admin center",
+    "description": "Administrators can upload per-tenant extension packages, install them immediately or schedule installation, view upcoming versions, and automate deployment through the Business Central admin center and its APIs. Microsoft identifies this as a service feature available independently of the update version.",
     "changeType": "Addition",
     "releaseStatus": "General availability",
     "previewDate": null,
-    "gaDate": null,
+    "gaDate": "2026-07-07",
     "cloud": "Yes",
     "onPrem": "Yes",
-    "primarySource": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-28-3",
+    "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/upload-install-manage-ptes-admin-center",
     "officialDocumentation": null,
-    "blogSource": null
+    "blogSource": "https://yzhums.com/74541/"
   },
   {
     "majorVersion": "28",
@@ -15758,16 +15758,16 @@
     "countryRegion": null,
     "functionalArea": "Exchanging Data Electronically",
     "feature": "Speed up processing with Known Senders in Payables Agent",
-    "description": "Payables Agent processes vendor invoices received by email, but today every incoming email requires supervisor approval before the agent can act on it, unless email review is disabled entirely. This creates friction for accounts payable teams who repeatedly receive invoices from the same vendors. They must manually approve each email, even from senders they already trust. The Known Senders feature lets businesses define which senders the agent can process automatically, reducing manual intervention while maintaining control over unknown or unverified sources. With this capability, organizations can safely default email review to off, moving closer to fully autonomous invoice processing. This feature...",
+    "description": "Configure an email review policy and a list of known senders so Payables Agent can process invoices from trusted senders while routing untrusted emails for review. Administrators can maintain sender-specific decisions.",
     "changeType": "Enhancement",
     "releaseStatus": "General availability",
     "previewDate": null,
-    "gaDate": null,
+    "gaDate": "2026-08-07",
     "cloud": "Yes",
     "onPrem": "No",
-    "primarySource": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-28-4",
+    "primarySource": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/smb/dynamics365-business-central/speed-up-processing-known-senders-payables-agent",
     "officialDocumentation": null,
-    "blogSource": null
+    "blogSource": "https://yzhums.com/75245/"
   },
   {
     "majorVersion": "29",

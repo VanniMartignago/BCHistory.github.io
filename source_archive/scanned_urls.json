@@ -90192,9 +90192,9 @@
   {
     "url": "https://yzhums.com/75370/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-28",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/8/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scope": "2026-12-28: Database export operations and removed export-history page: confirm lifecycle timing and whether an existing record should be amended.",
     "linkedFrom": "https://yzhums.com/77363/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/30a7f84466bf5fffd53fa3dd058f1166155f66ed13a0936841088cc24fbc356f.json"
@@ -103796,9 +103796,9 @@
   {
     "url": "https://yzhums.com/75265/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-28",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/8/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scope": "2026-12-28: Query object examples index: version-specific changes and linked examples require individual catalog comparison.",
     "linkedFrom": "https://yzhums.com/25226/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/4dd9ed1baf6e9b14df8518e4d46bea1b26699e82876a0cafcb25ab2ae6223582.json"
@@ -103985,20 +103985,20 @@
   },
   {
     "url": "https://yzhums.com/74541/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/8/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "status": "processed",
+    "scope": "2026-12-28: Reviewed PTE administration article against the BC28.3 and BC30.0 catalog records and Microsoft release plan; updated the BC28.3 record and its focused blog source.",
     "linkedFrom": "https://yzhums.com/75370/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/d7552ac18ad2379fa04de2dfb3004fae43951fa5dfb84e5c6ba71461254eae3b.json"
   },
   {
     "url": "https://yzhums.com/75216/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/9/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "status": "processed",
+    "scope": "2026-12-28: Reviewed August 2026 cumulative-update index: release links and support dates only; no standalone feature described. Relevant linked update pages remain separately tracked.",
     "linkedFrom": "https://yzhums.com/75370/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/20144551da2d5221340b18e19b21581cc0d131d61009b03b04db3d3528b5a509.json"
@@ -105883,10 +105883,10 @@
   },
   {
     "url": "https://yzhums.com/75164/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/8/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "status": "processed",
+    "scope": "2026-12-28: Reviewed inventory journals and Excel analysis workflow against existing BC analysis-mode catalog entries; procedure and custom development, no new BC feature established.",
     "linkedFrom": "https://yzhums.com/75235/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/4984fd29312fdb397d736fae2297608d6125d54bd77941c9e93bd62f4184ddb7.json"
@@ -105986,9 +105986,9 @@
   {
     "url": "https://yzhums.com/75271/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-28",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/8/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scope": "2026-12-28: Early access preview announcement: determine whether the BC27 partner capability is already represented and confirm its introduction with Microsoft.",
     "linkedFrom": "https://yzhums.com/75265/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/667fc613ecd39d9314c8a9fb0a7a48ffb1ef48d0da936d1611e2322de891eb5d.json"
@@ -109877,19 +109877,19 @@
   {
     "url": "https://yzhums.com/69877/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-28",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/9/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "2026-12-28: Page inspection series index: individual linked historical features need comparison with the catalog.",
     "linkedFrom": "https://yzhums.com/74975/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/3de56a95a79635461a760e965dde74e731b3b17afc7c02d27236dfbec6f0a973.json"
   },
   {
     "url": "https://yzhums.com/75245/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/8/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "status": "processed",
+    "scope": "2026-12-28: Reviewed Known Senders against the existing BC28.4 Payables Agent entry and Microsoft release plan; corrected details, GA date and focused blog source.",
     "linkedFrom": "https://yzhums.com/75271/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/dced1a869006d9f65aa10cfecec69ce52704a6ea040c9a889a52845a5cd0709b.json"
@@ -111009,10 +111009,10 @@
   },
   {
     "url": "https://yzhums.com/74800/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/10/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "status": "processed",
+    "scope": "2026-12-28: Reviewed Microsoft Edge built-in translation guidance against existing language and translation catalog entries; browser workflow, no distinct BC release feature.",
     "linkedFrom": "https://yzhums.com/74921/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/6cc65cb383f913623e825925ac4d5ea5ab4102ea3997c1e9c6c25fcb7f552214.json"
@@ -127477,10 +127477,10 @@
   },
   {
     "url": "https://yzhums.com/75960/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-16",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/category/dynamics365/dynamics365businesscentral/page/182/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Test: article read; version or catalog comparison remains unresolved.",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "status": "processed",
+    "scope": "2026-12-28: Reviewed user profile personalization and existing field additions against the BC23 catalog feature; how-to guidance, no distinct new capability established.",
     "httpStatus": 200
   },
   {
@@ -261469,33 +261469,37 @@
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/recordref/recordref-locktable-method",
     "status": "retry",
     "scanDate": null,
-    "lastAttemptDate": null,
-    "scope": "Discovered from Microsoft reference during partial review.",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-locktable-method"
+    "lastAttemptDate": "2026-12-28",
+    "scope": "2026-12-28: Review read-scale-out locking behavior against existing tri-state locking features and verify when that behavior changed.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-locktable-method",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/reportformat/reportformat-option",
-    "status": "retry",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "scope": "Discovered from Microsoft reference during partial review.",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-saveas-method"
+    "status": "processed",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "scope": "2026-12-28: ReportFormat option is documented since runtime 1.0; no post-BC12 change established.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-saveas-method",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/reportinstance-runmodal-method",
-    "status": "retry",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "scope": "Discovered from Microsoft reference during partial review.",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-runmodal-method"
+    "status": "processed",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "scope": "2026-12-28: Report.RunModal is documented since runtime 1.0; no post-BC12 change established.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-runmodal-method",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/reportinstance-run-method",
-    "status": "retry",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "scope": "Discovered from Microsoft reference during partial review.",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-runmodal-method"
+    "status": "processed",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "scope": "2026-12-28: Report.Run is documented since runtime 1.0; no post-BC12 change established.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-runmodal-method",
+    "httpStatus": 200
   },
   {
     "url": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/",
@@ -262931,11 +262935,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-geturl-clienttype-string-objecttype-integer-table-boolean-method",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Microsoft Learn method page linked from approved source 36151; content review pending.",
-    "linkedFrom": "https://yzhums.com/36151/"
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "status": "processed",
+    "scope": "2026-12-28: System.GetUrl overload is documented since runtime 1.0; no post-BC12 change established.",
+    "linkedFrom": "https://yzhums.com/36151/",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-savevalues-property",
@@ -262947,37 +262952,39 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/recordref/recordref-field-string-method",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-24",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
     "httpStatus": 200,
-    "status": "retry",
-    "scope": "Source checked for the catalog finding; full independent source review pending. Linked from https://yzhums.com/67623/",
+    "status": "processed",
+    "scope": "2026-12-28: RecordRef.Field(Text) runtime 16 capability already documented in BC27.",
     "linkedFrom": "https://yzhums.com/67623/"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/recordref/recordref-fieldexist-string-method",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-24",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
     "httpStatus": 200,
-    "status": "retry",
-    "scope": "Source checked for the catalog finding; full independent source review pending. Linked from https://yzhums.com/67623/",
+    "status": "processed",
+    "scope": "2026-12-28: RecordRef.FieldExist(Text) runtime 16 capability already documented in BC27.",
     "linkedFrom": "https://yzhums.com/67623/"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/xmlport/xmlportinstance-settableview-method",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Microsoft documentation discovered from https://yzhums.com/45007/; content review pending.",
-    "linkedFrom": "https://yzhums.com/45007/"
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "status": "processed",
+    "scope": "2026-12-28: XmlPort.SetTableView is documented since runtime 1.0; no post-BC12 change established.",
+    "linkedFrom": "https://yzhums.com/45007/",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-settableview-method",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Microsoft documentation discovered from https://yzhums.com/45007/; content review pending.",
-    "linkedFrom": "https://yzhums.com/45007/"
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "status": "processed",
+    "scope": "2026-12-28: Page.SetTableView is documented since runtime 1.0; no post-BC12 change established.",
+    "linkedFrom": "https://yzhums.com/45007/",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/access-worksheet-pages-mobile-phones",
@@ -262999,11 +263006,11 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/time/time-hour-method",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-25",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
     "httpStatus": 200,
-    "status": "retry",
-    "scope": "Microsoft source accessed to verify a specific catalog change; full standalone source review pending. Discovered from https://yzhums.com/55408/",
+    "status": "processed",
+    "scope": "2026-12-28: Time.Hour runtime 14 capability already documented in BC25.",
     "linkedFrom": "https://yzhums.com/55408/"
   },
   {
@@ -263047,5 +263054,29 @@
     "status": "retry",
     "scope": "Accessed for targeted evidence; independent full content review remains pending. Discovered from https://yzhums.com/48712/",
     "linkedFrom": "https://yzhums.com/48712/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-data-type",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Relevant source discovered from https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-settableview-method; content review pending.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-settableview-method"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/objecttype/objecttype-option",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Relevant source discovered from https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-geturl-clienttype-string-objecttype-integer-table-boolean-method; content review pending.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-geturl-clienttype-string-objecttype-integer-table-boolean-method"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/recordref/recordref-count-method",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Relevant source discovered from https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/recordref/recordref-locktable-method; content review pending.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/recordref/recordref-locktable-method"
   }
 ]

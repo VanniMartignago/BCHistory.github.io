@@ -1,5 +1,11 @@
 # Business Central research checkpoint
 
+## 2026-12-28 — Nightly 20-URL batch and V255
+
+- Baseline f17b326, V254 on the unmerged update branch. Accessed 20 queued URLs, with 15 full content comparisons completed and five still pending; selection and review ledgers are in `log_pr/selected-nightly-2026-12-28.txt` and `log_pr/reviews-nightly-2026-12-28.txt`. Three newly discovered sources were queued. Queue: 217 unopened, 10,086 awaiting review, zero access retries.
+- V255 adds no features and updates two existing cards: PTE administration and Payables Agent Known Senders. Microsoft release plans establish their GA dates; specific blog references added. Excel/JSON parity: 1,199. Service feature version and PTE on-prem availability need further confirmation; no on-prem value changed. The five incomplete sources include two indexes, a preview lifecycle announcement, database export history, and RecordRef.LockTable behavior.
+- Usage counters are unavailable; 20 URL attempts use the prescribed fallback and do not establish quota compliance. No pull request or merge in this scheduled run.
+
 ## 2026-12-26 — Nightly 20-URL batch
 
 - Baseline 2dd7ba7; 20 queued approved Yun Zhu URLs accessed, 19 complete. Remaining https://yzhums.com/49092/ mentions VAT date in posting preview already present in BC23.4, while the Microsoft BC24 release plan has a later availability date; attribution requires confirmation. Ledger `log_pr/reviews-nightly-2026-12-26.txt`; selection `log_pr/selected-nightly-2026-12-26.txt`. Queue: 221 unopened, 10,094 awaiting review, zero access retries. Two Microsoft release-plan URLs were normalized to their observed archived canonical destinations.
