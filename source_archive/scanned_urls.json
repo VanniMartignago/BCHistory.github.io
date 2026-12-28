@@ -24072,14 +24072,17 @@
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/simpler-shopify-connection"
   },
   {
-    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/usability-improves-service-projects",
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/usability-improves-service-projects",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-26",
     "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued. Redirected to archived canonical source, used for feature evidence; independent full-source review pending.",
     "httpStatus": 200,
     "accessFailures": 1,
-    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/usability-improves-service-projects"
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/usability-improves-service-projects",
+    "canonicalAliases": [
+      "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/usability-improves-service-projects"
+    ]
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-actions-navigate-highlight-or-fix-platform-generated-errors",
@@ -24192,14 +24195,17 @@
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-standard-terminology-project-management"
   },
   {
-    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-virtual-tables-expose-more-business-central-data-dataverse",
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-virtual-tables-expose-more-business-central-data-dataverse",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-03",
+    "lastAttemptDate": "2026-12-26",
     "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued.",
+    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued. Redirected to archived canonical source, used for feature evidence; independent full-source review pending.",
     "httpStatus": 200,
     "accessFailures": 1,
-    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-virtual-tables-expose-more-business-central-data-dataverse"
+    "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-virtual-tables-expose-more-business-central-data-dataverse",
+    "canonicalAliases": [
+      "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-virtual-tables-expose-more-business-central-data-dataverse"
+    ]
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave2/",
@@ -90186,9 +90192,9 @@
   {
     "url": "https://yzhums.com/75370/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-28",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/8/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scope": "2026-12-28: Database export operations and removed export-history page: confirm lifecycle timing and whether an existing record should be amended.",
     "linkedFrom": "https://yzhums.com/77363/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/30a7f84466bf5fffd53fa3dd058f1166155f66ed13a0936841088cc24fbc356f.json"
@@ -103790,9 +103796,9 @@
   {
     "url": "https://yzhums.com/75265/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-28",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/8/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scope": "2026-12-28: Query object examples index: version-specific changes and linked examples require individual catalog comparison.",
     "linkedFrom": "https://yzhums.com/25226/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/4dd9ed1baf6e9b14df8518e4d46bea1b26699e82876a0cafcb25ab2ae6223582.json"
@@ -103979,20 +103985,20 @@
   },
   {
     "url": "https://yzhums.com/74541/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/8/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "status": "processed",
+    "scope": "2026-12-28: Reviewed PTE administration article against the BC28.3 and BC30.0 catalog records and Microsoft release plan; updated the BC28.3 record and its focused blog source.",
     "linkedFrom": "https://yzhums.com/75370/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/d7552ac18ad2379fa04de2dfb3004fae43951fa5dfb84e5c6ba71461254eae3b.json"
   },
   {
     "url": "https://yzhums.com/75216/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/9/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "status": "processed",
+    "scope": "2026-12-28: Reviewed August 2026 cumulative-update index: release links and support dates only; no standalone feature described. Relevant linked update pages remain separately tracked.",
     "linkedFrom": "https://yzhums.com/75370/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/20144551da2d5221340b18e19b21581cc0d131d61009b03b04db3d3528b5a509.json"
@@ -105357,10 +105363,10 @@
   },
   {
     "url": "https://yzhums.com/48834/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/75/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-25",
+    "lastAttemptDate": "2026-12-25",
+    "status": "processed",
+    "scope": "Nightly review: Microsoft AI Skills Challenge and certification announcement, not a BC feature.",
     "linkedFrom": "https://yzhums.com/28206/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/5d24cccb5190917b3b633ee1ade44a8ce925d206caa3acaef653a5d5b41857c0.json"
@@ -105407,10 +105413,10 @@
   },
   {
     "url": "https://yzhums.com/49113/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/74/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-26",
+    "lastAttemptDate": "2026-12-26",
+    "status": "processed",
+    "scope": "Nightly review: BC24 deferrals on purchase and sales journals verified with Microsoft and added in V254.",
     "linkedFrom": "https://yzhums.com/34478/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/90f928f0b8ce4a0d6d9bee3648de092e9ff0417228adc5e8e2cd1ecbdb367c09.json"
@@ -105727,10 +105733,10 @@
   },
   {
     "url": "https://yzhums.com/63044/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/43/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-26",
+    "lastAttemptDate": "2026-12-26",
+    "status": "processed",
+    "scope": "Nightly review: Microsoft AI Skills Fest certification challenge, not a BC capability.",
     "linkedFrom": "https://yzhums.com/71694/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/39941999ce043bd4f3b971d0cd1e1672ae79cfaab7064189d92b2f4af8876d47.json"
@@ -105807,10 +105813,10 @@
   },
   {
     "url": "https://yzhums.com/49235/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/74/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-26",
+    "lastAttemptDate": "2026-12-26",
+    "status": "processed",
+    "scope": "Nightly review: BC24 service-record document attachments already cataloged; focused blog added in V254.",
     "linkedFrom": "https://yzhums.com/57844/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/3f3eed18ea4dffdd424fb6974d918142e6d4dc70ebea0f7ca17550804e2443ca.json"
@@ -105877,10 +105883,10 @@
   },
   {
     "url": "https://yzhums.com/75164/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/8/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "status": "processed",
+    "scope": "2026-12-28: Reviewed inventory journals and Excel analysis workflow against existing BC analysis-mode catalog entries; procedure and custom development, no new BC feature established.",
     "linkedFrom": "https://yzhums.com/75235/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/4984fd29312fdb397d736fae2297608d6125d54bd77941c9e93bd62f4184ddb7.json"
@@ -105980,9 +105986,9 @@
   {
     "url": "https://yzhums.com/75271/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-28",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/8/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scope": "2026-12-28: Early access preview announcement: determine whether the BC27 partner capability is already represented and confirm its introduction with Microsoft.",
     "linkedFrom": "https://yzhums.com/75265/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/667fc613ecd39d9314c8a9fb0a7a48ffb1ef48d0da936d1611e2322de891eb5d.json"
@@ -106009,10 +106015,10 @@
   },
   {
     "url": "https://yzhums.com/58861/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/53/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-26",
+    "lastAttemptDate": "2026-12-26",
+    "status": "processed",
+    "scope": "Nightly review: Microsoft certification challenge announcement, not a BC capability.",
     "linkedFrom": "https://yzhums.com/category/dynamics365/others/page/2/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/bb2ffd0d97353297f9ac8aed6403c766ba6cf26f536c83636fcbee162aaac811.json"
@@ -106331,10 +106337,10 @@
   },
   {
     "url": "https://yzhums.com/49444/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/74/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-26",
+    "lastAttemptDate": "2026-12-26",
+    "status": "processed",
+    "scope": "Nightly review: BC24 safe company copy with Dataverse integration verified with Microsoft and added in V254.",
     "linkedFrom": "https://yzhums.com/22035/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/252d5736e7e0a7861eff0596acb06f224993b1fbd778cc7c90221f97e29ee584.json"
@@ -106651,10 +106657,10 @@
   },
   {
     "url": "https://yzhums.com/47790/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/77/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-25",
+    "lastAttemptDate": "2026-12-25",
+    "status": "processed",
+    "scope": "Nightly review: Existing media thumbnail behavior and custom image workaround; no dated product change.",
     "linkedFrom": "https://yzhums.com/39254/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/d37e0483e22bdefead4931ddb2644da8a9b35e86d4685f65a5bb6c34f4a1cfaa.json"
@@ -106722,9 +106728,9 @@
   {
     "url": "https://yzhums.com/48672/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-25",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/76/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/76/ Content extracted and screened on 2026-11-27; full feature review remains queued. Accessed 2026-12-25; complete release/feature comparison remains pending.",
     "linkedFrom": "https://yzhums.com/40072/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/ffd65d7c15bb5e6d5a2fea7bef9ef311d65222b92d8ec5ad92a1b348b03129d4.json"
@@ -107222,20 +107228,20 @@
   },
   {
     "url": "https://yzhums.com/49358/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/74/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-26",
+    "lastAttemptDate": "2026-12-26",
+    "status": "processed",
+    "scope": "Nightly review: BC24 page scripting and BC27 improvements already cataloged; focused blog added to BC24 record in V254.",
     "linkedFrom": "https://yzhums.com/19105/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/b9bb2325068a19a8950260791e7c2551facdc19aebbf6c37b41bc9571cf87b5b.json"
   },
   {
     "url": "https://yzhums.com/49592/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/73/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-26",
+    "lastAttemptDate": "2026-12-26",
+    "status": "processed",
+    "scope": "Nightly review: BC24 Field Service integration already cataloged; focused blog added in V254.",
     "linkedFrom": "https://yzhums.com/11257/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/533e921a73dd2fafcb0e6ab28ba444cb758b22029c25882ff8e840334c015e98.json"
@@ -107442,10 +107448,10 @@
   },
   {
     "url": "https://yzhums.com/49510/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/73/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-26",
+    "lastAttemptDate": "2026-12-26",
+    "status": "processed",
+    "scope": "Nightly review: BC24 selected Excel report layouts and BC25 consolidation/fixed-asset reports already cataloged; focused BC24 blog added in V254.",
     "linkedFrom": "https://yzhums.com/39196/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/26483f79f7de06282b6a3abfddad26d033f6756e82ec27addf8df31874be3934.json"
@@ -107622,10 +107628,10 @@
   },
   {
     "url": "https://yzhums.com/47288/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/78/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-25",
+    "lastAttemptDate": "2026-12-25",
+    "status": "processed",
+    "scope": "Nightly review: Existing video registration/playback and custom embedded player examples; no dated product change.",
     "linkedFrom": "https://yzhums.com/44123/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/57f78947729774eb2bb672082c17dde74804f3a520c3ebd6d3134c5e43838ebd.json"
@@ -107905,20 +107911,20 @@
   },
   {
     "url": "https://yzhums.com/48550/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/76/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-25",
+    "lastAttemptDate": "2026-12-25",
+    "status": "processed",
+    "scope": "Nightly review: Cumulative update and lifecycle summary; linked release details remain separately queued, with no standalone feature on this page.",
     "linkedFrom": "https://yzhums.com/36151/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/abcd4f55049f8935c349b0c04d6aea62b239921e73e4826011bbbc17fd8588e3.json"
   },
   {
     "url": "https://yzhums.com/49174/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/74/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-26",
+    "lastAttemptDate": "2026-12-26",
+    "status": "processed",
+    "scope": "Nightly review: BC24 default project location and bin already cataloged; focused blog added in V254.",
     "linkedFrom": "https://yzhums.com/33391/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/cca2ed6437696617e0142a751f1d9b0bf7af5bd547be69575a059fc68e58bd88.json"
@@ -108246,10 +108252,10 @@
   },
   {
     "url": "https://yzhums.com/47766/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/76/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-25",
+    "lastAttemptDate": "2026-12-25",
+    "status": "processed",
+    "scope": "Nightly review: Existing numeric validation and custom AL example; no dated product change.",
     "linkedFrom": "https://yzhums.com/43958/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/3b5deca98f114092c7e4d370d83c9a3264e0903206a43811d7bed2d043900e43.json"
@@ -108287,9 +108293,9 @@
   {
     "url": "https://yzhums.com/48766/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-25",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/75/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/75/ Content extracted and screened on 2026-11-27; full feature review remains queued. Accessed 2026-12-25; complete release/feature comparison remains pending.",
     "linkedFrom": "https://yzhums.com/44625/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/1845ac8780859cc0190e1b2d10cb49a88164e0cf18884d6e71a8bbfa9cc6f3a6.json"
@@ -108508,10 +108514,10 @@
   },
   {
     "url": "https://yzhums.com/48743/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/76/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-25",
+    "lastAttemptDate": "2026-12-25",
+    "status": "processed",
+    "scope": "Nightly review: BC24 share error details verified with Microsoft and added in V252.",
     "linkedFrom": "https://yzhums.com/25964/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/54e593c1f86321cccc3c22cfb00af52c13163700fda3938035da81d377eae5a1.json"
@@ -108617,20 +108623,20 @@
   },
   {
     "url": "https://yzhums.com/47977/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/77/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-25",
+    "lastAttemptDate": "2026-12-25",
+    "status": "processed",
+    "scope": "Nightly review: Custom duplicate-record deletion example, not a standard BC feature.",
     "linkedFrom": "https://yzhums.com/44435/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/77a33108e74888d0d1533dafc0dbc86d3266e7dd4811bfa7cd0395dbbf0e820d.json"
   },
   {
     "url": "https://yzhums.com/49151/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/74/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-26",
+    "lastAttemptDate": "2026-12-26",
+    "status": "processed",
+    "scope": "Nightly review: BC24 service invoice posting policy already cataloged; focused blog added in V254.",
     "linkedFrom": "https://yzhums.com/45583/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/5b11e43a57c678c6d20ff15c634806fdefe319040bcdb7fabdd5de44766737b9.json"
@@ -108668,10 +108674,10 @@
   },
   {
     "url": "https://yzhums.com/49938/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/72/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-26",
+    "lastAttemptDate": "2026-12-26",
+    "status": "processed",
+    "scope": "Nightly review: BC24 project task invoicing to multiple customers already cataloged; focused blog added in V254.",
     "linkedFrom": "https://yzhums.com/46015/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/b3488f800e3bdcd4172c9017b0c152c1347d55f6e0416f813a0fff1d71ec4921.json"
@@ -109059,20 +109065,20 @@
   },
   {
     "url": "https://yzhums.com/48888/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/75/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-25",
+    "lastAttemptDate": "2026-12-25",
+    "status": "processed",
+    "scope": "Nightly review: BC24 AL using-directive folding verified with AL extension changelog and added in V252.",
     "linkedFrom": "https://yzhums.com/46366/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/d5062121d3875792883e6977ccab074075b4823318af791e72dd3ca4a1eaadba.json"
   },
   {
     "url": "https://yzhums.com/48020/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/77/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-25",
+    "lastAttemptDate": "2026-12-25",
+    "status": "processed",
+    "scope": "Nightly review: Existing page open modes and custom examples; RunPageMode values date from runtime 1.",
     "linkedFrom": "https://yzhums.com/46509/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/e4d2393ff7b9ebeb763c7bde09f8deda46d671d867991223b666c77dbf1ac94a.json"
@@ -109100,9 +109106,9 @@
   {
     "url": "https://yzhums.com/47285/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-25",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/78/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/78/ Content extracted and screened on 2026-11-27; full feature review remains queued. Accessed 2026-12-25; complete release/feature comparison remains pending.",
     "linkedFrom": "https://yzhums.com/47011/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/4b5860eba1563be77e4c56bf1e8a3edecf12e8e429f20bdc84ebe4435b63a176.json"
@@ -109119,20 +109125,20 @@
   },
   {
     "url": "https://yzhums.com/49706/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/73/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-26",
+    "lastAttemptDate": "2026-12-26",
+    "status": "processed",
+    "scope": "Nightly review: Namespace error troubleshooting; BC23 AL namespace capability already cataloged.",
     "linkedFrom": "https://yzhums.com/47047/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/4a1a09051703e37f91e1ec18c50fc0a0b0ff996fb5e17c636e436fe584f81ca7.json"
   },
   {
     "url": "https://yzhums.com/48123/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/76/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-25",
+    "lastAttemptDate": "2026-12-25",
+    "status": "processed",
+    "scope": "Nightly review: Existing list-view URL and custom workaround; BC16.2 header URL parameter already cataloged.",
     "linkedFrom": "https://yzhums.com/47383/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/c5ee39315a20cd538eac71fcfa19445105933058908ff9be264a8d1744c9ad13.json"
@@ -109149,10 +109155,10 @@
   },
   {
     "url": "https://yzhums.com/47869/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/77/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scanDate": "2026-12-25",
+    "lastAttemptDate": "2026-12-25",
+    "status": "processed",
+    "scope": "Nightly review: Power Automate CSV upload workflow using existing APIs, not a new BC capability.",
     "linkedFrom": "https://yzhums.com/47790/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/458f3fdecbe85c4ee5035a7ab87940895d8974355e9ac885638d5b588878a08c.json"
@@ -109529,30 +109535,30 @@
   },
   {
     "url": "https://yzhums.com/48712/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/76/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-25",
+    "lastAttemptDate": "2026-12-25",
+    "status": "processed",
+    "scope": "Nightly review: BC24 Create AL Project Explorer button verified with AL extension changelog and added in V252.",
     "linkedFrom": "https://yzhums.com/48672/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/be024fb7f27db8bfd99070ce70dd80a2445c1cc7b084dee5c057577eb2e43e49.json"
   },
   {
     "url": "https://yzhums.com/48694/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/76/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-25",
+    "lastAttemptDate": "2026-12-25",
+    "status": "processed",
+    "scope": "Nightly review: BC24 project terminology already cataloged; feature-specific blog added in V252.",
     "linkedFrom": "https://yzhums.com/48743/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/d9be491e4c1a7703ec09babbf63861e96e2f67c37e370b83ba97937866da979f.json"
   },
   {
     "url": "https://yzhums.com/48735/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/75/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-25",
+    "lastAttemptDate": "2026-12-25",
+    "status": "processed",
+    "scope": "Nightly review: BC24 table-field tooltip capability already cataloged; focused blog added in V252.",
     "linkedFrom": "https://yzhums.com/48834/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/e27d62940a59bd4fa6abe0178dae8c7538c14ece1d794c7c848336fc6504a658.json"
@@ -109580,49 +109586,49 @@
   {
     "url": "https://yzhums.com/49092/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-26",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/74/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/74/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Accessed 2026-12-26; BC23.4 observed in article conflicts with BC24 release plan for VAT posting-preview date; release attribution pending.",
     "linkedFrom": "https://yzhums.com/49113/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/e0f12910fee46afb622f11bf170b313ec7ae4b70e463451e34e341b636238aa5.json"
   },
   {
     "url": "https://yzhums.com/48983/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/75/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-26",
+    "lastAttemptDate": "2026-12-26",
+    "status": "processed",
+    "scope": "Nightly review: BC24 multiline configuration-package import/export verified with Microsoft and added in V254.",
     "linkedFrom": "https://yzhums.com/49014/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/a7af46819be3101905bf492e5f8368e85e0e66297df739b18e00cbd289d63548.json"
   },
   {
     "url": "https://yzhums.com/49040/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/74/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-26",
+    "lastAttemptDate": "2026-12-26",
+    "status": "processed",
+    "scope": "Nightly review: BC24 project archiving already cataloged; focused blog source added in V254.",
     "linkedFrom": "https://yzhums.com/49014/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/ccbb15dce1b47fb108bd3149e39e7553ae0fede2a4428008306e68f4099e97d9.json"
   },
   {
     "url": "https://yzhums.com/48873/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/75/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-25",
+    "lastAttemptDate": "2026-12-25",
+    "status": "processed",
+    "scope": "Nightly review: BC24 foreign-currency employee transactions verified with Microsoft and added in V252.",
     "linkedFrom": "https://yzhums.com/48888/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/f489eb7e73695619cde39d3658e790e0fbe1d7800ec5017f8d1c6141599d0231.json"
   },
   {
     "url": "https://yzhums.com/48913/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/75/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-25",
+    "lastAttemptDate": "2026-12-25",
+    "status": "processed",
+    "scope": "Nightly review: BC24 single invoice for multiple projects already cataloged; focused blog added in V252.",
     "linkedFrom": "https://yzhums.com/48888/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/7c01e1dd1e2dcc43b2203b8c89c4a3508a18569c22264e3f48fe8a978e5b6f2c.json"
@@ -109639,20 +109645,20 @@
   },
   {
     "url": "https://yzhums.com/49260/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/74/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-26",
+    "lastAttemptDate": "2026-12-26",
+    "status": "processed",
+    "scope": "Nightly review: BC24 Dataverse table/field mapping already cataloged; focused blog added, and AL Table Proxy Generator Entra app requirement separately verified and added in V254.",
     "linkedFrom": "https://yzhums.com/49235/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/f289f1bca0ef471a6cec80f34b0803e8633f204416487a2476b640351833e9b7.json"
   },
   {
     "url": "https://yzhums.com/49478/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/73/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-26",
+    "lastAttemptDate": "2026-12-26",
+    "status": "processed",
+    "scope": "Nightly review: BC24 service and project usability enhancements verified with Microsoft and added in V254.",
     "linkedFrom": "https://yzhums.com/49444/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/e0560a0de77d1ed954a30eeddf0ab00d9946ca5f2f2a603d2a8aebbe4e2285f7.json"
@@ -109679,30 +109685,30 @@
   },
   {
     "url": "https://yzhums.com/49355/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/73/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-26",
+    "lastAttemptDate": "2026-12-26",
+    "status": "processed",
+    "scope": "Nightly review: BC24 synthetic relationships to Dataverse virtual tables verified with Microsoft and added in V254.",
     "linkedFrom": "https://yzhums.com/49510/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/9b673b666bca35afeb8492f818ae4191637ed6bfb0593e3c5c936027d7c43b93.json"
   },
   {
     "url": "https://yzhums.com/48952/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/75/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-25",
+    "lastAttemptDate": "2026-12-25",
+    "status": "processed",
+    "scope": "Nightly review: Business Central Launch Event announcement; no standalone feature.",
     "linkedFrom": "https://yzhums.com/49592/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/1ad2891fd1057bb3182dfa1a6c7d18e9e22f30d83071c817c952585f41f626fe.json"
   },
   {
     "url": "https://yzhums.com/49703/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/73/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-26",
+    "lastAttemptDate": "2026-12-26",
+    "status": "processed",
+    "scope": "Nightly review: BC24 incoming documents on archived quotes/orders verified with Microsoft and added in V254.",
     "linkedFrom": "https://yzhums.com/49706/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/f4002dbc4e13ea2d48874b6f4e4fc5d10b11a93646c331a5e6f429c0e83e6cfc.json"
@@ -109871,19 +109877,19 @@
   {
     "url": "https://yzhums.com/69877/",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-28",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/9/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "2026-12-28: Page inspection series index: individual linked historical features need comparison with the catalog.",
     "linkedFrom": "https://yzhums.com/74975/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/3de56a95a79635461a760e965dde74e731b3b17afc7c02d27236dfbec6f0a973.json"
   },
   {
     "url": "https://yzhums.com/75245/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/8/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "status": "processed",
+    "scope": "2026-12-28: Reviewed Known Senders against the existing BC28.4 Payables Agent entry and Microsoft release plan; corrected details, GA date and focused blog source.",
     "linkedFrom": "https://yzhums.com/75271/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/dced1a869006d9f65aa10cfecec69ce52704a6ea040c9a889a52845a5cd0709b.json"
@@ -110321,10 +110327,10 @@
   },
   {
     "url": "https://yzhums.com/67024/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/33/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-26",
+    "lastAttemptDate": "2026-12-26",
+    "status": "processed",
+    "scope": "Nightly review: Power Apps and Zscaler connection troubleshooting; no Business Central feature.",
     "linkedFrom": "https://yzhums.com/category/powerapps/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/4d24bde2cfe3649e4dc3bc33a189674a925a9837078b146f16da9746bd6e96f9.json"
@@ -111003,10 +111009,10 @@
   },
   {
     "url": "https://yzhums.com/74800/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/10/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "status": "processed",
+    "scope": "2026-12-28: Reviewed Microsoft Edge built-in translation guidance against existing language and translation catalog entries; browser workflow, no distinct BC release feature.",
     "linkedFrom": "https://yzhums.com/74921/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/6cc65cb383f913623e825925ac4d5ea5ab4102ea3997c1e9c6c25fcb7f552214.json"
@@ -127471,10 +127477,10 @@
   },
   {
     "url": "https://yzhums.com/75960/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-16",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/category/dynamics365/dynamics365businesscentral/page/182/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Test: article read; version or catalog comparison remains unresolved.",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "status": "processed",
+    "scope": "2026-12-28: Reviewed user profile personalization and existing field additions against the BC23 catalog feature; how-to guidance, no distinct new capability established.",
     "httpStatus": 200
   },
   {
@@ -261463,33 +261469,37 @@
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/recordref/recordref-locktable-method",
     "status": "retry",
     "scanDate": null,
-    "lastAttemptDate": null,
-    "scope": "Discovered from Microsoft reference during partial review.",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-locktable-method"
+    "lastAttemptDate": "2026-12-28",
+    "scope": "2026-12-28: Review read-scale-out locking behavior against existing tri-state locking features and verify when that behavior changed.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-locktable-method",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/reportformat/reportformat-option",
-    "status": "retry",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "scope": "Discovered from Microsoft reference during partial review.",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-saveas-method"
+    "status": "processed",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "scope": "2026-12-28: ReportFormat option is documented since runtime 1.0; no post-BC12 change established.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-saveas-method",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/reportinstance-runmodal-method",
-    "status": "retry",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "scope": "Discovered from Microsoft reference during partial review.",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-runmodal-method"
+    "status": "processed",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "scope": "2026-12-28: Report.RunModal is documented since runtime 1.0; no post-BC12 change established.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-runmodal-method",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/reportinstance-run-method",
-    "status": "retry",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "scope": "Discovered from Microsoft reference during partial review.",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-runmodal-method"
+    "status": "processed",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "scope": "2026-12-28: Report.Run is documented since runtime 1.0; no post-BC12 change established.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/report/report-runmodal-method",
+    "httpStatus": 200
   },
   {
     "url": "https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/",
@@ -262925,11 +262935,12 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-geturl-clienttype-string-objecttype-integer-table-boolean-method",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Microsoft Learn method page linked from approved source 36151; content review pending.",
-    "linkedFrom": "https://yzhums.com/36151/"
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "status": "processed",
+    "scope": "2026-12-28: System.GetUrl overload is documented since runtime 1.0; no post-BC12 change established.",
+    "linkedFrom": "https://yzhums.com/36151/",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-savevalues-property",
@@ -262941,37 +262952,39 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/recordref/recordref-field-string-method",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-24",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
     "httpStatus": 200,
-    "status": "retry",
-    "scope": "Source checked for the catalog finding; full independent source review pending. Linked from https://yzhums.com/67623/",
+    "status": "processed",
+    "scope": "2026-12-28: RecordRef.Field(Text) runtime 16 capability already documented in BC27.",
     "linkedFrom": "https://yzhums.com/67623/"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/recordref/recordref-fieldexist-string-method",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-24",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
     "httpStatus": 200,
-    "status": "retry",
-    "scope": "Source checked for the catalog finding; full independent source review pending. Linked from https://yzhums.com/67623/",
+    "status": "processed",
+    "scope": "2026-12-28: RecordRef.FieldExist(Text) runtime 16 capability already documented in BC27.",
     "linkedFrom": "https://yzhums.com/67623/"
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/xmlport/xmlportinstance-settableview-method",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Microsoft documentation discovered from https://yzhums.com/45007/; content review pending.",
-    "linkedFrom": "https://yzhums.com/45007/"
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "status": "processed",
+    "scope": "2026-12-28: XmlPort.SetTableView is documented since runtime 1.0; no post-BC12 change established.",
+    "linkedFrom": "https://yzhums.com/45007/",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-settableview-method",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Microsoft documentation discovered from https://yzhums.com/45007/; content review pending.",
-    "linkedFrom": "https://yzhums.com/45007/"
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
+    "status": "processed",
+    "scope": "2026-12-28: Page.SetTableView is documented since runtime 1.0; no post-BC12 change established.",
+    "linkedFrom": "https://yzhums.com/45007/",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/access-worksheet-pages-mobile-phones",
@@ -262993,11 +263006,11 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/time/time-hour-method",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-25",
+    "scanDate": "2026-12-28",
+    "lastAttemptDate": "2026-12-28",
     "httpStatus": 200,
-    "status": "retry",
-    "scope": "Microsoft source accessed to verify a specific catalog change; full standalone source review pending. Discovered from https://yzhums.com/55408/",
+    "status": "processed",
+    "scope": "2026-12-28: Time.Hour runtime 14 capability already documented in BC25.",
     "linkedFrom": "https://yzhums.com/55408/"
   },
   {
@@ -263015,5 +263028,55 @@
     "lastAttemptDate": "2026-12-19",
     "httpStatus": 200,
     "scope": "Approved user-provided blog reviewed; describes fixed asset journal approvals, already cataloged, with version disagreement: blog says 29.2, Microsoft 29.1 release note lists GA. Blog reference added without changing release pending clarification."
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Microsoft documentation discovered from https://yzhums.com/47285/; content review pending.",
+    "linkedFrom": "https://yzhums.com/47285/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/share-error-details-get-help-another-user",
+    "scanDate": null,
+    "lastAttemptDate": "2026-12-25",
+    "httpStatus": 200,
+    "status": "retry",
+    "scope": "Accessed for targeted evidence; independent full content review remains pending. Discovered from https://yzhums.com/48743/",
+    "linkedFrom": "https://yzhums.com/48743/"
+  },
+  {
+    "url": "https://marketplace.visualstudio.com/items/ms-dynamics-smb.al/changelog",
+    "scanDate": null,
+    "lastAttemptDate": "2026-12-25",
+    "httpStatus": 200,
+    "status": "retry",
+    "scope": "Accessed for targeted evidence; independent full content review remains pending. Discovered from https://yzhums.com/48712/",
+    "linkedFrom": "https://yzhums.com/48712/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-data-type",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Relevant source discovered from https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-settableview-method; content review pending.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-settableview-method"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/objecttype/objecttype-option",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Relevant source discovered from https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-geturl-clienttype-string-objecttype-integer-table-boolean-method; content review pending.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-geturl-clienttype-string-objecttype-integer-table-boolean-method"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/recordref/recordref-count-method",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Relevant source discovered from https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/recordref/recordref-locktable-method; content review pending.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/recordref/recordref-locktable-method"
   }
 ]

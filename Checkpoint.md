@@ -1,5 +1,33 @@
 # Business Central research checkpoint
 
+## 2026-12-28 — Nightly 20-URL batch and V255
+
+- Baseline f17b326, V254 on the unmerged update branch. Accessed 20 queued URLs, with 15 full content comparisons completed and five still pending; selection and review ledgers are in `log_pr/selected-nightly-2026-12-28.txt` and `log_pr/reviews-nightly-2026-12-28.txt`. Three newly discovered sources were queued. Queue: 217 unopened, 10,086 awaiting review, zero access retries.
+- V255 adds no features and updates two existing cards: PTE administration and Payables Agent Known Senders. Microsoft release plans establish their GA dates; specific blog references added. Excel/JSON parity: 1,199. Service feature version and PTE on-prem availability need further confirmation; no on-prem value changed. The five incomplete sources include two indexes, a preview lifecycle announcement, database export history, and RecordRef.LockTable behavior.
+- Usage counters are unavailable; 20 URL attempts use the prescribed fallback and do not establish quota compliance. No pull request or merge in this scheduled run.
+
+## 2026-12-26 — Nightly 20-URL batch
+
+- Baseline 2dd7ba7; 20 queued approved Yun Zhu URLs accessed, 19 complete. Remaining https://yzhums.com/49092/ mentions VAT date in posting preview already present in BC23.4, while the Microsoft BC24 release plan has a later availability date; attribution requires confirmation. Ledger `log_pr/reviews-nightly-2026-12-26.txt`; selection `log_pr/selected-nightly-2026-12-26.txt`. Queue: 221 unopened, 10,094 awaiting review, zero access retries. Two Microsoft release-plan URLs were normalized to their observed archived canonical destinations.
+- V254 adds seven BC24 feature records and updates nine existing records with feature-specific blog links. Excel/JSON parity: 1,199; deduplication and six source-archive tests passed. Commit ac6c663 is on `update/bc-features-v254`, based on unmerged V252/V253. No PR or merge. Usage counters unavailable; the 20-URL fallback cannot establish quota compliance. An updated 2026 blog link https://yzhums.com/76918/ on the AL Table Proxy Generator packaging may merit future feature comparison; do not infer a release.
+
+## 2026-12-26 — BC24 feature review V254
+
+- V254 adds seven verified capabilities: multiline configuration-package text, deferrals in sales/purchase journals, Dataverse synthetic relations, safe company copies, service/project page improvements, archived incoming documents, and AL Table Proxy Generator Entra app changes. Nine existing features gain dedicated blog links. Microsoft release plans confirm six additions and the AL extension changelog confirms the generator change. GA for the generator is unverified; cloud/on-prem use project defaults. Excel/JSON parity: 1,199.
+
+## 2026-12-25 — Nightly batch after V251 integration
+
+- Baseline 79b6ad6; 20 queued Yun Zhu URLs accessed, 17 content reviews completed. Three remain pending: 47285 (large release-plan roundup), 48672 (preview rollout and delayed Copilot capability require full lifecycle comparison), and 48766 (BC23 Microsoft-only table-move properties versus BC26 general refactoring capability require attribution review). Ledger `log_pr/reviews-nightly-2026-12-25-b.txt`; selection `log_pr/selected-nightly-2026-12-25-b.txt`. Queue: 221 unopened, 10,113 awaiting review, zero access retries. Three new Microsoft source URLs registered.
+- V252 adds BC24 shareable errors, employee foreign-currency posting, Create AL Project button, and AL using-directive folding; adds four focused blog links and expands the same-app extension description. V253 adds BC24 G/L currency revaluation. Excel/JSON parity: 1,192; changes published on `update/bc-features-v253` in separate version commits. No PR or merge. Usage counters unavailable; the 20-URL fallback does not prove quota compliance.
+
+## 2026-12-25 — BC24 general ledger revaluation
+
+- V253 adds G/L currency revaluation, including source currency data and journal adjustments. Microsoft 2024 wave 1 release plan confirms preview and GA dates. Cloud/on-prem are project defaults. Excel/JSON parity: 1,192.
+
+## 2026-12-25 — BC24 feature review V252
+
+- V252 adds shareable error details, foreign-currency employee transactions, the Create AL Project Explorer button, and automatic folding of AL using directives. Four existing BC24 records gained feature-specific blog links; the extension-object entry also describes multiple extensions of the same target. Release plans and Microsoft AL extension changelog confirm the changes. Cloud/on-prem are project defaults, and GA status of the two AL tooling entries is unverified. Excel/JSON parity: 1,191.
+
 ## 2026-12-25 — Catalog and source review reconciliation
 
 - Prepared the V251 catalog and the accumulated nightly source-review register together for integration. Excel/JSON parity: 1,187 records. Queue: 220 unopened, 10,128 awaiting review, no access errors. Catalog version commits remain separate; earlier references to the review and catalog branches being separate describe their historical state. Outstanding candidate release/version questions remain in the dated checkpoints below.
