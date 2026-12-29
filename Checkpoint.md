@@ -1,5 +1,11 @@
 # Business Central research checkpoint
 
+## 2026-12-29 — Nightly source review
+
+- Baseline b286e70 (V255). Of 20 queued URL attempts, one completed review; 16 redirected to canonical destinations and three other pages need feature/version comparison. No redirect was credited. Twenty-six relevant links registered, and five duplicate aliases reconciled. See `log_pr/2026-12-29-nightly-review.md` and its selection/review ledgers.
+- Review regulatory feature entries in the canonical BC16/17 update notes individually; do not treat bug fixes as new capabilities. The Page data type index, SaveValues property and RecordRef.Count security-filter change need further comparison. Queue: 223 unopened, 10,100 awaiting review, zero access retries.
+- No feature added or modified; Excel/JSON parity: 1,199. Account usage counters unavailable, so quota thresholds could not be verified. No PR or merge.
+
 ## 2026-12-28 — Nightly 20-URL batch and V255
 
 - Baseline f17b326, V254 on the unmerged update branch. Accessed 20 queued URLs, with 15 full content comparisons completed and five still pending; selection and review ledgers are in `log_pr/selected-nightly-2026-12-28.txt` and `log_pr/reviews-nightly-2026-12-28.txt`. Three newly discovered sources were queued. Queue: 217 unopened, 10,086 awaiting review, zero access retries.
