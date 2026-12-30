@@ -22779,5 +22779,24 @@
     "primarySource": "https://marketplace.visualstudio.com/items/ms-dynamics-smb.al/changelog",
     "officialDocumentation": null,
     "blogSource": "https://yzhums.com/49871/"
+  },
+  {
+    "majorVersion": "15",
+    "minorVersion": "15.0",
+    "releaseWave": "2019 release wave 2",
+    "productArea": "Development",
+    "countryRegion": null,
+    "functionalArea": null,
+    "feature": "Run page background tasks asynchronously",
+    "description": "Developers can queue read-only computations in a child session associated with a page, keeping the user interface responsive. The page receives completion or error callbacks, and the task can be canceled when the page closes or its current record changes.",
+    "changeType": "Addition",
+    "releaseStatus": null,
+    "previewDate": null,
+    "gaDate": null,
+    "cloud": "Yes",
+    "onPrem": "Yes",
+    "primarySource": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-enqueuebackgroundtask-method",
+    "officialDocumentation": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-page-background-tasks",
+    "blogSource": null
   }
 ]

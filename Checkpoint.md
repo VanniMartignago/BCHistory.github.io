@@ -1,5 +1,11 @@
 # Business Central research checkpoint
 
+## 2026-12-30 — Nightly review and V256
+
+- Baseline 22cbae8, including the pending 2026-12-29 review branch. Twenty URL pages accessed; 16 full reviews completed and four remain pending: AllowScheduling introduction, report settings, Page.Activate removal and Page.RunModal FieldRef introduction. Five linked sources were queued. Selection and review ledgers: `log_pr/selected-nightly-2026-12-30.txt`, `log_pr/reviews-nightly-2026-12-30.txt`. Queue: 208 unopened, 10,104 awaiting review, zero access retries.
+- V256 adds Run page background tasks asynchronously for BC15.0: Microsoft identifies runtime 4.0 and documents 2019 wave 2 availability. The minor is a fallback; preview and GA dates are not inferred. Cloud/on-premises use project defaults. No modified cards. Excel/JSON parity: 1,200.
+- Quota counters unavailable; the 20-URL fallback cannot establish quota compliance. No PR or merge.
+
 ## 2026-12-29 — Nightly source review
 
 - Baseline b286e70 (V255). Of 20 queued URL attempts, one completed review; 16 redirected to canonical destinations and three other pages need feature/version comparison. No redirect was credited. Twenty-six relevant links registered, and five duplicate aliases reconciled. See `log_pr/2026-12-29-nightly-review.md` and its selection/review ledgers.
