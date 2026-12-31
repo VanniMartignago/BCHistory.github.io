@@ -1,0 +1,11 @@
+https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/triggers-auto/page/devenv-onpagebackgroundtaskcompleted-page-trigger
+https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/dictionary/dictionary-add-method
+https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/pagebackgroundtaskerrorlevel/pagebackgroundtaskerrorlevel-option
+https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/promptmode/promptmode-option
+https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/action/action-option
+https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-runmodal-integer-table-joker-method
+https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-run-string-table-integer-method
+https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-run-integer-table-integer-method
+https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-run-string-table-joker-method
+https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-run-integer-table-joker-method
+https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-getbackgroundparameters-method

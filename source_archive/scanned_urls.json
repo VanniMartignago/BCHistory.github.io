@@ -49539,11 +49539,14 @@
   {
     "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/09/update-18-1-for-microsoft-dynamics-365-business-central-2021-release-wave-1-application-build-18-1-2",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2026-12-31",
     "status": "retry",
-    "scope": "Retrieved page and extracted relevant links. Feature-level evidence review remains open. Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scope": "Retrieved page and extracted relevant links. Feature-level evidence review remains open. Content extracted and screened on 2026-11-27; full feature review remains queued. Redirect alias https://support.microsoft.com/help/5003475 accessed 2026-12-31; content review pending. Prior alias note: Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
     "httpStatus": 200,
-    "extract": ".work/full-coverage-extracts/e5ae2cf7ef8c0e60ec96a9d2287d7fcc6d53ffe9475c3f494cc78165ca5ba175.json"
+    "extract": ".work/full-coverage-extracts/e5ae2cf7ef8c0e60ec96a9d2287d7fcc6d53ffe9475c3f494cc78165ca5ba175.json",
+    "canonicalAliases": [
+      "https://support.microsoft.com/help/5003475"
+    ]
   },
   {
     "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/09/update-17-7-for-microsoft-dynamics-365-business-central-2020-release-wave-2-application-build-17-7-2",
@@ -262757,76 +262760,100 @@
     "linkedFrom": "https://yzhums.com/26288/"
   },
   {
-    "url": "https://support.microsoft.com/help/5010206",
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2021/12/update-18-10-for-microsoft-dynamics-365-business-central-2021-release-wave-1-application-build-18-10",
     "scanDate": null,
-    "lastAttemptDate": null,
+    "lastAttemptDate": "2026-12-31",
     "status": "retry",
-    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
-    "linkedFrom": "https://yzhums.com/26288/"
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified. Canonical destination observed 2026-12-31; content review pending.",
+    "linkedFrom": "https://yzhums.com/26288/",
+    "canonicalAliases": [
+      "https://support.microsoft.com/help/5010206"
+    ],
+    "httpStatus": 200
   },
   {
-    "url": "https://support.microsoft.com/help/5009179",
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2021/11/update-18-8-for-microsoft-dynamics-365-business-central-2021-release-wave-1-application-build-18-8-3",
     "scanDate": null,
-    "lastAttemptDate": null,
+    "lastAttemptDate": "2026-12-31",
     "status": "retry",
-    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
-    "linkedFrom": "https://yzhums.com/26288/"
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified. Canonical destination observed 2026-12-31; content review pending.",
+    "linkedFrom": "https://yzhums.com/26288/",
+    "canonicalAliases": [
+      "https://support.microsoft.com/help/5009179"
+    ],
+    "httpStatus": 200
   },
   {
-    "url": "https://support.microsoft.com/help/5007778",
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2021/10/update-18-7-for-microsoft-dynamics-365-business-central-2021-release-wave-1-application-build-18-7-3",
     "scanDate": null,
-    "lastAttemptDate": null,
+    "lastAttemptDate": "2026-12-31",
     "status": "retry",
-    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
-    "linkedFrom": "https://yzhums.com/26288/"
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified. Canonical destination observed 2026-12-31; content review pending.",
+    "linkedFrom": "https://yzhums.com/26288/",
+    "canonicalAliases": [
+      "https://support.microsoft.com/help/5007778"
+    ],
+    "httpStatus": 200
   },
   {
-    "url": "https://support.microsoft.com/help/5007026",
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2021/09/update-18-6-for-microsoft-dynamics-365-business-central-2021-release-wave-1-application-build-18-6-3",
     "scanDate": null,
-    "lastAttemptDate": null,
+    "lastAttemptDate": "2026-12-31",
     "status": "retry",
-    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
-    "linkedFrom": "https://yzhums.com/26288/"
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified. Canonical destination observed 2026-12-31; content review pending.",
+    "linkedFrom": "https://yzhums.com/26288/",
+    "canonicalAliases": [
+      "https://support.microsoft.com/help/5007026"
+    ],
+    "httpStatus": 200
   },
   {
-    "url": "https://support.microsoft.com/help/5006076",
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2021/08/update-18-5-for-microsoft-dynamics-365-business-central-2021-release-wave-1-application-build-18-5-2",
     "scanDate": null,
-    "lastAttemptDate": null,
+    "lastAttemptDate": "2026-12-31",
     "status": "retry",
-    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
-    "linkedFrom": "https://yzhums.com/26288/"
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified. Canonical destination observed 2026-12-31; content review pending.",
+    "linkedFrom": "https://yzhums.com/26288/",
+    "canonicalAliases": [
+      "https://support.microsoft.com/help/5006076"
+    ],
+    "httpStatus": 200
   },
   {
-    "url": "https://support.microsoft.com/help/5005375",
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2021/07/update-18-4-for-microsoft-dynamics-365-business-central-2021-release-wave-1-application-build-18-4-2",
     "scanDate": null,
-    "lastAttemptDate": null,
+    "lastAttemptDate": "2026-12-31",
     "status": "retry",
-    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
-    "linkedFrom": "https://yzhums.com/26288/"
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified. Canonical destination observed 2026-12-31; content review pending.",
+    "linkedFrom": "https://yzhums.com/26288/",
+    "canonicalAliases": [
+      "https://support.microsoft.com/help/5005375"
+    ],
+    "httpStatus": 200
   },
   {
-    "url": "https://support.microsoft.com/help/5004715",
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2021/06/update-18-3-for-microsoft-dynamics-365-business-central-2021-release-wave-1-application-build-18-3-2",
     "scanDate": null,
-    "lastAttemptDate": null,
+    "lastAttemptDate": "2026-12-31",
     "status": "retry",
-    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
-    "linkedFrom": "https://yzhums.com/26288/"
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified. Canonical destination observed 2026-12-31; content review pending.",
+    "linkedFrom": "https://yzhums.com/26288/",
+    "canonicalAliases": [
+      "https://support.microsoft.com/help/5004715"
+    ],
+    "httpStatus": 200
   },
   {
-    "url": "https://support.microsoft.com/help/5004062",
+    "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2024/09/update-18-2-for-microsoft-dynamics-365-business-central-2021-release-wave-1-application-build-18-2-2",
     "scanDate": null,
-    "lastAttemptDate": null,
+    "lastAttemptDate": "2026-12-31",
     "status": "retry",
-    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
-    "linkedFrom": "https://yzhums.com/26288/"
-  },
-  {
-    "url": "https://support.microsoft.com/help/5003475",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified.",
-    "linkedFrom": "https://yzhums.com/26288/"
+    "scope": "Microsoft Business Central update link discovered in a reviewed download index; release content not yet verified. Canonical destination observed 2026-12-31; content review pending.",
+    "linkedFrom": "https://yzhums.com/26288/",
+    "canonicalAliases": [
+      "https://support.microsoft.com/help/5004062"
+    ],
+    "httpStatus": 200
   },
   {
     "url": "https://support.microsoft.com/en-us/servicing/dynamics/business-central/update/2022/03/update-17-17-for-microsoft-dynamics-365-business-central-2020-release-wave-2-application-build-17-17",
@@ -263104,51 +263131,57 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-getbackgroundparameters-method",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Relevant reference discovered from https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-data-type; content review pending.",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-data-type"
+    "scanDate": "2026-12-31",
+    "lastAttemptDate": "2026-12-31",
+    "status": "processed",
+    "scope": "Reviewed runtime 4.0 page background task component against the existing BC15 Run page background tasks asynchronously record; no distinct feature to add.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-data-type",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-run-integer-table-joker-method",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Relevant reference discovered from https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-data-type; content review pending.",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-data-type"
+    "scanDate": "2026-12-31",
+    "lastAttemptDate": "2026-12-31",
+    "status": "processed",
+    "scope": "Reviewed complete AL documentation against catalog; runtime 1.0 is baseline functionality and the source identifies no distinct post-BC12 change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-data-type",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-run-string-table-joker-method",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Relevant reference discovered from https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-data-type; content review pending.",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-data-type"
+    "scanDate": "2026-12-31",
+    "lastAttemptDate": "2026-12-31",
+    "status": "processed",
+    "scope": "Reviewed runtime 17 fully qualified page-name overload against existing BC28 fully qualified AL object names capability; no distinct feature to add.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-data-type",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-run-integer-table-integer-method",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Relevant reference discovered from https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-data-type; content review pending.",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-data-type"
+    "scanDate": "2026-12-31",
+    "lastAttemptDate": "2026-12-31",
+    "status": "processed",
+    "scope": "Reviewed complete AL documentation against catalog; runtime 1.0 is baseline functionality and the source identifies no distinct post-BC12 change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-data-type",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-run-string-table-integer-method",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Relevant reference discovered from https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-data-type; content review pending.",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-data-type"
+    "scanDate": "2026-12-31",
+    "lastAttemptDate": "2026-12-31",
+    "status": "processed",
+    "scope": "Reviewed runtime 17 fully qualified page-name overload against existing BC28 fully qualified AL object names capability; no distinct feature to add.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-data-type",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-runmodal-integer-table-joker-method",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Relevant reference discovered from https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-data-type; content review pending.",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-data-type"
+    "scanDate": "2026-12-31",
+    "lastAttemptDate": "2026-12-31",
+    "status": "processed",
+    "scope": "Reviewed complete AL documentation against catalog; runtime 1.0 is baseline functionality and the source identifies no distinct post-BC12 change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-data-type",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-runmodal-string-table-joker-method",
@@ -263332,42 +263365,63 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/action/action-option",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Relevant source discovered from https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-runmodal--method; content review pending.",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-runmodal--method"
+    "scanDate": "2026-12-31",
+    "lastAttemptDate": "2026-12-31",
+    "status": "processed",
+    "scope": "Reviewed complete AL documentation against catalog; runtime 1.0 is baseline functionality and the source identifies no distinct post-BC12 change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-runmodal--method",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/promptmode/promptmode-option",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Relevant source discovered from https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-promptmode-method; content review pending.",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-promptmode-method"
+    "scanDate": "2026-12-31",
+    "lastAttemptDate": "2026-12-31",
+    "status": "processed",
+    "scope": "Reviewed runtime 12.1 PromptDialog mode options against existing BC23.2 Copilot AL integration record; no distinct feature to add.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-promptmode-method",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/pagebackgroundtaskerrorlevel/pagebackgroundtaskerrorlevel-option",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Relevant source discovered from https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-enqueuebackgroundtask-method; content review pending.",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-enqueuebackgroundtask-method"
+    "scanDate": "2026-12-31",
+    "lastAttemptDate": "2026-12-31",
+    "status": "processed",
+    "scope": "Reviewed runtime 4.0 page background task component against the existing BC15 Run page background tasks asynchronously record; no distinct feature to add.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-enqueuebackgroundtask-method",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/dictionary/dictionary-add-method",
-    "scanDate": null,
-    "lastAttemptDate": null,
-    "status": "retry",
-    "scope": "Relevant source discovered from https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-setbackgroundtaskresult-method; content review pending.",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-setbackgroundtaskresult-method"
+    "scanDate": "2026-12-31",
+    "lastAttemptDate": "2026-12-31",
+    "status": "processed",
+    "scope": "Reviewed complete AL documentation against catalog; runtime 1.0 is baseline functionality and the source identifies no distinct post-BC12 change.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-setbackgroundtaskresult-method",
+    "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/triggers-auto/page/devenv-onpagebackgroundtaskcompleted-page-trigger",
+    "scanDate": "2026-12-31",
+    "lastAttemptDate": "2026-12-31",
+    "status": "processed",
+    "scope": "Reviewed runtime 4.0 page background task component against the existing BC15 Run page background tasks asynchronously record; no distinct feature to add.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-setbackgroundtaskresult-method",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/triggers-auto/page/devenv-onaftergetcurrrecord-page-trigger",
     "scanDate": null,
     "lastAttemptDate": null,
     "status": "retry",
-    "scope": "Relevant source discovered from https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-setbackgroundtaskresult-method; content review pending.",
-    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/page/page-setbackgroundtaskresult-method"
+    "scope": "Relevant reference discovered from https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/triggers-auto/page/devenv-onpagebackgroundtaskcompleted-page-trigger; content review pending.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/triggers-auto/page/devenv-onpagebackgroundtaskcompleted-page-trigger"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/triggers-auto/pageextension/devenv-onpagebackgroundtaskcompleted-pageextension-trigger",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Relevant reference discovered from https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/triggers-auto/page/devenv-onpagebackgroundtaskcompleted-page-trigger; content review pending.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/triggers-auto/page/devenv-onpagebackgroundtaskcompleted-page-trigger"
   }
 ]
