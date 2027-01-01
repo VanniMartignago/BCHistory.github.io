@@ -1,5 +1,11 @@
 # Business Central research checkpoint
 
+## 2027-01-01 — Nightly source review
+
+- Baseline 572bcdd (V256). Accessed 20 approved queued pages; completed three content reviews and left 17 pending for feature, duplicate or version comparison. Three relevant links were queued. Selection and completed-review ledgers: `log_pr/selected-nightly-2027-01-01.txt` and `log_pr/reviews-nightly-2027-01-01.txt`. Queue: 193 unopened, 10,109 awaiting review, zero access retries.
+- Priority unresolved examples: VAT posting-preview BC23.4/24 attribution; basic authentication removal in BC22 SaaS sandbox; request-page teaching tips; BC23 table move properties. No catalog cards added or changed; Excel/JSON parity: 1,200.
+- Quota counters unavailable; the 20-URL fallback does not establish quota compliance. No PR or merge.
+
 ## 2026-12-31 — Nightly source review
 
 - Baseline c4425ec (V256). Accessed 20 queued URLs; completed 11 content reviews. Nine redirected update-note pages remain pending at their canonical destinations; one duplicate alias was reconciled and two relevant linked sources queued. Selection and review ledgers are in `log_pr/selected-nightly-2026-12-31.txt` and `log_pr/reviews-nightly-2026-12-31.txt`. Queue: 190 unopened, 10,112 awaiting review, zero access retries.

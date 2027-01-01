@@ -107001,9 +107001,9 @@
   {
     "url": "https://yzhums.com/41586/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-24",
+    "lastAttemptDate": "2027-01-01",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/92/ Content extracted and screened on 2026-11-27; full feature review remains queued. Accessed 2026-12-24; full content and/or release attribution still pending. Report request-page teaching tips feature needs release attribution; blog says present in BC22 but does not establish first availability.",
+    "scope": "2027-01-01: Teaching tips in report request pages: article observes BC22 but introduction and relationship to existing tips need verification.",
     "linkedFrom": "https://yzhums.com/41513/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/76a1f0ae9dea8b3f39e056ce49afe58415960c82d671e6c59bd473ed45fac253.json"
@@ -107986,9 +107986,9 @@
   {
     "url": "https://yzhums.com/37488/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-22",
+    "lastAttemptDate": "2027-01-01",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/100/ Content extracted and screened on 2026-11-27; full feature review remains queued. Accessed 2026-12-22 in new nightly batch; content comparison and lifecycle evidence remain pending.",
+    "scope": "2027-01-01: Basic authentication no longer available in SaaS sandbox in BC22: verify Microsoft lifecycle and catalog.",
     "linkedFrom": "https://yzhums.com/37449/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/e3a8607b06c9c5152823ff2eafd30ac4f4076808b6fd48834f8c363694e4d4a0.json"
@@ -108296,9 +108296,9 @@
   {
     "url": "https://yzhums.com/48766/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-25",
+    "lastAttemptDate": "2027-01-01",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/75/ Content extracted and screened on 2026-11-27; full feature review remains queued. Accessed 2026-12-25; complete release/feature comparison remains pending.",
+    "scope": "2027-01-01: BC24 same-app extension feature already cataloged; article also mentions BC23 MovedFrom/MovedTo, requiring separate comparison.",
     "linkedFrom": "https://yzhums.com/44625/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/1845ac8780859cc0190e1b2d10cb49a88164e0cf18884d6e71a8bbfa9cc6f3a6.json"
@@ -108617,9 +108617,9 @@
   {
     "url": "https://yzhums.com/44397/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-24",
+    "lastAttemptDate": "2027-01-01",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/83/ Content extracted and screened on 2026-11-27; full feature review remains queued. Accessed 2026-12-24; full content and/or release attribution still pending. BC29 column-limit warnings separately documented in V246; SystemId historical introduction remains to verify.",
+    "scope": "2027-01-01: Large table-column limit article with evolving versions: complete section and release comparisons.",
     "linkedFrom": "https://yzhums.com/44435/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/c29f7f1ea9e6e485e787a2db32baea4063eaf1a93555cdbd43c937cef62b5189.json"
@@ -109109,9 +109109,9 @@
   {
     "url": "https://yzhums.com/47285/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-25",
+    "lastAttemptDate": "2027-01-01",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/78/ Content extracted and screened on 2026-11-27; full feature review remains queued. Accessed 2026-12-25; complete release/feature comparison remains pending.",
+    "scope": "2027-01-01: Large BC24 release-plan roundup: compare every relevant feature with catalog.",
     "linkedFrom": "https://yzhums.com/47011/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/4b5860eba1563be77e4c56bf1e8a3edecf12e8e429f20bdc84ebe4435b63a176.json"
@@ -109260,9 +109260,9 @@
   {
     "url": "https://yzhums.com/22206/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-22",
+    "lastAttemptDate": "2027-01-01",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Nightly 2026-12-22: page opened; feature/version or full index review remains pending.",
+    "scope": "2027-01-01: Postman setup mentions future removal of server administration tool and basic authentication; verify lifecycle.",
     "linkedFrom": "https://yzhums.com/32097/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/8e7904d0aca69fb45515a03082a8655d4e209da2599135e1b01536c765664c21.json"
@@ -109270,9 +109270,9 @@
   {
     "url": "https://yzhums.com/15566/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-21",
+    "lastAttemptDate": "2027-01-01",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Fetched in nightly 20-URL batch; full feature and version review pending.",
+    "scope": "2027-01-01: Bulk permission set assignment example: verify introduction and catalog coverage.",
     "linkedFrom": "https://yzhums.com/15571/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/50339349b84a3b4e81435151457fd3f011ad5192df6f727714abc49b30cae86c.json"
@@ -109280,19 +109280,19 @@
   {
     "url": "https://yzhums.com/22189/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-22",
+    "lastAttemptDate": "2027-01-01",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Nightly 2026-12-22: page opened; feature/version or full index review remains pending.",
+    "scope": "2027-01-01: Geolocation module example: verify module introduction and catalog coverage.",
     "linkedFrom": "https://yzhums.com/15571/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/4b6111873449e2c92156d557ccf7c0e8d7255903a222dd912e92283ab00bef9d.json"
   },
   {
     "url": "https://yzhums.com/15562/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-21",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Fetched in nightly 20-URL batch; full feature and version review pending.",
+    "scanDate": "2027-01-01",
+    "lastAttemptDate": "2027-01-01",
+    "status": "processed",
+    "scope": "Reviewed the Chinese Users in Plans query example against the catalog; it demonstrates custom AL usage of an existing query and identifies no dated new product change.",
     "linkedFrom": "https://yzhums.com/22177/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/c0e326cab85444b123aad21f57180e69c60cf50006434a6bca3bee4e50730e59.json"
@@ -109589,9 +109589,9 @@
   {
     "url": "https://yzhums.com/49092/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-26",
+    "lastAttemptDate": "2027-01-01",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/dynamics-365-business-central/page/74/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Accessed 2026-12-26; BC23.4 observed in article conflicts with BC24 release plan for VAT posting-preview date; release attribution pending.",
+    "scope": "2027-01-01: VAT date in posting preview: source claims BC23.4 availability while official BC24 plan supplies later GA; resolve attribution.",
     "linkedFrom": "https://yzhums.com/49113/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/e0f12910fee46afb622f11bf170b313ec7ae4b70e463451e34e341b636238aa5.json"
@@ -109880,9 +109880,9 @@
   {
     "url": "https://yzhums.com/69877/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-28",
+    "lastAttemptDate": "2027-01-01",
     "status": "retry",
-    "scope": "2026-12-28: Page inspection series index: individual linked historical features need comparison with the catalog.",
+    "scope": "2027-01-01: Page inspection series index: compare each linked historical feature separately.",
     "linkedFrom": "https://yzhums.com/74975/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/3de56a95a79635461a760e965dde74e731b3b17afc7c02d27236dfbec6f0a973.json"
@@ -110041,9 +110041,9 @@
   {
     "url": "https://yzhums.com/22165/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-22",
+    "lastAttemptDate": "2027-01-01",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Nightly 2026-12-22: page opened; feature/version or full index review remains pending.",
+    "scope": "2027-01-01: Admin Center API examples cover multiple environment operations; compare capability and version history.",
     "linkedFrom": "https://yzhums.com/15593/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/e84a2e57d9a4c3ba8b82b8cdbae7cb5c9713d741224da8a4b43b7645603b85bb.json"
@@ -110191,9 +110191,9 @@
   {
     "url": "https://yzhums.com/10178/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-21",
+    "lastAttemptDate": "2027-01-01",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/21058/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Fetched in nightly 20-URL batch; full feature and version review pending.",
+    "scope": "2027-01-01: Third-party Jet Reports setup also mentions planned web service access key removal; verify the removal independently.",
     "linkedFrom": "https://yzhums.com/category/other-languages/%e6%97%a5%e6%9c%ac%e8%aa%9e/",
     "httpStatus": 200,
     "extract": ".work/full-coverage-extracts/97f7feeebd59035835e07b4b03185d37150270939bd1283339a850d87946a7c6.json"
@@ -131758,17 +131758,17 @@
   {
     "url": "https://yzhums.com/204/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-21",
+    "lastAttemptDate": "2027-01-01",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/182/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Test: article read; version or catalog comparison remains unresolved. Fetched in nightly 20-URL batch; full feature and version review pending.",
+    "scope": "2027-01-01: Admin Center overview describes several capabilities; compare each with catalog and source history.",
     "httpStatus": 200
   },
   {
     "url": "https://yzhums.com/373/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-21",
+    "lastAttemptDate": "2027-01-01",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/182/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Test: article read; version or catalog comparison remains unresolved. Fetched in nightly 20-URL batch; full feature and version review pending.",
+    "scope": "2027-01-01: Designer and personalization comparison: verify introduction and catalog coverage.",
     "httpStatus": 200
   },
   {
@@ -131789,18 +131789,18 @@
   },
   {
     "url": "https://yzhums.com/646/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-21",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/180/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Test: article read; version or catalog comparison remains unresolved. Fetched in nightly 20-URL batch; full feature and version review pending.",
+    "scanDate": "2027-01-01",
+    "lastAttemptDate": "2027-01-01",
+    "status": "processed",
+    "scope": "Reviewed the Japanese camera article against the catalog; it demonstrates custom purchase-invoice camera integration using existing functionality, without identifying a new dated standard feature.",
     "httpStatus": 200
   },
   {
     "url": "https://yzhums.com/834/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-21",
+    "lastAttemptDate": "2027-01-01",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/180/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Test: article read; version or catalog comparison remains unresolved. Fetched in nightly 20-URL batch; full feature and version review pending.",
+    "scope": "2027-01-01: CodeCop and analyzer instructions: verify feature introduction and catalog coverage.",
     "httpStatus": 200
   },
   {
@@ -208201,9 +208201,9 @@
   {
     "url": "https://yzhums.com/696/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-21",
+    "lastAttemptDate": "2027-01-01",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/180/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Test: article read; version or catalog comparison remains unresolved. Fetched in nightly 20-URL batch; full feature and version review pending.",
+    "scope": "2027-01-01: Short pointer to Internet Explorer support removal: verify official end date and catalog coverage.",
     "httpStatus": 200
   },
   {
@@ -208528,10 +208528,10 @@
   },
   {
     "url": "https://yzhums.com/309/",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-21",
-    "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/182/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Test: article read; version or catalog comparison remains unresolved. Fetched in nightly 20-URL batch; full feature and version review pending.",
+    "scanDate": "2027-01-01",
+    "lastAttemptDate": "2027-01-01",
+    "status": "processed",
+    "scope": "Reviewed the Japanese Hello World AL extension tutorial and matched its BC17 launch.json sandboxName deprecation to the existing BC17.1 catalog card; remainder is setup guidance.",
     "httpStatus": 200
   },
   {
@@ -209731,9 +209731,9 @@
   {
     "url": "https://yzhums.com/105/",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-21",
+    "lastAttemptDate": "2027-01-01",
     "status": "retry",
-    "scope": "Linked pages checked for further URLs; article-level evidence review pending. Discovered from https://yzhums.com/tag/business-central/page/183/ Test: article read; version or catalog comparison remains unresolved. Fetched in nightly 20-URL batch; full feature and version review pending.",
+    "scope": "2027-01-01: Short pointer to BcContainerHelper replacement: follow approved Microsoft source and verify lifecycle.",
     "httpStatus": 200
   },
   {
@@ -263423,5 +263423,29 @@
     "status": "retry",
     "scope": "Relevant reference discovered from https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/triggers-auto/page/devenv-onpagebackgroundtaskcompleted-page-trigger; content review pending.",
     "linkedFrom": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/triggers-auto/page/devenv-onpagebackgroundtaskcompleted-page-trigger"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Relevant source discovered from https://yzhums.com/47285/; content review pending.",
+    "linkedFrom": "https://yzhums.com/47285/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-virtual-tables-expose-more-business-central-data-dataverse",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Relevant source discovered from https://yzhums.com/47285/; content review pending.",
+    "linkedFrom": "https://yzhums.com/47285/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/usability-improves-service-projects",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Relevant source discovered from https://yzhums.com/47285/; content review pending.",
+    "linkedFrom": "https://yzhums.com/47285/"
   }
 ]
