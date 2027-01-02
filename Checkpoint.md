@@ -1,5 +1,11 @@
 # Business Central research checkpoint
 
+## 2027-01-02 — Nightly review and V257
+
+- Baseline 5c640a4 (V256). Twenty approved Microsoft sources accessed; four source reviews complete and sixteen require further version or duplicate comparison. Two linked references queued. Ledgers: `log_pr/selected-nightly-2027-01-02.txt` and `log_pr/reviews-nightly-2027-01-02.txt`. Queue: 195 unopened, 10,105 awaiting review, zero access retries.
+- V257 consolidates the exact duplicate BC21.5 DataTransfer.CopyRows SystemId/audit-fields entries, preserving the fuller record and Microsoft source; no new feature. Excel/JSON parity: 1,199. Excel table now covers the entire catalog. Potential BC23/24 synthetic-relations overlap and newer TextConst, GUID and DataTransfer methods still require release-history verification.
+- Quota counters unavailable; the 20-URL fallback does not establish quota compliance. No PR or merge.
+
 ## 2027-01-01 — Nightly source review
 
 - Baseline 572bcdd (V256). Accessed 20 approved queued pages; completed three content reviews and left 17 pending for feature, duplicate or version comparison. Three relevant links were queued. Selection and completed-review ledgers: `log_pr/selected-nightly-2027-01-01.txt` and `log_pr/reviews-nightly-2027-01-01.txt`. Queue: 193 unopened, 10,109 awaiting review, zero access retries.

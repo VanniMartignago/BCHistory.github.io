@@ -24073,10 +24073,10 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/usability-improves-service-projects",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-26",
-    "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued. Redirected to archived canonical source, used for feature evidence; independent full-source review pending.",
+    "scanDate": "2027-01-02",
+    "lastAttemptDate": "2027-01-02",
+    "status": "processed",
+    "scope": "Reviewed complete Microsoft release plan against existing BC24 Improve service and project page usability card; changes are covered.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/usability-improves-service-projects",
@@ -24197,9 +24197,9 @@
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-virtual-tables-expose-more-business-central-data-dataverse",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-26",
+    "lastAttemptDate": "2027-01-02",
     "status": "retry",
-    "scope": "Linked candidate Second access attempt succeeded. Content review remains queued. Content screened in the second December 3 batch. Detailed review remains queued. Redirected to archived canonical source, used for feature evidence; independent full-source review pending.",
+    "scope": "2027-01-02: BC24 synthetic relationships release plan appears to overlap an older BC23 card with 2024 dates; verify chronology and whether records represent distinct changes.",
     "httpStatus": 200,
     "accessFailures": 1,
     "redirectUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/use-virtual-tables-expose-more-business-central-data-dataverse",
@@ -254083,97 +254083,97 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textconst/textconst-remove-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2027-01-02",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scope": "2027-01-02: TextConst method runtime 15.1: verify whether this is a new capability or existing Text behavior exposed on TextConst; establish release and compare related methods.",
     "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textconst/textconst-replace-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2027-01-02",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scope": "2027-01-02: TextConst method runtime 15.1: verify whether this is a new capability or existing Text behavior exposed on TextConst; establish release and compare related methods.",
     "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textconst/textconst-split-text-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2027-01-02",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scope": "2027-01-02: TextConst method runtime 15.1: verify whether this is a new capability or existing Text behavior exposed on TextConst; establish release and compare related methods.",
     "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textconst/textconst-split-list%5Btext%5D-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2027-01-02",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scope": "2027-01-02: TextConst method runtime 15.1: verify whether this is a new capability or existing Text behavior exposed on TextConst; establish release and compare related methods.",
     "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textconst/textconst-split-list%5Bchar%5D-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2027-01-02",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scope": "2027-01-02: TextConst method runtime 15.1: verify whether this is a new capability or existing Text behavior exposed on TextConst; establish release and compare related methods.",
     "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textconst/textconst-startswith-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2027-01-02",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Content extracted and screened on 2026-11-27; full feature review remains queued.",
+    "scope": "2027-01-02: TextConst method runtime 15.1: verify whether this is a new capability or existing Text behavior exposed on TextConst; establish release and compare related methods.",
     "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textconst/textconst-substring-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2027-01-02",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "2027-01-02: TextConst method runtime 15.1: verify whether this is a new capability or existing Text behavior exposed on TextConst; establish release and compare related methods.",
     "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textconst/textconst-tolower-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2027-01-02",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "2027-01-02: TextConst method runtime 15.1: verify whether this is a new capability or existing Text behavior exposed on TextConst; establish release and compare related methods.",
     "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textconst/textconst-toupper-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-16",
+    "lastAttemptDate": "2027-01-02",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Content read; further feature/release comparison pending.",
+    "scope": "2027-01-02: TextConst method runtime 15.1: verify whether this is a new capability or existing Text behavior exposed on TextConst; establish release and compare related methods.",
     "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textconst/textconst-trim-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-16",
+    "lastAttemptDate": "2027-01-02",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Content read; further feature/release comparison pending.",
+    "scope": "2027-01-02: TextConst method runtime 15.1: verify whether this is a new capability or existing Text behavior exposed on TextConst; establish release and compare related methods.",
     "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textconst/textconst-trimend-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-16",
+    "lastAttemptDate": "2027-01-02",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Content read; further feature/release comparison pending.",
+    "scope": "2027-01-02: TextConst method runtime 15.1: verify whether this is a new capability or existing Text behavior exposed on TextConst; establish release and compare related methods.",
     "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/textconst/textconst-trimstart-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-12-16",
+    "lastAttemptDate": "2027-01-02",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68082/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending. Content read; further feature/release comparison pending.",
+    "scope": "2027-01-02: TextConst method runtime 15.1: verify whether this is a new capability or existing Text behavior exposed on TextConst; establish release and compare related methods.",
     "httpStatus": 200
   },
   {
@@ -254187,17 +254187,17 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/guid/guid-createguid-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2027-01-02",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68433/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "2027-01-02: GUID method runtime 16: distinguish typed method from earlier AL GUID generation and verify whether independently new.",
     "httpStatus": 200
   },
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/guid/guid-createsequentialguid-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2027-01-02",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/68433/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "2027-01-02: GUID method runtime 16: distinguish typed method from earlier AL GUID generation and verify whether independently new.",
     "httpStatus": 200
   },
   {
@@ -254872,9 +254872,9 @@
   {
     "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/datatransfer/datatransfer-adddestinationfilter-method",
     "scanDate": null,
-    "lastAttemptDate": "2026-11-27",
+    "lastAttemptDate": "2027-01-02",
     "status": "retry",
-    "scope": "Linked from an approved secondary source; access and feature review pending. Discovered from https://yzhums.com/71894/ Read and screened the page content on 2026-11-27; remaining feature-level comparison is pending.",
+    "scope": "2027-01-02: DataTransfer destination filter runtime 17: determine if distinct BC28 enhancement and compare earlier DataTransfer capabilities.",
     "httpStatus": 200
   },
   {
@@ -263031,20 +263031,20 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/access-worksheet-pages-mobile-phones",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-25",
+    "scanDate": "2027-01-02",
+    "lastAttemptDate": "2027-01-02",
     "httpStatus": 200,
-    "status": "retry",
-    "scope": "Microsoft source accessed to verify a specific catalog change; full standalone source review pending. Discovered from https://yzhums.com/44625/",
+    "status": "processed",
+    "scope": "Reviewed complete Microsoft release plan against existing BC24 Access worksheet pages from mobile phones card; feature and version match.",
     "linkedFrom": "https://yzhums.com/44625/"
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave2/smb/dynamics365-business-central/use-drag-drop-attach-multiple-files",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-25",
+    "scanDate": "2027-01-02",
+    "lastAttemptDate": "2027-01-02",
     "httpStatus": 200,
-    "status": "retry",
-    "scope": "Microsoft source accessed to verify a specific catalog change; full standalone source review pending. Discovered from https://yzhums.com/55626/",
+    "status": "processed",
+    "scope": "Reviewed complete Microsoft release plan against existing BC25 Drag and drop multiple files card; feature and version match.",
     "linkedFrom": "https://yzhums.com/55626/"
   },
   {
@@ -263086,11 +263086,11 @@
   },
   {
     "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/share-error-details-get-help-another-user",
-    "scanDate": null,
-    "lastAttemptDate": "2026-12-25",
+    "scanDate": "2027-01-02",
+    "lastAttemptDate": "2027-01-02",
     "httpStatus": 200,
-    "status": "retry",
-    "scope": "Accessed for targeted evidence; independent full content review remains pending. Discovered from https://yzhums.com/48743/",
+    "status": "processed",
+    "scope": "Reviewed complete Microsoft release plan against existing BC24 Share error details with another user card; no further change.",
     "linkedFrom": "https://yzhums.com/48743/"
   },
   {
@@ -263447,5 +263447,21 @@
     "status": "retry",
     "scope": "Relevant source discovered from https://yzhums.com/47285/; content review pending.",
     "linkedFrom": "https://yzhums.com/47285/"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/product-error-messages",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Relevant source discovered from https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/share-error-details-get-help-another-user; content review pending.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/share-error-details-get-help-another-user"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/ui-mobile-faq",
+    "scanDate": null,
+    "lastAttemptDate": null,
+    "status": "retry",
+    "scope": "Relevant source discovered from https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/access-worksheet-pages-mobile-phones; content review pending.",
+    "linkedFrom": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2024wave1/smb/dynamics365-business-central/access-worksheet-pages-mobile-phones"
   }
 ]
